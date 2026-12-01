@@ -1,5 +1,5 @@
 {
- "model": "gemini-3.8-flash",
+ "model": "gemini-3.6-flash",
  "learn_checked": {
   "esrs": {
    "hash": "c19ccc72a3b9",
@@ -7,8 +7,8 @@
    "model": "gemini-3.6-flash"
   },
   "esrs-revised": {
-   "hash": "0d1c3347d01c",
-   "date": "2026-11-27",
+   "hash": "a616b0408995",
+   "date": "2026-11-30",
    "model": "gemini-3.6-flash"
   },
   "csrd": {
@@ -22,14 +22,14 @@
    "model": "gemini-3.6-flash"
   },
   "sfdr": {
-   "hash": "ee9875e57734",
-   "date": "2026-11-28",
-   "model": "gemini-3.8-flash"
+   "hash": "d58459ae6527",
+   "date": "2026-11-30",
+   "model": "gemini-3.6-flash"
   },
   "sfdr2": {
-   "hash": "fb720a4193ae",
-   "date": "2026-11-15",
-   "model": "gemini-3.5-flash"
+   "hash": "5a75f5f6ae86",
+   "date": "2026-11-30",
+   "model": "gemini-3.6-flash"
   },
   "csddd": {
    "hash": "f8338d2c01fd",
@@ -149,141 +149,51 @@
  },
  "pending": [
   {
-   "reg": "ets",
+   "reg": "taxonomy",
    "type": "add_date",
-   "reason": "Council and Parliament reached a provisional agreement on 12 November 2026 to boost free carbon allowances for energy-intensive industries.",
+   "reason": "On 27 November 2026, the European Commission adopted amended criteria simplifying and streamlining EU Taxonomy reporting requirements.",
    "sources": [
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/12/emissions-trading-system-council-and-parliament-agree-to-boost-free-carbon-allowances-for-energy-intensive-industries/",
-    "https://www.esgtoday.com/eu-parliament-council-strike-deal-to-give-industry-e10-billion-in-additional-free-carbon-allowances/"
+    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWNpaUJKdHJpcjNyMWh0bmJqeFhydVg5RzB1RXRzVXdhR05ZNk5KeUdSVXV6OHc0Q1A3V0dBTGlDTWx0N2tPZFhXT19EZVBrSDMtM09LbHBLSUZMNU5TSDY1V1dLZjRlQjZLMVcyZkVrVVVyU0pNcWZZREJmQ0dTWEVKdEZ2blhMLVNLY0hiMnFmYWhrVEVLRXMwdmF2WE5BMHNmb2JHbw?oc=5"
    ],
    "confidence": "high",
-   "date": "2026-11-12",
-   "label": "provisional agreement reached on boosting free carbon allowances",
+   "date": "2026-11-27",
+   "label": "Commission adopts revised criteria to simplify EU Taxonomy rules",
    "approx": false,
    "checked_with_search": false,
-   "fp": "91019c265f2cf9",
-   "proposed_on": "2026-11-20"
-  },
-  {
-   "reg": "sfdr2",
-   "type": "add_date",
-   "reason": "The European Parliament and the Council reached a provisional agreement on the SFDR 2.0 review on 19 November 2026.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaTdBX3FjVGJGVjFfTHNNWTZsdTZRQ3FLS0VXQTFZVFRSNFJlckEzaDVZNHE2WXhKM3JmdkUxdEg3Zk5faW9VQlRxUkNLZG9kV05ITHZyQXNuU0ZMZnhBMnNhU09MMFQwZjF5OFkxeW9VYzdfRXpNMU9saWRBZHIyeDZpTTIyNXNpY1RKZmatQk9aWFF4OE11MUc2ZmttVDVob0dmZlprn1NzT2NyenpnVFYwdHd3SnpBX1FOSHdaSVdKRzR5dGF4dmw0QVFhNW1LVnVaOTJDaGNWN2gxVmtxVzNGN1QydGxJX0tiV1QwdF9DS3VhWVZrNmh6UFZkZw?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaCpfUW1qTmFWazM2SHJzYUFPRmg4UnZGMk1pN1dPRjRhRHZJVWluckwtdDY3WG9Xd254eVc5X2ZOZ3BpR1E3cmZaaWl5ajNHWFV5RUVNVWdsUVA2amZFOExucjNpVDA5QWoyV090YVRGakpaWGwtMzBqQ3o5MnB5VDRXeXlmRG5xWUxYRG9hc2NKUQ?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-11-19",
-   "label": "provisional agreement reached in trilogues",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "cf9c964fe930a3",
-   "proposed_on": "2026-11-22"
-  },
-  {
-   "reg": "green-claims",
-   "type": "add_date",
-   "reason": "The European Commission officially confirmed the withdrawal of the Green Claims Directive proposal in November 2026.",
-   "sources": [
-    "https://www.esgtoday.com/eu-commission-scraps-green-claims-directive/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-scraps-green-claims-directive",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdzNHN3ItRG5qaEdOeFgtOV9qVExpLXNkc0pxcER4REpPVVBJZExWNW5IWXVOTVF5TUwwNkFfaU04RUNhbWE4NDhnY2FpTVQ4VnVJWTQ2OTlZVXFNNVpiamEtOXJSNFc3SVh2elRUZW5fWFFXTW5GWkN0THhxTHR3dkZsWW5uUQ?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-11-04",
-   "label": "Commission officially withdraws the proposal",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "3ed7a9c2b08783",
-   "proposed_on": "2026-11-22"
-  },
-  {
-   "reg": "green-claims",
-   "type": "set_status",
-   "reason": "The European Commission officially withdrew the proposed directive.",
-   "sources": [
-    "https://www.esgtoday.com/eu-commission-scraps-green-claims-directive/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-scraps-green-claims-directive"
-   ],
-   "confidence": "high",
-   "status": "Withdrawn. The European Commission officially confirmed the withdrawal of the Green Claims Directive proposal in November 2026.",
-   "checked_with_search": false,
-   "fp": "878bfc29668d16",
-   "proposed_on": "2026-11-22"
-  },
-  {
-   "reg": "esrs-revised",
-   "type": "set_stage",
-   "reason": "The revised ESRS entered into force on 10 November 2026, moving the regulation from stage 2 (Adopted) to stage 3 (In force).",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHdJN1dpd3VXMER6OUNyUzVnQnNwV2ljN3c2U1ppYmI4aVozYk5NZHV6Um1IT29YSzhJYzY5Z3IwX2VxUzdmSWdzR01vc3llcUdOSVJWX3hhcEpmdjBQclRtQ19VRmY5bElHRnlDWkRPNDQycVZ6Znlnc0NYNTFFdmJkb3FkNndmckxWenU3d1U4aFV4RVpuMWVWUDFKYU1XaHUyYmxrUUw0bldVUGI3VDl1UEttZw?oc=5"
-   ],
-   "confidence": "high",
-   "stage": 3,
-   "checked_with_search": false,
-   "fp": "77b36fdb2144f2",
-   "proposed_on": "2026-11-28"
-  },
-  {
-   "reg": "esrs-revised",
-   "type": "set_status",
-   "reason": "The 10 November 2026 entry into force date has passed, so the status text is updated to reflect that the standards are now in force.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOHdJN1dpd3VXMER6OUNyUzVnQnNwV2ljN3c2U1ppYmI4aVozYk5NZHV6Um1IT29YSzhJYzY5Z3IwX2VxUzdmSWdzR01vc3llcUdOSVJWX3hhcEpmdjBQclRtQ19VRmY5bElHRnlDWkRPNDQycVZ6Znlnc0NYNTFFdmJkb3FkNndmckxWenU3d1U4aFV4RVpuMWVWUDFKYU1XaHUyYmxrUUw0bldVUGI3VDl1UEttZw?oc=5"
-   ],
-   "confidence": "high",
-   "status": "Entered into force on 10 November 2026 and applies from financial year 2027; the voluntary standard has been in force since 24 September 2026.",
-   "checked_with_search": false,
-   "fp": "5cc2e828265fcc",
-   "proposed_on": "2026-11-28"
-  },
-  {
-   "reg": "sfdr2",
-   "type": "add_date",
-   "reason": "The Council and the European Parliament reached a provisional political agreement on the SFDR reform on 20 November 2026.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGpfUW1qTmFWazM2SHJzYUFPRmg4UnZGMk1pN1dPRjRhRHZJVWluckwtdDY3WG9Xd254eVc5X2ZOZ3BpR1E3cmZaaWl5ajNHWFV5RUVNVWdsUVA2amZFOExucjNpVDA5QWoyV090YVRGakpaWGwtMzBqQ3o5MnB5VDRXeXlmRG5xWUxYRG9hc2NKUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3F5N3NnZmhZS01sdGV1aW5DR2hJZmllLWRuZURhUTV1bThWMUYwNi1DLVdreDU2aHZnNWgwUERKc1NlaUpXaldZY2ZmT3ZSTTVtY2RCd09laTh1UEtLOGczLVdBWGZDWWRDVHhtY3hGSHNaSW1LZ01yaWpXcnFlRkxreTJ6cWF3d3dZYnhKQXVLbU9wdzJ3?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-11-20",
-   "label": "provisional agreement reached in trilogue",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "369d552fae11cb",
-   "proposed_on": "2026-11-28"
-  },
-  {
-   "reg": "sfdr2",
-   "type": "set_status",
-   "reason": "Trilogue negotiations concluded with a provisional political agreement on 20 November 2026.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGpfUW1qTmFWazM2SHJzYUFPRmg4UnZGMk1pN1dPRjRhRHZJVWluckwtdDY3WG9Xd254eVc5X2ZOZ3BpR1E3cmZaaWl5ajNHWFV5RUVNVWdsUVA2amZFOExucjNpVDA5QWoyV090YVRGakpaWGwtMzBqQ3o5MnB5VDRXeXlmRG5xWUxYRG9hc2NKUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3F5N3NnZmhZS01sdGV1aW5DR2hJZmllLWRuZURhUTV1bThWMUYwNi1DLVdreDU2aHZnNWgwUERKc1NlaUpXaldZY2ZmT3ZSTTVtY2RCd09laTh1UEtLOGczLVdBWGZDWWRDVHhtY3hGSHNaSW1LZ01yaWpXcnFlRkxreTJ6cWF3d3dZYnhKQXVLbU9wdzJ3?oc=5"
-   ],
-   "confidence": "high",
-   "status": "The Council and Parliament reached a provisional agreement on 20 November 2026. The compromise text awaits formal adoption by both institutions.",
-   "checked_with_search": false,
-   "fp": "9823c392d611d3",
-   "proposed_on": "2026-11-28"
-  },
-  {
-   "reg": "sfdr",
-   "type": "set_status",
-   "reason": "SFDR 2.0 negotiations are no longer heading into trilogues; a provisional agreement was reached on 20 November 2026.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGpfUW1qTmFWazM2SHJzYUFPRmg4UnZGMk1pN1dPRjRhRHZJVWluckwtdDY3WG9Xd254eVc5X2ZOZ3BpR1E3cmZaaWl5ajNHWFV5RUVNVWdsUVA2amZFOExucjNpVDA5QWoyV090YVRGakpaWGwtMzBqQ3o5MnB5VDRXeXlmRG5xWUxYRG9hc2NKUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3F5N3NnZmhZS01sdGV1aW5DR2hJZmllLWRuZURhUTV1bThWMUYwNi1DLVdreDU2aHZnNWgwUERKc1NlaUpXaldZY2ZmT3ZSTTVtY2RCd09laTh1UEtLOGczLVdBWGZDWWRDVHhtY3hGSHNaSW1LZ01yaWpXcnFlRkxreTJ6cWF3d3dZYnhKQXVLbU9wdzJ3?oc=5"
-   ],
-   "confidence": "high",
-   "status": "Applies. SFDR 2.0 will replace it; the Council and Parliament reached a provisional agreement on the reform on 20 November 2026.",
-   "checked_with_search": false,
-   "fp": "d0c12a008c1b7e",
-   "proposed_on": "2026-11-28"
+   "fp": "1e7dcbfbe07728",
+   "proposed_on": "2026-11-30"
   }
  ],
  "dismissed": {},
- "learn_edits": [],
+ "learn_edits": [
+  {
+   "id": "sfdr2",
+   "old": "It is still a **proposal**. Council and Parliament have set out their positions; the final text will come out of trilogue, and application is unlikely before 2029.",
+   "new": "A provisional agreement was reached on 20 November 2026; the compromise text awaits formal adoption, and application is unlikely before 2029.",
+   "reason": "Curated status states that Council and Parliament reached a provisional agreement on 20 November 2026."
+  },
+  {
+   "id": "sfdr2",
+   "old": "**Next**: with Parliament having adopted its negotiating mandate on 8 October 2026, trilogue negotiations can begin. Expect movement on exclusions, sovereign bonds and the treatment of existing funds.",
+   "new": "**Next**: Council and Parliament reached a provisional agreement on 20 November 2026, which now awaits formal adoption by both institutions.",
+   "reason": "Trilogue concluded with a provisional agreement reached on 20 November 2026."
+  },
+  {
+   "id": "sfdr2",
+   "old": "Proposed, with Council and Parliament positions agreed and trilogues ahead",
+   "new": "Provisional agreement reached, awaiting formal adoption",
+   "reason": "Updating quiz option to reflect provisional agreement reached on 20 November 2026."
+  },
+  {
+   "id": "sfdr2",
+   "old": "The Council agreed its mandate in June 2026 and Parliament adopted its plenary mandate in October 2026. Trilogues follow.",
+   "new": "A provisional agreement was reached on 20 November 2026 and now awaits formal adoption by both institutions.",
+   "reason": "Updating quiz explanation to reflect provisional agreement reached on 20 November 2026."
+  }
+ ],
  "search_refused": "2026-11-28",
- "last_briefing": "2026-11-27",
- "last_proposals": "2026-11-28",
- "pr_seen_open": true
+ "last_briefing": "2026-11-30",
+ "last_proposals": "2026-11-30",
+ "pr_seen_open": false
 }
