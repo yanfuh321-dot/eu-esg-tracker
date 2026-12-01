@@ -1,20 +1,38 @@
 {
- "generated_at": "2026-11-30T23:54:29Z",
+ "generated_at": "2026-12-01T23:51:43Z",
  "items": [
   {
-   "reg": "taxonomy",
-   "text": "Add the date 2026-11-27: “EU Taxonomy Commission adopts revised criteria to simplify EU Taxonomy rules”",
-   "reason": "On 27 November 2026, the European Commission adopted amended criteria simplifying and streamlining EU Taxonomy reporting requirements.",
+   "reg": "cbam",
+   "text": "Add the date 2026-12-01: “CBAM provisional agreement reached on CBAM reform”",
+   "reason": "EU co-legislators reached a provisional agreement on a reform to extend and revise the Carbon Border Adjustment Mechanism.",
    "sources": [
-    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWNpaUJKdHJpcjNyMWh0bmJqeFhydVg5RzB1RXRzVXdhR05ZNk5KeUdSVXV6OHc0Q1A3V0dBTGlDTWx0N2tPZFhXT19EZVBrSDMtM09LbHBLSUZMNU5TSDY1V1dLZjRlQjZLMVcyZkVrVVVyU0pNcWZZREJmQ0dTWEVKdEZ2blhMLVNLY0hiMnFmYWhrVEVLRXMwdmF2WE5BMHNmb2JHbw?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVVBnOTJISHlVU0VFcXVgc2NXMzVVYlVyWThtdnNYSk9rMmVmbU1DZFAyTExRXzEwZVctMGZaYi1NX2JwbTBucWRhYVo0NVZodE1aR3Jub0hjUlZCUHlRaC1CaEY1bVd3NTNUR1dVUWlKbWs5Y05XVU1sdC1HeGJnUnlEZDRlVUk5ckZiS3hETldNOXZidUYw?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNDJRbThna01FaHNJOVlaRGJMRERWOGlySldETHpVdTBIUHJlZGN5WGN5UVZzQzhYTzVreGNFX25zbmE3RU5TS0tnXzZTSy1NSE1aRFJOM01uN0NLcGtab3liMmE2ODQwWnU3YmgyZ3Y1Nm1i?oc=5"
    ],
    "confidence": "high",
    "checked_with_search": false,
-   "proposed_on": "2026-11-30"
+   "proposed_on": "2026-12-01"
+  },
+  {
+   "reg": "taxonomy",
+   "text": "Add the date 2026-11-27: “EU Taxonomy Commission adopts amended criteria to simplify taxonomy rules”",
+   "reason": "The European Commission adopted revised criteria aimed at streamlining compliance and cutting duplicative requirements under the EU Taxonomy.",
+   "sources": [
+    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZE14ODdEcjlFcFRlRkpiMUpDTmdObjFJd0NOZDVfNXJCc3AxY3dmSER5UEZrU2RaRHJKRXBQdjJmalRnZzUzR1VuNmRZb3BGaG9MdGdJbFBMWUstQTR3N1JWZ3ZVbmFIcUU5M3UzTnQtNDRpM3FCWlJ0U0J5bDVEWGNxZVpYY3cyQW5VU1hOTzBtRG56?oc=5"
+   ],
+   "confidence": "high",
+   "checked_with_search": false,
+   "proposed_on": "2026-12-01"
   }
  ],
  "learn_edits": [
+  {
+   "id": "green-claims",
+   "old": "**Since then**: the proposal has neither been formally withdrawn nor taken up again.",
+   "new": "**November 2026**: the Commission officially withdraws the proposal.",
+   "reason": "The curated data confirms that the Commission officially withdrew the proposal on 4 November 2026."
+  },
   {
    "id": "sfdr2",
    "old": "It is still a **proposal**. Council and Parliament have set out their positions; the final text will come out of trilogue, and application is unlikely before 2029.",

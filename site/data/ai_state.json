@@ -33,8 +33,8 @@
   },
   "csddd": {
    "hash": "f8338d2c01fd",
-   "date": "2026-11-13",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-01",
+   "model": "gemini-3.6-flash"
   },
   "cbam": {
    "hash": "9b67a0afd383",
@@ -52,9 +52,9 @@
    "model": "gemini-3.5-flash"
   },
   "green-claims": {
-   "hash": "c518323a8182",
-   "date": "2026-11-15",
-   "model": "gemini-3.5-flash"
+   "hash": "7173700de7dd",
+   "date": "2026-12-01",
+   "model": "gemini-3.6-flash"
   },
   "espr": {
    "hash": "42b81a1778a7",
@@ -72,9 +72,9 @@
    "model": "gemini-3.6-flash"
   },
   "ets": {
-   "hash": "9ebc4d0a44b3",
-   "date": "2026-11-14",
-   "model": "gemini-3.5-flash"
+   "hash": "f4d1433ed381",
+   "date": "2026-12-01",
+   "model": "gemini-3.6-flash"
   },
   "pay-transparency": {
    "hash": "1310e82ff06b",
@@ -149,24 +149,46 @@
  },
  "pending": [
   {
+   "reg": "cbam",
+   "type": "add_date",
+   "reason": "EU co-legislators reached a provisional agreement on a reform to extend and revise the Carbon Border Adjustment Mechanism.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVVBnOTJISHlVU0VFcXVgc2NXMzVVYlVyWThtdnNYSk9rMmVmbU1DZFAyTExRXzEwZVctMGZaYi1NX2JwbTBucWRhYVo0NVZodE1aR3Jub0hjUlZCUHlRaC1CaEY1bVd3NTNUR1dVUWlKbWs5Y05XVU1sdC1HeGJnUnlEZDRlVUk5ckZiS3hETldNOXZidUYw?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RNDJRbThna01FaHNJOVlaRGJMRERWOGlySldETHpVdTBIUHJlZGN5WGN5UVZzQzhYTzVreGNFX25zbmE3RU5TS0tnXzZTSy1NSE1aRFJOM01uN0NLcGtab3liMmE2ODQwWnU3YmgyZ3Y1Nm1i?oc=5"
+   ],
+   "confidence": "high",
+   "date": "2026-12-01",
+   "label": "provisional agreement reached on CBAM reform",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "756f3844e44f01",
+   "proposed_on": "2026-12-01"
+  },
+  {
    "reg": "taxonomy",
    "type": "add_date",
-   "reason": "On 27 November 2026, the European Commission adopted amended criteria simplifying and streamlining EU Taxonomy reporting requirements.",
+   "reason": "The European Commission adopted revised criteria aimed at streamlining compliance and cutting duplicative requirements under the EU Taxonomy.",
    "sources": [
-    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWNpaUJKdHJpcjNyMWh0bmJqeFhydVg5RzB1RXRzVXdhR05ZNk5KeUdSVXV6OHc0Q1A3V0dBTGlDTWx0N2tPZFhXT19EZVBrSDMtM09LbHBLSUZMNU5TSDY1V1dLZjRlQjZLMVcyZkVrVVVyU0pNcWZZREJmQ0dTWEVKdEZ2blhMLVNLY0hiMnFmYWhrVEVLRXMwdmF2WE5BMHNmb2JHbw?oc=5"
+    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZE14ODdEcjlFcFRlRkpiMUpDTmdObjFJd0NOZDVfNXJCc3AxY3dmSER5UEZrU2RaRHJKRXBQdjJmalRnZzUzR1VuNmRZb3BGaG9MdGdJbFBMWUstQTR3N1JWZ3ZVbmFIcUU5M3UzTnQtNDRpM3FCWlJ0U0J5bDVEWGNxZVpYY3cyQW5VU1hOTzBtRG56?oc=5"
    ],
    "confidence": "high",
    "date": "2026-11-27",
-   "label": "Commission adopts revised criteria to simplify EU Taxonomy rules",
+   "label": "Commission adopts amended criteria to simplify taxonomy rules",
    "approx": false,
    "checked_with_search": false,
    "fp": "1e7dcbfbe07728",
-   "proposed_on": "2026-11-30"
+   "proposed_on": "2026-12-01"
   }
  ],
  "dismissed": {},
  "learn_edits": [
+  {
+   "id": "green-claims",
+   "old": "**Since then**: the proposal has neither been formally withdrawn nor taken up again.",
+   "new": "**November 2026**: the Commission officially withdraws the proposal.",
+   "reason": "The curated data confirms that the Commission officially withdrew the proposal on 4 November 2026."
+  },
   {
    "id": "sfdr2",
    "old": "It is still a **proposal**. Council and Parliament have set out their positions; the final text will come out of trilogue, and application is unlikely before 2029.",
@@ -193,7 +215,7 @@
   }
  ],
  "search_refused": "2026-11-28",
- "last_briefing": "2026-11-30",
- "last_proposals": "2026-11-30",
- "pr_seen_open": false
+ "last_briefing": "2026-12-01",
+ "last_proposals": "2026-12-01",
+ "pr_seen_open": true
 }

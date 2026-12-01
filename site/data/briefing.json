@@ -1,100 +1,105 @@
 {
- "generated_at": "2026-11-30T23:54:29Z",
+ "generated_at": "2026-12-01T23:51:43Z",
  "model": "gemini-3.6-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "EU Taxonomy simplified as national CSRD transposition updates progress",
- "summary": "The European Commission adopted simplified EU Taxonomy technical screening criteria to streamline reporting. Meanwhile, national CSRD transpositions continue to adjust following EU scope revisions. IT system updates were also issued for EUDR compliance ahead of the December 2026 application date.",
+ "headline": "Provisional deal expands CBAM to downstream goods; PPWR red-tape relief agreed",
+ "summary": "EU negotiators have reached a provisional agreement to extend CBAM to 417 downstream products from 2028, directly affecting imported finished goods. Meanwhile, co-legislators agreed on PPWR simplification measures for smaller producers. China has also opened a public consultation regarding the trade impacts of the expanded CBAM.",
  "items": [
   {
-   "title": "EU Commission adopts simplified EU Taxonomy criteria",
+   "title": "Provisional deal extends CBAM to 417 downstream products from 2028",
    "regs": [
-    "taxonomy"
+    "cbam"
    ],
-   "what": "The European Commission adopted amended technical screening criteria for the EU Taxonomy, removing duplicative compliance requirements and clarifying rules.",
-   "meaning": "Simplifies taxonomy-alignment reporting under CSRD for your in-scope EU listed entity, reducing administrative disclosure burdens.",
-   "action": "Review amended criteria against your CSRD reporting project plan.",
+   "what": "EU co-legislators provisionally agreed to expand CBAM coverage to 417 downstream steel and aluminium products starting 1 January 2028, while retaining carbon leakage exemption reviews.",
+   "meaning": "Although you import finished tools rather than raw metals, downstream expansion means finished packaged equipment containing steel or aluminium may face CBAM reporting and carbon levy obligations.",
+   "action": "Review your imported product tariff codes against the proposed 417 downstream HS codes with Chinese suppliers.",
    "sources": [
     {
-     "title": "EU Commission Simplifies EU Taxonomy Criteria",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43a3pPLVZ6Y19tbk1DbXZSLW9IbnFJX28tbU51ZmhTb2pTNkl4MFFGUTEyc1NHYjZONE1UM0o0Y2lGQ3gxMVZYTUR6NDVjWWg3T2dlWDk4ZWFRSmZqUFpkajlEX1FOT05hejZCTzE5RXFpTlJrZ3c?oc=5",
-     "origin": "Impakter"
+     "title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
+     "origin": "Council, European Union"
     },
     {
-     "title": "Romania’s Forest Police Could Freeze Timber Passed Off as Low Risk",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Kc3hNTVFKQXM1UEM3dEtFd05kT2ZLcGl3eTdIREJNTHVJREpxUUhJQm9UYmVyU0htRHZrQVd2UGNubFltZFdIdEkwUm54MDE1MFFCRlN2NE5MTGxlQUNFS2FLcmhQWGFRdnVJSw?oc=5",
-     "origin": "Wood Central"
+     "title": "EU agrees to add 417 downstream products to CBAM scope",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYlNZVGxUQVgyaEViaGpRUjRLTjFWZ3dzZDl6a0tuV0Jub05BSkVHd0dMNk9DWjF1ZEhUa25NeGFlVkVvRGxrTUNyRG0za1dIWFdhbnNIbVVydEFQVURkMVFkMzRhTXk0MHVPVGUxeGY5UndRbDBWX2JDNDhJeEVPb0lXUQ?oc=5",
+     "origin": "EUROMETAL"
+    },
+    {
+     "title": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHh0UjlNT3lQN2I2OGV6LW9DQ1FGV3JDUW5YQUk0LWlhYmZNSkFGNGYzV256dHJYdDZUZTlUY3FqOVNMaExuVE5DbXRjTUMyUzdpbkNlR3E4WnJ0SElJSUZDMTM2S2dCSHJONFgxblppQ3lCSzgwQzB6X2FZTTY2cS1MbGgxRTFKdS1xMzRZTnhpVXhuc0JlZjI1NXdXdzYwdENnZ1R2cUp5d1hONk5iaQ?oc=5",
+     "origin": "ESG Today"
     }
    ]
   },
   {
-   "title": "Netherlands updates CSRD draft implementation decree",
+   "title": "China opens public inquiry on impact of expanded EU CBAM",
    "regs": [
-    "csrd"
+    "cbam"
    ],
-   "what": "The Dutch government published a revised draft decree transposing the EU CSRD, dropping previously proposed retroactive application provisions.",
-   "meaning": "Provides clarity on national implementation for EU entities within the revised CSRD turnover and headcount scope.",
-   "action": "Monitor national CSRD transposition timelines in key operating Member States.",
+   "what": "China launched a public consultation to gather industry feedback on the EU's proposed CBAM expansion and its potential trade impacts on Chinese exporters.",
+   "meaning": "Your Chinese suppliers may face domestic reporting adjustments or policy responses as Beijing evaluates counter-measures ahead of upcoming bilateral trade talks.",
+   "action": "Engage key Chinese manufacturing partners to assess their carbon data readiness for the expanded CBAM scope.",
    "sources": [
     {
-     "title": "Helpful Next Steps Towards Dutch CSRD Implementation: Retroactive Effect Abandoned",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGp0Mms1RHQzWVgzazVjQVU5UzRmRk1WUmc4c0tlWEhxb1hZOEhRbkg2NEJkR2FaZXVJWVhMd0lrZGhNcGxXLXFsQXZNMTdOYklIVFlfR0ZzSUl0Z3J1aU5UN1hMaFEwMVVId2lmSjdwMzlvWnYzWG01T1dKX1Q1LS11QVJ4S1RXNFFTMkszTkdHZ3ZWT2haWS1vbW9PVks4WjJDTmVCX1lVYjJtaUp1Yk81QzF6TUxfQmEwbnZlYWlXaW02ZnlfVVB0ckpmVkRtbjE2SktFVjZ4eHVPTzFBbUM5cXNaSXl2NmdWNQ?oc=5",
-     "origin": "Legal 500"
+     "title": "China seeks public opinion on EU carbon border mechanism's impact on trade",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FRlRmT1d0MzVoRk5obUg4NXZyY2ZnV2FIeWcwZnpjTUlKb0p5SjVwVUZfdjE2WkVtWkJwd2hKZkNhcFdMaC1MdUlSWURya0M4TUNDdmtXRzFlQXJNQlhQdExLTU1iYktsWl9LazA1cXlHS1I1Rks5ZV9OMTc?oc=5",
+     "origin": "Xinhua"
     },
     {
-     "title": "Update On Dutch CSRD Implementation: Revised Draft Implementation Decree Published And Submitted To Parliament",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPR00zaDFSQmFBYzQwRG9EdFdtMzhnRG9nbjJnNGVYMnh0VFk5ZXlTQWdDWV81UHk1c2I4Z0VJRnphTUZkSWltazF2OEFVOFBVbDlMSVJUZGFCcHRKRl9iMXJuTm0zbWJDOV9iRk1wN2JHeVF4bE1DUEtPd0ZzdGZLMW51VzFxSmhYLV9LdU5fWEFGMlBFdVhOM01DVDVXNWZsR2VONkhsZnl5Q3p2V1BXNVlVQURzaE1ncjJ1NjA4M2tMNS1ES3JJX3U5S2tHSG9iNjZOYTY3eVFZNmlkVnI0NnkybTQwcTRfZ01IU3ZUSDhuY1ByOXpIMzZoZDJPb3pHUlNNUDFGZmhYOXFXRzJ1Zm9n?oc=5",
-     "origin": "Legal 500"
+     "title": "China solicits views on countering EU carbon levy ahead of March talks",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1JXMDhNQmcxUnhFUnJnWmNheThmcF9RSmtBWk04c2NlOGFQWEd4THVEQ2Q3c3g3b3I3WHFVN3RydmFlS05IM1c2MzNiWmx2TkRUNG1pdmlDczg2SHQ0YUJwbjUzeXVDUk52Tk5tWllfRXNQdGJlQWFfZHdLVzN4NHZVb2FhNm5TcEtxWmk0WUFBRHJZRHJ2RVNJRTZ3akRKVnpmd3Bpd3R4M09BWXJmZDlHZDFvX3N2bmNlSHg5YUQwb18x0gHEAUFVX3lxTE1VendPNHRabDh6cG82Zm4zQmNGbm16TFdEb0tGS1BhQ1lkbkhSREstZFFXajFvY2pISjBfai1qbktlMHVxNl9jbEhHMTQ2dkxIV1hmSGhHOXNZOTd3T0VZNks2M2p5ZnY5eGEzckgtWGtmMWhfMlUxY0dKQ18taVlWa2NtaGJqdUZpMmFndDlqT3FuNmFMWkltTVNKdkZtbzNEUmxqNFdwRl85WGU3cmtndnRiZnd1NXRLSDBqa1lXUTluS0o?oc=5",
+     "origin": "South China Morning Post"
     }
    ]
   },
   {
-   "title": "Commission updates EUDR IT system and fixes errors",
-   "regs": [
-    "eudr"
-   ],
-   "what": "The European Commission updated the EUDR information system and corrected geolocation and declaration verification errors ahead of the December deadline.",
-   "meaning": "Finalises central portal readiness for due diligence statements if wood components or paper packaging fall within scope.",
-   "action": "Ensure supplier supply-chain mapping for relevant packaging materials is completed.",
-   "sources": [
-    {
-     "title": "EUDR rules introduce new customs requirements for international exporters starting December 30",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaUt3azliejdhQ0xNZkJjd2hibU16S09xN3hoTXR0SnZWNUE4elhEc1BrVG1vSnlLWEhWV0JFaEdHbWNEQ0ZQLWoyQTRSOUpqUjlRczdiMFp5YjVpSjA2UXU5VXRkMGljVmdxbDhoVS1haV9GQWhObF9qSmpvdmt2Z1VhbmdVTG1sWkNralJNTFk0eDhLZDFPU25QTzhpT1NiTGs5aWE1T254OFo4SnhrRElEa0o5OUxUSm1URnoyT2VaNk04MENDRGNFSlpsUjQ?oc=5",
-     "origin": "Canadian Biomass Magazine"
-    },
-    {
-     "title": "EU updates EUDR information system ahead of implementation",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM2xpbjhsTGtPRkRyZ1BxdDZLOHMydVF4cW5RX2xIRWhER0ZvUkpnSnFOS3VncUtmOW1WakxkVUJBeEhRYVRZaXRWYmJITC1pc0gxcDI0MDQ0OFMyeFNaMFdlNVBnZ3hCU2ppYUxNOVlwcG5yR0tCcUVDcnhTVnlpMzZoYUZLc1JLTHhpWXBOaTA3Z3I4UFZFNzk2VmZGdlItekE5NmlZWng5VS1oU19qSnNXX2s?oc=5",
-     "origin": "European Rubber Journal"
-    },
-    {
-     "title": "Commission corrects geolocation and declaration verification errors in the EUDR system",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFd0TGRBYkFjRVZPcVkyV0NHeXExNk5pakN4dnJFWnBYOGl6VFExWDN0N05BVEhpdlYtTDZTVjk4QnlPdGZKMTVNX1VLQ2drWnJqLVlEOTRoeWpwUXU3ZjhfWDZfRTI1QlEza1RTSmE2aXd0TEFmVDJsVDU0UWNQbGtpYVNPaVVZS3hSMmZycTZGOTI4YW5aa19qUjFHZWlaMGJfRzBUSVpsZVRKckJJN1l2VF93bEF1UUVn?oc=5",
-     "origin": "Informat.ro"
-    }
-   ]
-  },
-  {
-   "title": "Legal corrigendum published for Packaging and Packaging Waste Regulation",
+   "title": "EU co-legislators agree PPWR simplification measures for packaging producers",
    "regs": [
     "ppwr"
    ],
-   "what": "The EU published an official legal corrigendum correcting text in the Packaging and Packaging Waste Regulation (EU 2025/40).",
-   "meaning": "Provides technical corrections affecting compliance details for finished product packaging imported into the EU.",
-   "action": "Verify packaging specs against the updated legal text.",
+   "what": "EU institutions reached a provisional deal to cut administrative burdens and simplify packaging rules, alongside releasing a technical corrigendum to the regulation text.",
+   "meaning": "While aimed primarily at smaller producers, administrative streamlining will affect compliance obligations for finished product packaging imported into the EU.",
+   "action": "Monitor final text details to assess updated packaging compliance requirements for your imported products.",
    "sources": [
+    {
+     "title": "Simplification: Council and Parliament strike deal to cut red tape for small packaging producers",
+     "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+     "origin": "council-press"
+    },
     {
      "title": "CELEX:32025R0040R(08): Berichtigung der Verordnung (EU) 2025/40 des Europäischen Parlaments und des Rates vom 19. Dezember 2024 über Verpackungen und Verpackungsabfälle, zur Änderung der Verordnung (EU) 2019/1020 und der Richtlinie (EU) 2019/904 sowie zur Aufhebung der Richtlinie 94/62/EG (ABl. L…",
      "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R0040R(08)",
      "origin": "eurlex-legislation"
     }
    ]
+  },
+  {
+   "title": "EFRAG reconsiders CSRD reliefs; Netherlands updates draft transposition",
+   "regs": [
+    "csrd"
+   ],
+   "what": "EFRAG is reconsidering reporting relief provisions for non-EU entities, while the Netherlands submitted a revised CSRD draft decree to parliament, removing retroactive application.",
+   "meaning": "As an in-scope EU listed entity (>1,000 employees), national transposition details will dictate your exact financial year 2027 CSRD reporting requirements.",
+   "action": "Track national transposition timelines across key EU sales jurisdictions to align reporting preparation.",
+   "sources": [
+    {
+     "title": "EFRAG to rethink CSRD reporting reliefs for non-EU firms",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3BrX0lDOEtpR3c4clRpeGs0VklYWGMtYjQ4V1N3ZV8wV2YwRzNpZ3NNUFNWUlc2THlUbG01eExjR3RyVVUzTXdBSEpxMkpNTzMxRW5CYXVjazFGdHVsSjZXUU1qLWlrb3RCWDRIdW4wTjFrYVduaTlrYlRwMEtEV2d1VC1sdG9sdTZ0NkFBV2ZXV1pnMXd4RlBR?oc=5",
+     "origin": "Responsible Investor"
+    },
+    {
+     "title": "Helpful Next Steps Towards Dutch CSRD Implementation: Retroactive Effect Abandoned",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGp0Mms1RHQzWVgzazVjQVU5UzRmRk1WUmc4c0tlWEhxb1hZOEhRbkg2NEJkR2FaZXVJWVhMd0lrZGhNcGxXLXFsQXZNMTdOYklIVFlfR0ZzSUl0Z3J1aU5UN1hMaFEwMVVId2lmSjdwMzlvWnYzWG01T1dKX1Q1LS11QVJ4S1RXNFFTMkszTkdHZ3ZWT2haWS1vbW9PVks4WjJDTmVCX1lVYjJtaUp1Yk81QzF6TUxfQmEwbnZlYWlXaW02ZnlfVVB0ckpmVkRtbjE2SktFVjZ4eHVPTzFBbUM5cXNaSXl2NmdWNQ?oc=5",
+     "origin": "Legal 500"
+    }
+   ]
   }
  ],
  "watch": [
-  "Application of EUDR rules for large operators starting 30 December 2026.",
-  "Upcoming mandatory removable and replaceable battery requirements taking effect in early 2027.",
-  "Enforcement of Machinery Regulation requirements replacing the Machinery Directive in January 2027."
+  "Final formal adoption and published list of the 417 downstream HS codes added to CBAM.",
+  "Upcoming EUDR enforcement starting 30 December 2026 for packaging and wood elements.",
+  "EFRAG developments on revised ESRS standards ahead of the 2027 CSRD reporting scope."
  ],
  "based_on": 45
 }
