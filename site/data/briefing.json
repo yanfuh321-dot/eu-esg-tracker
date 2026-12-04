@@ -1,105 +1,58 @@
 {
- "generated_at": "2026-12-01T23:51:43Z",
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-04T05:56:29Z",
+ "model": "gemini-3.5-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "Provisional deal expands CBAM to downstream goods; PPWR red-tape relief agreed",
- "summary": "EU negotiators have reached a provisional agreement to extend CBAM to 417 downstream products from 2028, directly affecting imported finished goods. Meanwhile, co-legislators agreed on PPWR simplification measures for smaller producers. China has also opened a public consultation regarding the trade impacts of the expanded CBAM.",
+ "headline": "Provisional agreement expands CBAM to 417 downstream metal imports",
+ "summary": "EU negotiators have provisionally agreed to extend CBAM to 417 downstream steel and aluminium products starting in 2028. Co-legislators also provisionally agreed on simplified packaging rules. Importers should evaluate finished goods tariff codes to gauge future compliance obligations.",
  "items": [
   {
-   "title": "Provisional deal extends CBAM to 417 downstream products from 2028",
+   "title": "Provisional deal extends CBAM to 417 downstream goods",
    "regs": [
     "cbam"
    ],
-   "what": "EU co-legislators provisionally agreed to expand CBAM coverage to 417 downstream steel and aluminium products starting 1 January 2028, while retaining carbon leakage exemption reviews.",
-   "meaning": "Although you import finished tools rather than raw metals, downstream expansion means finished packaged equipment containing steel or aluminium may face CBAM reporting and carbon levy obligations.",
-   "action": "Review your imported product tariff codes against the proposed 417 downstream HS codes with Chinese suppliers.",
+   "what": "EU negotiators reached a provisional agreement to expand the Carbon Border Adjustment Mechanism to 417 downstream steel and aluminium products starting from 2028.",
+   "meaning": "Imported finished power tools and garden equipment containing steel or aluminium components may become subject to EU carbon import levies from 2028.",
+   "action": "Audit finished import tariff codes against the proposed downstream list to identify future CBAM liability.",
    "sources": [
     {
-     "title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb3dud1NSd214RzhtUDV4WjFlRk9DeDVZd0lEVnpPWVEyUWYwTjdJOWVSS25QWTBqenU2UnV1OG5oVk50Y3JLZWFUQ1lRSXU1Z09Mckw1MUdkdEowd3pVREhweHVIV2s3dlVvb1JLSEhhUFIycE1Uel9VVGN6dlNKaV9yMVFzX0FfSE1UUG90Mm00d2Z0aGJKa280aFVucXExU1M2ekFMNWJjYXdhanBfbE0tTVBxSUIwWXYwMm5jTkt1R1Q3eG1HTXpidDJjU2R1VUw4aDdpTnYwemtZUjdjVnJEX2c2bE01Z0pJ?oc=5",
-     "origin": "Council, European Union"
-    },
-    {
-     "title": "EU agrees to add 417 downstream products to CBAM scope",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYlNZVGxUQVgyaEViaGpRUjRLTjFWZ3dzZDl6a0tuV0Jub05BSkVHd0dMNk9DWjF1ZEhUa25NeGFlVkVvRGxrTUNyRG0za1dIWFdhbnNIbVVydEFQVURkMVFkMzRhTXk0MHVPVGUxeGY5UndRbDBWX2JDNDhJeEVPb0lXUQ?oc=5",
+     "title": "European Council, Parliament provisionally agree CBAM downstream extension",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFkwLTlLbzkxamRqdnRKbjFFRkZ6eWJyclBIa1RBSndGUGJsaEc0cWlQRWRiQmVkUFVUdS1HMXdQSXZIdmRjZmIwYlJoczJCWEphclJKdUJjbjZhVjNKR1d3Nm1wNnNJckl0T3BQRkFIMWVJelJKSXgxU1JuU1ozVWJydTIxREtKbHcyRnZpUEdmMkdQVmpYWkxMQ1g?oc=5",
      "origin": "EUROMETAL"
     },
     {
-     "title": "EU Reaches Deal to More Than Double CBAM Carbon Tax Scope to €265 Billion in Imports",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWHh0UjlNT3lQN2I2OGV6LW9DQ1FGV3JDUW5YQUk0LWlhYmZNSkFGNGYzV256dHJYdDZUZTlUY3FqOVNMaExuVE5DbXRjTUMyUzdpbkNlR3E4WnJ0SElJSUZDMTM2S2dCSHJONFgxblppQ3lCSzgwQzB6X2FZTTY2cS1MbGgxRTFKdS1xMzRZTnhpVXhuc0JlZjI1NXdXdzYwdENnZ1R2cUp5d1hONk5iaQ?oc=5",
-     "origin": "ESG Today"
-    }
-   ]
-  },
-  {
-   "title": "China opens public inquiry on impact of expanded EU CBAM",
-   "regs": [
-    "cbam"
-   ],
-   "what": "China launched a public consultation to gather industry feedback on the EU's proposed CBAM expansion and its potential trade impacts on Chinese exporters.",
-   "meaning": "Your Chinese suppliers may face domestic reporting adjustments or policy responses as Beijing evaluates counter-measures ahead of upcoming bilateral trade talks.",
-   "action": "Engage key Chinese manufacturing partners to assess their carbon data readiness for the expanded CBAM scope.",
-   "sources": [
-    {
-     "title": "China seeks public opinion on EU carbon border mechanism's impact on trade",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FRlRmT1d0MzVoRk5obUg4NXZyY2ZnV2FIeWcwZnpjTUlKb0p5SjVwVUZfdjE2WkVtWkJwd2hKZkNhcFdMaC1MdUlSWURya0M4TUNDdmtXRzFlQXJNQlhQdExLTU1iYktsWl9LazA1cXlHS1I1Rks5ZV9OMTc?oc=5",
-     "origin": "Xinhua"
+     "title": "EU agrees to extend CBAM to 417 downstream goods from 2028",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGV4VWdjeGx0dllwQWxaVHBHQTdjT3AzUkZLalp0MmlDb3VzZzVCeERPU0V5RmptRWR5WUJaX3g1dGIzRndlVGhEQ1lFcHMybzlRU2JSRUU4WWtfeGRwNWt4UmpkTS05RFpSWFZEbS02VU44Q2gwa1FBMnNhR0JyTExwMElONFpsdm9iMEpMOWlna2ZaelJlVEFKZ19LLTJuWnA2a21MNA?oc=5",
+     "origin": "BigMint"
     },
     {
-     "title": "China solicits views on countering EU carbon levy ahead of March talks",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1JXMDhNQmcxUnhFUnJnWmNheThmcF9RSmtBWk04c2NlOGFQWEd4THVEQ2Q3c3g3b3I3WHFVN3RydmFlS05IM1c2MzNiWmx2TkRUNG1pdmlDczg2SHQ0YUJwbjUzeXVDUk52Tk5tWllfRXNQdGJlQWFfZHdLVzN4NHZVb2FhNm5TcEtxWmk0WUFBRHJZRHJ2RVNJRTZ3akRKVnpmd3Bpd3R4M09BWXJmZDlHZDFvX3N2bmNlSHg5YUQwb18x0gHEAUFVX3lxTE1VendPNHRabDh6cG82Zm4zQmNGbm16TFdEb0tGS1BhQ1lkbkhSREstZFFXajFvY2pISjBfai1qbktlMHVxNl9jbEhHMTQ2dkxIV1hmSGhHOXNZOTd3T0VZNks2M2p5ZnY5eGEzckgtWGtmMWhfMlUxY0dKQ18taVlWa2NtaGJqdUZpMmFndDlqT3FuNmFMWkltTVNKdkZtbzNEUmxqNFdwRl85WGU3cmtndnRiZnd1NXRLSDBqa1lXUTluS0o?oc=5",
-     "origin": "South China Morning Post"
+     "title": "EU agrees carbon tax extension to imported bolts, washing machines",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjUyZ1hqWmJFWDN3dVAtbVlkU2hBcjhfU0FuWllrcGhpUlhEdE5Yam9zNDNQUGFMOWNNLVYyQXpGQW43cFVrcjlhLThUbDlLYTdTMThjRG14eEgwTzVfZ1JxTlNTVGliSDd6czdIbm0xS3hmNTBDWXpDWVZfLThDTVhORXMyWGloclFCYWtSdHhkdGtEV2R2VmNNam1mVVJqbXEzUWRGaHN1Z21iOXFFQk02RGJXRENLS2d4YmxIXzgtSERIMS1ocXFwbFBZUkRKNk1HV1c4X2hxYnpm0gHiAUFVX3lxTE9ZblBaMEZ6RFV0ZUlYYmxIRnhvWVBMX1F5R1p4WnI4UmZ2aXcwc1RJLWRzWm5tQ0Z1bk5qN0hhdTZWZ1hxNmN5RUE4S3pGWTdtYVVlVFdMdDFhQVZyWkIwVkxRZmRncHRTdF9CcnZhaXJxTWdzMm12cFF3RTEtVHlFZVFxcWc0eUcyaWpxQkp2U1FCUHlvUFpYVVhZYXYyQ2l2UGFRbmc3R3BMRXlvUjJZTXlJVWVIdXZZaWNGUG9kMjlabm9EZVFEN2FlMkJUV1cwX2VkSGExdGJfNFRLYnV0ZkE?oc=5",
+     "origin": "The Economic Times"
     }
    ]
   },
   {
-   "title": "EU co-legislators agree PPWR simplification measures for packaging producers",
+   "title": "Provisional deal reached on packaging rules simplification",
    "regs": [
     "ppwr"
    ],
-   "what": "EU institutions reached a provisional deal to cut administrative burdens and simplify packaging rules, alongside releasing a technical corrigendum to the regulation text.",
-   "meaning": "While aimed primarily at smaller producers, administrative streamlining will affect compliance obligations for finished product packaging imported into the EU.",
-   "action": "Monitor final text details to assess updated packaging compliance requirements for your imported products.",
+   "what": "EU institutions reached a provisional agreement on Packaging and Packaging Waste Regulation revisions to simplify requirements for small packaging producers.",
+   "meaning": "Revisions clarify packaging standards for finished products imported into the EU, confirming ongoing focus on packaging recyclability.",
+   "action": "Ensure Chinese manufacturing suppliers align export packaging with upcoming EU recyclability standards.",
    "sources": [
     {
      "title": "Simplification: Council and Parliament strike deal to cut red tape for small packaging producers",
      "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
      "origin": "council-press"
-    },
-    {
-     "title": "CELEX:32025R0040R(08): Berichtigung der Verordnung (EU) 2025/40 des Europäischen Parlaments und des Rates vom 19. Dezember 2024 über Verpackungen und Verpackungsabfälle, zur Änderung der Verordnung (EU) 2019/1020 und der Richtlinie (EU) 2019/904 sowie zur Aufhebung der Richtlinie 94/62/EG (ABl. L…",
-     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R0040R(08)",
-     "origin": "eurlex-legislation"
-    }
-   ]
-  },
-  {
-   "title": "EFRAG reconsiders CSRD reliefs; Netherlands updates draft transposition",
-   "regs": [
-    "csrd"
-   ],
-   "what": "EFRAG is reconsidering reporting relief provisions for non-EU entities, while the Netherlands submitted a revised CSRD draft decree to parliament, removing retroactive application.",
-   "meaning": "As an in-scope EU listed entity (>1,000 employees), national transposition details will dictate your exact financial year 2027 CSRD reporting requirements.",
-   "action": "Track national transposition timelines across key EU sales jurisdictions to align reporting preparation.",
-   "sources": [
-    {
-     "title": "EFRAG to rethink CSRD reporting reliefs for non-EU firms",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ3BrX0lDOEtpR3c4clRpeGs0VklYWGMtYjQ4V1N3ZV8wV2YwRzNpZ3NNUFNWUlc2THlUbG01eExjR3RyVVUzTXdBSEpxMkpNTzMxRW5CYXVjazFGdHVsSjZXUU1qLWlrb3RCWDRIdW4wTjFrYVduaTlrYlRwMEtEV2d1VC1sdG9sdTZ0NkFBV2ZXV1pnMXd4RlBR?oc=5",
-     "origin": "Responsible Investor"
-    },
-    {
-     "title": "Helpful Next Steps Towards Dutch CSRD Implementation: Retroactive Effect Abandoned",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcGp0Mms1RHQzWVgzazVjQVU5UzRmRk1WUmc4c0tlWEhxb1hZOEhRbkg2NEJkR2FaZXVJWVhMd0lrZGhNcGxXLXFsQXZNMTdOYklIVFlfR0ZzSUl0Z3J1aU5UN1hMaFEwMVVId2lmSjdwMzlvWnYzWG01T1dKX1Q1LS11QVJ4S1RXNFFTMkszTkdHZ3ZWT2haWS1vbW9PVks4WjJDTmVCX1lVYjJtaUp1Yk81QzF6TUxfQmEwbnZlYWlXaW02ZnlfVVB0ckpmVkRtbjE2SktFVjZ4eHVPTzFBbUM5cXNaSXl2NmdWNQ?oc=5",
-     "origin": "Legal 500"
     }
    ]
   }
  ],
  "watch": [
-  "Final formal adoption and published list of the 417 downstream HS codes added to CBAM.",
-  "Upcoming EUDR enforcement starting 30 December 2026 for packaging and wood elements.",
-  "EFRAG developments on revised ESRS standards ahead of the 2027 CSRD reporting scope."
+  "Formal adoption by the European Parliament and Council of the provisional CBAM downstream expansion deal.",
+  "Publication of the definitive list of tariff codes included in the 2028 CBAM scope extension.",
+  "Upcoming EUDR application deadline on 30 December 2026 for large and medium operators."
  ],
  "based_on": 45
 }
