@@ -58,12 +58,12 @@
   },
   "espr": {
    "hash": "42b81a1778a7",
-   "date": "2026-11-16",
+   "date": "2026-12-05",
    "model": "gemini-3.5-flash"
   },
   "batteries": {
    "hash": "238b937632a9",
-   "date": "2026-11-16",
+   "date": "2026-12-05",
    "model": "gemini-3.5-flash"
   },
   "forced-labour": {
@@ -93,7 +93,7 @@
   },
   "ppwr": {
    "hash": "3af43d3bae3d",
-   "date": "2026-11-16",
+   "date": "2026-12-05",
    "model": "gemini-3.5-flash"
   },
   "conflict-minerals": {
@@ -181,22 +181,6 @@
    "proposed_on": "2026-12-04"
   },
   {
-   "reg": "taxonomy",
-   "type": "add_date",
-   "reason": "On 27 November 2026, the European Commission adopted amended criteria designed to streamline EU Taxonomy compliance rules and cut duplicative reporting requirements.",
-   "sources": [
-    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWNpaUJKdHJpcjNyMWh0bmJqeFhydVg5RzB1RXRzVXdhR05ZNk5LeUdSVXV6OHc0Q1A3V0dBTGlDTWx0N2tPZFhXT19EZVBrSDMtM09LbHBLSUZMNU5TSDY1V1dLZjRlQjZLMVcyZkVrVVVyU0pNcWZZREJmQ0dTWEVKdEZ2blhMLVNLY0hiMnFmYWhrVEVLRXMwdmF2WE5BMHNmb2JHbw?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-11-27",
-   "label": "Commission adopts amended criteria to simplify EU Taxonomy rules",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "1e7dcbfbe07728",
-   "proposed_on": "2026-12-04"
-  },
-  {
    "reg": "ets",
    "type": "add_date",
    "reason": "The EU and the UK reached an agreement on 23 November 2026 to link their emissions trading schemes starting in 2028.",
@@ -211,6 +195,22 @@
    "checked_with_search": false,
    "fp": "f7645fd2de07bb",
    "proposed_on": "2026-12-04"
+  },
+  {
+   "reg": "taxonomy",
+   "type": "add_date",
+   "reason": "On 27 November 2026, the European Commission adopted amended criteria to streamline and simplify the EU Taxonomy rules.",
+   "sources": [
+    "https://www.esgtoday.com/eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-simplifies-eu-taxonomy-criteria-to-classify-sustainable-activities",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWNpaUJKdHJpcjNyMWh0bmJqeFhydVg5RzB1RXRzVXdhR05ZNk5LeUdSVXV6OHc0Q1A3V0dBTGlDTWx0N2tPZFhXT19EZVBrSDMtM09LbHBLSUZMNU5TSDY1V1dLZjRlQjZLMVcyZkVrVVVyU0pNcWZZREJmQ0dTWEVKdEZ2blhMLVNLY0hiMnFmYWhrVEVLRXMwdmF2WE5BMHNmb2JHbw?oc=5"
+   ],
+   "confidence": "high",
+   "date": "2026-11-27",
+   "label": "commission adopts amended criteria to simplify taxonomy",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "1e7dcbfbe07728",
+   "proposed_on": "2026-12-05"
   }
  ],
  "dismissed": {},
@@ -247,7 +247,7 @@
   }
  ],
  "search_refused": "2026-11-28",
- "last_briefing": "2026-12-04",
- "last_proposals": "2026-12-04",
+ "last_briefing": "2026-12-05",
+ "last_proposals": "2026-12-05",
  "pr_seen_open": true
 }
