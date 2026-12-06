@@ -1,50 +1,71 @@
 {
- "generated_at": "2026-12-05T14:20:48Z",
+ "generated_at": "2026-12-06T22:22:11Z",
  "model": "gemini-3.5-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "Provisional deal extends CBAM to downstream metal goods from 2028",
- "summary": "EU negotiators reached a provisional agreement to expand CBAM to 417 downstream steel and aluminium products starting from 2028. Meanwhile, Germany clarified pragmatic EUDR national enforcement rules, and Parliament reported on proposed EU Batteries Regulation simplifications.",
+ "headline": "EU provisional deal expands CBAM to downstream goods from 2028",
+ "summary": "EU negotiators provisionally agreed to expand CBAM to 417 downstream steel and aluminium products from 2028, directly impacting finished tool imports. Meanwhile, EU institutions advanced packaging rule simplifications and discussed Battery Regulation administrative reliefs. Germany also clarified pragmatic national EUDR enforcement.",
  "items": [
   {
-   "title": "Provisional agreement to expand CBAM to 417 downstream products",
+   "title": "Provisional EU deal expands CBAM to 417 downstream products",
    "regs": [
     "cbam"
    ],
-   "what": "EU institutions reached a provisional political agreement to extend the Carbon Border Adjustment Mechanism to 417 downstream steel and aluminium product categories starting in 2028.",
-   "meaning": "Importers of finished manufactured goods containing steel or aluminium may face direct CBAM reporting and financial obligations for non-EU imports from 2028.",
-   "action": "Audit imported product tariff codes against the expanded list and map embedded carbon data with Chinese suppliers.",
+   "what": "EU institutions provisionally agreed to extend the Carbon Border Adjustment Mechanism to 417 downstream steel and aluminium product categories starting in 2028.",
+   "meaning": "Imports of finished power tools and equipment containing steel or aluminium may incur carbon costs and require embedded emissions tracking from Chinese suppliers.",
+   "action": "Screen imported tool HS codes against the expanded CBAM list and engage suppliers on carbon accounting.",
    "sources": [
+    {
+     "title": "EU agrees to extend CBAM to 417 downstream goods from 2028",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWGV4VWdjeGx0dllwQWxaVHBHQTdjT3AzUkZLalp0MmlDb3VzZzVCeERPU0V5RmptRWR5WUJaX3g1dGIzRndlVGhEQ1lFcHMybzlRU2JSRUU4WWtfeGRwNWt4UmpkTS05RFpSWFZEbS02VU44Q2gwa1FBMnNhR0JyTExwMElONFpsdm9iMEpMOWlna2ZaelJlVEFKZ19LLTJuWnA2a21MNA?oc=5",
+     "origin": "BigMint"
+    },
     {
      "title": "European Council, Parliament provisionally agree CBAM downstream extension",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFkwLTlLbzkxamRqdnRKbjFFRkZ6eWJyclBIa1RBSndGUGJsaEc0cWlQRWRiQmVkUFVUdS1HMXdQSXZIdmRjZmIwYlJoczJCWEphclJKdUJjbjZhVjNKR1d3Nm1wNnNJckl0T3BQRkFIMWVJelJKSXgxU1JuU1ozVWJydTIxREtKbHcyRnZpUEdmMkdQVmpYWkxMQ1g?oc=5",
      "origin": "EUROMETAL"
     },
     {
-     "title": "EU Extends Carbon Border Levy to 417 Steel, Aluminium Downstream Goods From 2028",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jcGVoUTBkUHVYVERVeXpSSmpmRUQwOUJtQ0I1RnNCZE9zdlZGbVZWMmdUazVZSlZJdTJaTUpxenhlYlRVdWxaMWEzRHZ5WW9qS3gyQk5RdjBiMzA3WFVn?oc=5",
-     "origin": "ESG News"
+     "title": "EU agrees carbon tax extension to imported bolts, washing machines",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUjUyZ1hqWmJFWDN3dVAtbVlkU2hBcjhfU0FuWllrcGhpUlhEdE5Yam9zNDNQUGFMOWNNLVYyQXpGQW43cFVrcjlhLThUbDlLYTdTMThjRG14eEgwTzVfZ1JxTlNTVGliSDd6czdIbm0xS3hmNTBDWXpDWVZfLThDTVhORXMyWGloclFCYWtSdHhkdGtEV2R2VmNNam1mVVJqbXEzUWRGaHN1Z21iOXFFQk02RGJXRENLS2d4YmxIXzgtSERIMS1ocXFwbFBZUkRKNk1HV1c4X2hxYnpm0gHiAUFVX3lxTE9ZblBaMEZ6RFV0ZUlYYmxIRnhvWVBMX1F5R1p4WnI4UmZ2aXcwc1RJLWRzWm5tQ0Z1bk5qN0hhdTZWZ1hxNmN5RUE4S3pGWTdtYVVlVFdMdDFhQVZyWkIwVkxRZmRncHRTdF9CcnZhaXJxTWdzMm12cFF3RTEtVHlFZVFxcWc0eUcyaWpxQkp2U1FCUHlvUFpYVVhZYXYyQ2l2UGFRbmc3R3BMRXlvUjJZTXlJVWVIdXZZaWNGUG9kMjlabm9EZVFEN2FlMkJUV1cwX2VkSGExdGJfNFRLYnV0ZkE?oc=5",
+     "origin": "The Economic Times"
     }
    ]
   },
   {
-   "title": "Parliament committee reports on EU Batteries Regulation simplification",
+   "title": "EU advances Battery Regulation administrative burden simplification report",
    "regs": [
     "batteries"
    ],
-   "what": "The European Parliament's environment committee published a report on proposed amendments to simplify administrative burdens under the EU Batteries Regulation.",
-   "meaning": "Signals potential administrative relief for battery platform compliance, though key 2027 deadlines for replaceability and battery passports remain ahead.",
-   "action": "Review internal battery platform compliance workflows against proposed burden-reduction measures.",
+   "what": "The European Parliament published a committee report on proposed amendments simplifying requirements and reducing administrative burdens under the EU Battery Regulation.",
+   "meaning": "May offer compliance reliefs for your battery platform ahead of upcoming 2027 mandates regarding removable batteries and battery passports.",
+   "action": "Review proposed simplification details to assess potential operational impacts on battery platform documentation.",
    "sources": []
   },
   {
-   "title": "Germany clarifies EUDR enforcement policy and inspection powers",
+   "title": "EU deal simplifies packaging rules under PPWR",
+   "regs": [
+    "ppwr"
+   ],
+   "what": "EU co-legislators reached a provisional agreement to simplify Packaging and Packaging Waste Regulation requirements and cut red tape for smaller producers.",
+   "meaning": "Eases compliance overhead for packaging, though core product packaging sustainability requirements still apply to imported packaged goods.",
+   "action": "Assess supplier packaging compliance processes against the revised administrative requirements.",
+   "sources": [
+    {
+     "title": "Simplification: Council and Parliament strike deal to cut red tape for small packaging producers",
+     "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
+     "origin": "council-press"
+    }
+   ]
+  },
+  {
+   "title": "Germany clarifies pragmatic national enforcement approach for EUDR",
    "regs": [
     "eudr"
    ],
-   "what": "German authorities confirmed that accidental declaration errors will not trigger penalties and removed off-hours inspection powers from national legislation implementing the EUDR.",
-   "meaning": "Reduces immediate enforcement risks in Germany, though mandatory EUDR obligations for timber and packaging still apply from 30 December 2026.",
-   "action": "Continue preparing due diligence statements for wood and packaging components ahead of the December deadline.",
+   "what": "German authorities clarified accidental declaration errors will not face penalties and parliament removed off-hours inspection powers from national EUDR implementation law.",
+   "meaning": "Reduces enforcement risks in Germany for imported paper, cardboard packaging, or wooden components, signalling a focus on severe non-compliance.",
+   "action": "Maintain due diligence collection for wood and paper packaging from Chinese suppliers.",
    "sources": [
     {
      "title": "German ministry rejects 'false reports' on EUDR: no penalties for accidental declaration errors, on-site checks only in exceptional cases",
@@ -60,9 +81,9 @@
   }
  ],
  "watch": [
-  "Final formal adoption of the CBAM downstream extension by the European Parliament and Council.",
-  "The upcoming EUDR application date on 30 December 2026 for large and medium operators.",
-  "Legislative progress on proposed simplification amendments to the EU Batteries Regulation."
+  "Final formal adoption and publication of the downstream CBAM extension text.",
+  "Progress on the EU Battery Regulation simplification proposal through parliamentary votes.",
+  "Upcoming EUDR application deadline on 30 December 2026 for large and medium operators."
  ],
  "based_on": 45
 }
