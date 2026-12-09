@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-08T16:42:26Z",
+ "generated_at": "2026-12-09T18:56:58Z",
  "items": [
+  {
+   "id": "a31abeccb3e3",
+   "group": "proposal",
+   "sources": [
+    {
+     "item": "2bbfcb7b417957de",
+     "title": "ETS Council draft: Ireland presents export solution for CBAM sectors",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUdMMUc5N2RNbDBYOGxaak1nOERMNUxNTlh5NnVBVVNIdVMyOHY5T2NFZzRpdUQwZWI0MXdRUWFkMEFmNmhQOVVyNjNhRzEzbXpzcTBVUFVQdlpia25OUlVnUk5OYnVGX3Jzb2lucmg4d2FULW5hcXY4YUkwTnFXRk15SXYwZkJGSTFzWmpkQjdYTUh5OVV4dXNvOXdVcjBGOF9HQg?oc=5",
+     "origin": "Table.Briefings",
+     "published": "2026-12-09T04:41:11Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "cbam"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-09T18:56:58Z",
+   "updated": "2026-12-09T18:56:58Z",
+   "date": "2026-12-09",
+   "regs": [
+    "cbam"
+   ],
+   "title": "ETS Council draft: Ireland presents export solution for CBAM sectors",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUUdMMUc5N2RNbDBYOGxaak1nOERMNUxNTlh5NnVBVVNIdVMyOHY5T2NFZzRpdUQwZWI0MXdRUWFkMEFmNmhQOVVyNjNhRzEzbXpzcTBVUFVQdlpia25OUlVnUk5OYnVGX3Jzb2lucmg4d2FULW5hcXY4YUkwTnFXRk15SXYwZkJGSTFzWmpkQjdYTUh5OVV4dXNvOXdVcjBGOF9HQg?oc=5",
+   "origin": "Table.Briefings",
+   "official": false,
+   "publishers": 1,
+   "mentions": [],
+   "visible": false
+  },
+  {
+   "id": "fee714b83ca5",
+   "group": "legal",
+   "sources": [
+    {
+     "item": "74a7d818a85e5371",
+     "title": "REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2015/757 and (EU) 2023/1805 to simplify and streamline monitoring, reporting and verification and to align with revisions of the EU Emissions Trading System - A10-0335/2026",
+     "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0335_EN.html",
+     "origin": "European Parliament, Environment committee (ENVI)",
+     "published": "2026-12-09T08:13:24Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "ets"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-09T18:56:58Z",
+   "updated": "2026-12-09T18:56:58Z",
+   "date": "2026-12-09",
+   "regs": [
+    "ets"
+   ],
+   "title": "REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) 2015/757 and (EU) 2023/1805 to simplify and streamline monitoring, reporting and verification and to align with revisions of the EU Emissions Trading System - A10-0335/2026",
+   "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0335_EN.html",
+   "origin": "European Parliament, Environment committee (ENVI)",
+   "official": true,
+   "publishers": 1,
+   "mentions": [],
+   "visible": true
+  },
+  {
+   "id": "71242f531703",
+   "group": "proposal",
+   "sources": [
+    {
+     "item": "5c8bde00f600b45e",
+     "title": "ADDENDUM on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982…",
+     "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf",
+     "origin": "European Parliament, Environment committee (ENVI)",
+     "published": "2026-12-09T11:13:53Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "ppwr"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-09T18:56:58Z",
+   "updated": "2026-12-09T18:56:58Z",
+   "date": "2026-12-09",
+   "regs": [
+    "ppwr"
+   ],
+   "title": "ADDENDUM on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982…",
+   "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf",
+   "origin": "European Parliament, Environment committee (ENVI)",
+   "official": true,
+   "publishers": 1,
+   "mentions": [],
+   "visible": true
+  },
   {
    "id": "1e63cce1cbe7",
    "group": "decision",
@@ -17,10 +113,23 @@
       "espr"
      ],
      "mentions": []
+    },
+    {
+     "item": "53e94c29ae740c0e",
+     "title": "Siemens stock: Subaru adopts digital product passport for EU vehicles",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZDUyQ3NGbklVR29id2hUT2ZRaU9VM1EzQm55WlV2cEkwLW9BWUF6QlFkdGxHenItN2I2bFZVN1MyRVJCdy02ZVRqdzczeDllREZ3ZnctMTFpczZQTk9rb3EwVEs3Zlh6OEx0SEJPMVU4VGZuNEU5VGJaa3I2RXpzeDVxdkEzUld1SzNHdjc3Snd1YjNXQm1pS3l3Wlc1RUlhdGthTlRLVm1IQ1BqQjNfeWFQQmxwSWUwMlNzVWJHTDJJbjZoQmZ6M1VwMA?oc=5",
+     "origin": "ad-hoc-news.de",
+     "published": "2026-12-08T16:43:40Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "espr"
+     ],
+     "mentions": []
     }
    ],
    "first_seen": "2026-12-08T16:42:26Z",
-   "updated": "2026-12-08T16:42:26Z",
+   "updated": "2026-12-09T18:56:58Z",
    "date": "2026-12-08",
    "regs": [
     "espr"
@@ -29,7 +138,52 @@
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObzZTMzdUNXdYazhFMldBa3A1UUZGdXZBWFVXSjhDNXliMHJfbk9ZYWNpMHEwMDBLMW1rSVRiaU5kMGwtTE1KMmszQV9zdUtBd0g3X1BfOTNsMmhzTTVFVDVVV3pONFNLdkRTeDlTX0Y3WlZHNmJTcElNNzJ4Z1dFNkVGeVlFcmFyWS12aXlmZXlsQlpDSXc?oc=5",
    "origin": "Engineering.com",
    "official": false,
-   "publishers": 1,
+   "publishers": 2,
+   "mentions": [],
+   "visible": true
+  },
+  {
+   "id": "1bd4bcdf8901",
+   "group": "delay",
+   "sources": [
+    {
+     "item": "eeb0aa96b57f6455",
+     "title": "Netherlands delays implementation of the Gender Pay Transparency Directive",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbEZ1ckVjcXl1OXNXRmptVW1YaktrYm5WRlozdGlONkdOY1lJakhfUG1qUG5pTzNmemxUR05SZkp2cGZfS09BVWJBLXV0UmRLMnFSR29vVTVDLWxHeTYwWEZNd2FXSlBVOXRaTG1VRndvWVJXdmdwZ3dNUFg4eHhXLXIxckp2MXdpN0xOV0JycWtPQ2hTSmtQYXF4T2tTVmg2M1BNTnBzdWZKd1psYTJ6VGZjQlgwZzV0TFROOUpYenpuX3VWbV9FeTBqb1lDMWFxYURQMVJMWjVTc0wzcWxhbU1LbnZXS2VEQ3UwUjYtZmpzY0p3enc?oc=5",
+     "origin": "DLA Piper GENIE",
+     "published": "2026-12-01T15:56:25Z",
+     "official": false,
+     "strong": false,
+     "regs": [
+      "pay-transparency"
+     ],
+     "mentions": []
+    },
+    {
+     "item": "4a835129dbd0c1e1",
+     "title": "November EU Pay Transparency Update: Finland Advances, Dutch Delay",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlJSXzNPTFJnQVFZWTdTbktscGM5VjgwNmdsT2x5WmV5dEJRVEUwOXZ4Y191N2VfVEk3R0VVb2cySXUwWW1jSThkT0w2eWxPalNXVlZYNzcwMWprdmhvUzRteE1HUTdYSVlUNC1Wd0d1NERrUEF2d3NLNUpIMGxJLTlXRkVQdFFjb0xqSHFfeHljRU9w?oc=5",
+     "origin": "Trusaic",
+     "published": "2026-12-08T14:09:14Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "pay-transparency"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-01T23:51:40Z",
+   "updated": "2026-12-09T18:56:58Z",
+   "date": "2026-12-08",
+   "regs": [
+    "pay-transparency"
+   ],
+   "title": "November EU Pay Transparency Update: Finland Advances, Dutch Delay",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlJSXzNPTFJnQVFZWTdTbktscGM5VjgwNmdsT2x5WmV5dEJRVEUwOXZ4Y191N2VfVEk3R0VVb2cySXUwWW1jSThkT0w2eWxPalNXVlZYNzcwMWprdmhvUzRteE1HUTdYSVlUNC1Wd0d1NERrUEF2d3NLNUpIMGxJLTlXRkVQdFFjb0xqSHFfeHljRU9w?oc=5",
+   "origin": "Trusaic",
+   "official": false,
+   "publishers": 2,
    "mentions": [],
    "visible": false
   },
@@ -220,6 +374,19 @@
      "mentions": []
     },
     {
+     "item": "445ee73fa58ddee1",
+     "title": "The AEA rejects the EU agreement on the CBAM because it puts industry back to square one",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPR21ILTdEdVNZZFNKTTRqWVpkQUZOd1pWQ25xczk1RUFIeUY2S1psU1ctM3Z4TGZadk1MVWxjYUpzMDYxRndVeVBkekJRMVJ2d2YtTW56Yl82S1l2R1ptZTlYcGttaWhrdVlGdUkxd3lHaHJlR0hocUh4YjVHRHFodGVpNmUxWlVLNWJ4OUIzUDE5YVMzcFV2NWt6azgzei1SM3Vxak4tWWJNYmoyMXp2b1h1NlZZWVhSUFVXRDltb2VwcTJwSlpuMFVid19TZnBCZDhTcG53RUw5Z9IB3wFBVV95cUxObkp1OXJoZ25OLTZ1eWx4OGtzekFLSW1rcEFEYmIxX1VoTWJKekpwd0t5dW8wT24zOFNtU0pBVE5obWNvNHAzZ2VoY1daR3doU0N0QXpqRkpFMGI0MzN5VDh3ODVHdHFha1Bmd2RvcHYyS2hoUEN4RGswQmxzWGxyeUd2R1RGb3RSLVB0R0d3bTh1TEJvS1NuR29GdzN0QzBrVHNfNjRyT3pwRzV4LVZxSGZySkZtN2tJLTNyR3ZWZU8zVGJsemVJSzFmTWxNeVhObW1lZ0RyZDVHNFpSS3RB?oc=5",
+     "origin": "Demócrata",
+     "published": "2026-12-04T10:20:35Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "cbam"
+     ],
+     "mentions": []
+    },
+    {
      "item": "567135ff48e3fb14",
      "title": "Highlights - Vote on the provisional agreement on the CBAM revision - Committee on the Environment, Public Health and Food Safety",
      "link": "https://www.europarl.europa.eu/committees/en/product/product-details/20261202CAN80039",
@@ -231,10 +398,23 @@
       "cbam"
      ],
      "mentions": []
+    },
+    {
+     "item": "f9fa04c199bd117e",
+     "title": "European Council and Parliament Reach Agreement to Extend EU CBAM Scope to Downstream Products",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5",
+     "origin": "Environment, Land & Resources",
+     "published": "2026-12-08T14:23:25Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "cbam"
+     ],
+     "mentions": []
     }
    ],
    "first_seen": "2026-12-01T23:51:40Z",
-   "updated": "2026-12-07T16:58:34Z",
+   "updated": "2026-12-09T18:56:58Z",
    "date": "2026-12-07",
    "regs": [
     "cbam"
@@ -243,7 +423,7 @@
    "link": "https://www.europarl.europa.eu/committees/en/product/product-details/20261202CAN80039",
    "origin": "European Parliament, Environment committee (ENVI)",
    "official": true,
-   "publishers": 15,
+   "publishers": 17,
    "mentions": [],
    "visible": true
   },
@@ -443,38 +623,6 @@
    "title": "Euratex Pushes Back on EU Textile Ecodesign Rules",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORDZyV00tRVRtTFY0Rk4xdTd5UjB0SGVpbTE0M1o0SGtlNjNIRWdSZkNrWFJOWDNycmxodldEX0R6aXBtbEVMNHBqT29pbV9hcmMyOHpSVXlmUG9zSC10NEtOSHktLTZLLVFzVDJfcXl5ZDA3Rnc2NnZ5bkphc1VkZHMtRnNhQ2dUa20xTg?oc=5",
    "origin": "Wisevoter",
-   "official": false,
-   "publishers": 1,
-   "mentions": [],
-   "visible": false
-  },
-  {
-   "id": "1bd4bcdf8901",
-   "group": "delay",
-   "sources": [
-    {
-     "item": "eeb0aa96b57f6455",
-     "title": "Netherlands delays implementation of the Gender Pay Transparency Directive",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbEZ1ckVjcXl1OXNXRmptVW1YaktrYm5WRlozdGlONkdOY1lJakhfUG1qUG5pTzNmemxUR05SZkp2cGZfS09BVWJBLXV0UmRLMnFSR29vVTVDLWxHeTYwWEZNd2FXSlBVOXRaTG1VRndvWVJXdmdwZ3dNUFg4eHhXLXIxckp2MXdpN0xOV0JycWtPQ2hTSmtQYXF4T2tTVmg2M1BNTnBzdWZKd1psYTJ6VGZjQlgwZzV0TFROOUpYenpuX3VWbV9FeTBqb1lDMWFxYURQMVJMWjVTc0wzcWxhbU1LbnZXS2VEQ3UwUjYtZmpzY0p3enc?oc=5",
-     "origin": "DLA Piper GENIE",
-     "published": "2026-12-01T15:56:25Z",
-     "official": false,
-     "strong": false,
-     "regs": [
-      "pay-transparency"
-     ],
-     "mentions": []
-    }
-   ],
-   "first_seen": "2026-12-01T23:51:40Z",
-   "updated": "2026-12-01T23:51:40Z",
-   "date": "2026-12-01",
-   "regs": [
-    "pay-transparency"
-   ],
-   "title": "Netherlands delays implementation of the Gender Pay Transparency Directive",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbEZ1ckVjcXl1OXNXRmptVW1YaktrYm5WRlozdGlONkdOY1lJakhfUG1qUG5pTzNmemxUR05SZkp2cGZfS09BVWJBLXV0UmRLMnFSR29vVTVDLWxHeTYwWEZNd2FXSlBVOXRaTG1VRndvWVJXdmdwZ3dNUFg4eHhXLXIxckp2MXdpN0xOV0JycWtPQ2hTSmtQYXF4T2tTVmg2M1BNTnBzdWZKd1psYTJ6VGZjQlgwZzV0TFROOUpYenpuX3VWbV9FeTBqb1lDMWFxYURQMVJMWjVTc0wzcWxhbU1LbnZXS2VEQ3UwUjYtZmpzY0p3enc?oc=5",
-   "origin": "DLA Piper GENIE",
    "official": false,
    "publishers": 1,
    "mentions": [],
@@ -692,6 +840,19 @@
      "mentions": []
     },
     {
+     "item": "319f233b59a3531f",
+     "title": "EU Consults on Annual CBAM Declaration Rules",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9HbTUyd08wenZoZjAwb2dGY0hKUEFXR3RCOE1WNW5kckRSZDVZbVpiSDdNN2JXSGxXZVowUHlVeEYwNWNBRVU2OE1aSWJFODJUa243bzFPM0l0ZC1xb3VGU2JB?oc=5",
+     "origin": "HKTDC Research",
+     "published": "2026-12-02T08:36:42Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "cbam"
+     ],
+     "mentions": []
+    },
+    {
      "item": "3d67d6d418898ea8",
      "title": "China consults businesses on impact of EU CBAM on trade",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNUxfOHBYMm4zcE1zc1hFRC1YTFYzUFNJMFRyQVgxbkwzOElxVnFzVEYtd3VXVGVOR2hmeVRXclFBZkE0cWtVdWU5OE5NNjFUTHNmZFlEMExrTmg3MV81Q2s3czRCbF9hRmplcTdxWGtaOV9iWHhlTmExV3EzckplMWFTbzd1Zkh0YVRR0gGQAUFVX3lxTE9qdWc0QVlEeFE4eFRZSjhlNEYwdHRrcy1hUEttTUNFYW1VSGJON0pZZmk4Tm96Y3k4QWFjYnNsT0t1cXNYb1psRkM1bjVMYjNmTDJJUk9WcC1KNnBhMzB3M1VGS2hXRk1Tc0c5SjVtWGhiQkhsX2todGFBQ3FqTjdhOUI2ZllEUVl5UXo1M3dhMg?oc=5",
@@ -706,7 +867,7 @@
     }
    ],
    "first_seen": "2026-11-27T15:03:41Z",
-   "updated": "2026-12-03T04:59:45Z",
+   "updated": "2026-12-09T18:56:58Z",
    "date": "2026-11-26",
    "regs": [
     "cbam"
@@ -715,7 +876,7 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSjlzLXJPQzJtbnplbWhjdklSS2V0UXF1NnpjRUM4X3V6ak9nMWxpaVhUcFU3ZU5LenE3clBua3BzM3l4aENjdGNDSjdYb1Z5WFZkTDFINnF2UmVaR2N1MHIxWW9jYWdha3JSRE5rOEV2YlN5QnJDdjhDcG91a1pMT3JCb2tzbUdKaE1KWmo4ekE4eG1aMmdKUFpoNk5TOXdPNG9n?oc=5",
    "origin": "IndexBox",
    "official": false,
-   "publishers": 4,
+   "publishers": 5,
    "mentions": [],
    "visible": true
   },
