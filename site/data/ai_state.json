@@ -147,25 +147,7 @@
    "model": "gemini-3.6-flash"
   }
  },
- "pending": [
-  {
-   "reg": "cbam",
-   "type": "change_date",
-   "reason": "The Council and European Parliament reached a provisional agreement to extend CBAM to downstream products on 8 December 2026.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZzJyTE15S0pUd2Zod3E3MEJSSkNhZW5VVWRWc2NuOFhvYzBTQ2hQM1BwdldRVFMtdUFTd2tWLVA3ZmRIanEtQXkxNVNPd2R4Q3BPdTVveXdsY0FweVRIOTN0U3NYM0E2ZnBXSzVyUGxmUFY2TVI0ZFVna3A1Z1IyNmN0aEVqQ3J6SmtpSkcwSV95X2YxNnZ4STVUZzhfSzlpdk5pNTB4MTFaeFgydWc5UG5YWERXZ2FqaV9tN2tjeHhFNjd2eGxrTg?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbllWUXdlbTVlV3FDRDNJY3pwZmNhSU1MT2tVODdoY2pYa2Q0bzRfRzhCVWhMMVJIRHF2LWpKVHBvWG52cVlxWEd2YktCWHpCdE9TX0w2YTZSS1BLV2e6WkN0RUxNMUlWSl_naWxfM1RTN3RVR3U5V0wxdzRlUVFoaGJBVWoxSk9WQWU4aGpCWkQxZ1_aDRhd3lrT1VUMUxmRU5kdHhlMlFYZ2I2cXN5Z1E5TDRFZWVRaXRSaURLZ0NoNVVsSlFOMmdVRnNFUlpVYzR3Zw?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-12-08",
-   "label": "provisional agreement reached to extend CBAM to over 400 downstream products",
-   "approx": false,
-   "old_date": "2026-12-02",
-   "checked_with_search": false,
-   "fp": "c6ed878c82e4f2",
-   "proposed_on": "2026-12-10"
-  }
- ],
+ "pending": [],
  "dismissed": {},
  "learn_edits": [],
  "search_refused": "2026-12-06",
