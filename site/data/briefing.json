@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-09T18:57:00Z",
+ "generated_at": "2026-12-10T00:14:46Z",
  "model": "gemini-3.5-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "EU agrees to extend CBAM to downstream steel and aluminium products",
- "summary": "EU institutions have reached a provisional agreement to expand CBAM to 417 downstream steel and aluminium finished goods from 2028. Meanwhile, the EU published its EUDR certification repository, and Parliament progressed proposals on battery and packaging EPR requirements and battery simplification.",
+ "headline": "Provisional agreement on downstream CBAM expansion and battery EPR simplification",
+ "summary": "EU negotiators reached a provisional agreement to extend CBAM to 417 downstream products, directly impacting imported finished tools. Meanwhile, Parliament advanced proposals simplifying battery requirements and EPR representation, while the EU published final EUDR guidance ahead of the 30 December application date.",
  "items": [
   {
-   "title": "Provisional EU deal extends CBAM to 417 downstream products",
+   "title": "EU provisional agreement extends CBAM to 417 downstream products",
    "regs": [
     "cbam"
    ],
-   "what": "EU co-legislators provisionally agreed to expand CBAM scope to 417 downstream steel and aluminium items, reported to take effect in 2028, with reverse burden-of-proof anti-circumvention rules.",
-   "meaning": "Because you import finished power tools containing steel and aluminium from Chinese suppliers, your finished imports will fall directly under CBAM carbon declaration obligations.",
-   "action": "Review imported product HS codes against the extended 417 product list and assess primary supplier carbon data readiness in China.",
+   "what": "EU negotiators reached a provisional agreement to expand CBAM to 417 downstream steel and aluminium product categories, reportedly applying from 2028. EP ENVI has voted on the text.",
+   "meaning": "As an importer of finished power tools and garden equipment containing steel or aluminium, your products could become subject to CBAM data collecting and carbon levies.",
+   "action": "Screen your finished product tariff codes against the proposed list of 417 downstream products.",
    "sources": [
     {
      "title": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products",
@@ -29,49 +29,18 @@
      "title": "Highlights - Vote on the provisional agreement on the CBAM revision - Committee on the Environment, Public Health and Food Safety",
      "link": "https://www.europarl.europa.eu/committees/en/product/product-details/20261202CAN80039",
      "origin": "ep-envi"
-    },
-    {
-     "title": "[Climate] Document - Importers suspected of circumventing CBAM would have to prove no wrongdoing under deal",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONU1ldHpCc1M5OU5uNU84YlU4a3dMQnFJOHpPRlJXVXFIMUN5QXIwSlZKTnJIRTJnWjdLX0RDQm5LZVNoLVQ1aXI4N3hmbkNzUGhwREpVNHg2d3R5OFRIYTVYOFdaM3ctN3R3MmlDOVpyMVA4aFRUX2RmbkszUHdHX2tFOUZNOEVXVS1SMzNzNnl2WEV1SnJrS3JMYWl0SGFDdy0xUld0NURPU1pkTHRnTjB4M1pPaHZFLTlWQWtQSS12YmpER1REV3g2TDNudw?oc=5",
-     "origin": "Contexte"
     }
    ]
   },
   {
-   "title": "EU publishes official EUDR certification repository and guidance",
-   "regs": [
-    "eudr"
-   ],
-   "what": "The EU established an official repository listing recognised certification schemes like FSC and SFI, alongside clarifications regarding waste exemptions and national enforcement policies.",
-   "meaning": "Helps verify compliance for timber or paper-based packaging and components across your Chinese supply chain ahead of EUDR application.",
-   "action": "Check whether your suppliers' packaging and timber materials utilise recognised certification schemes listed in the EU repository.",
-   "sources": [
-    {
-     "title": "EU Deforestation Regulation: new certification repository and clarification on waste exemptions ahead of application",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMFRwZjZpRlRLVUFmcU5oNldDMlRrTWhjMFJfbTN6SlRoQnlDbGpaN01DZWRfcENxc1o3eEZ3MUQxa3ZvYkF4emw1eHlzeXVuaVFUdUtVSFRqc1UzMmhkMHROa3JNeUxzMFhzWl9ad3hocW15UGc3SmQtUDNBa3BEZXkwYW1BNThoc25TU01rLVNmMTRyejVSS01VMGNURFlSRVZVam1ocEljdVNhTWh1LXROYi03M2pNZnpmSHhZRzllb1FGWGs2ZUplLWFuU1lv?oc=5",
-     "origin": "Linklaters - Sustainable Futures"
-    },
-    {
-     "title": "FSC welcomes EU repository of certification schemes under deforestation rule",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTNpVnc3aFVBaEdWV3phTjR3QnVLUHZxVXpqb0hoWnpIdS1MaHNJYk5pS295dkRDWXo3Y1FIWmgwLUY2ZXVON2I3V2M1RUtTd3YyRmQ5UmpnUHZfdHU1eTg4bUhQR0JCTmVhSUZQWk1YQktrYUV2Y2dWRmZ2eGJ6RnBMVHJmODdXZE5oRDFGS2RKOUZjcVY3RkttQnVZTXBqRkY1YkdPNy1VY09nUnA3MjI4NjlmNUk?oc=5",
-     "origin": "Lesprom Network"
-    },
-    {
-     "title": "German ministry rejects 'false reports' on EUDR: no penalties for accidental declaration errors, on-site checks only in exceptional cases",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNejZGMWpGUVNTU243VE1RTDhJYmR5YVp5ajZjU2M0cFd1Rm1FbURHd3QtdWpxa2V1bGxyMVBoQ01WOWNSRHJTSlJTQTQ0UzB6ME9UeGtqRWZKWmVzNVBrN2NnMU9kOVdzUEpmSTdMVFJBaklkd0VXWEJscFFhcGhDY3N3aUVQUQ?oc=5",
-     "origin": "Fordaq"
-    }
-   ]
-  },
-  {
-   "title": "Parliament advances EPR authorised representative suspension proposal",
+   "title": "Parliament advances battery rule simplifications and EPR representation proposal",
    "regs": [
     "batteries",
     "ppwr"
    ],
-   "what": "EP committees issued opinions and addendums on proposed rules suspending authorised representative requirements for extended producer responsibility under battery and packaging regulations.",
-   "meaning": "Could reduce administrative representation requirements for your packaging and proprietary battery platform EPR obligations in EU member states.",
-   "action": "Monitor the legislative progress of the suspension proposal before restructuring national EPR representation contracts.",
+   "what": "Parliament committees issued reports and opinions supporting proposals to simplify EU Batteries Regulation administrative requirements and temporarily suspend authorised representative mandates for battery and packaging EPR.",
+   "meaning": "May ease compliance friction and administrative overhead for your battery platform and packaging across EU member states.",
+   "action": "Track the proposal's legislative progress to determine whether EPR representative arrangements need updating.",
    "sources": [
     {
      "title": "Opinion on the legal basis of the Proposal for a Regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging…",
@@ -82,30 +51,40 @@
      "title": "ADDENDUM on the proposal for a regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste (COM(2025)0982…",
      "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0266-ERR01_EN.pdf",
      "origin": "ep-envi"
-    }
-   ]
-  },
-  {
-   "title": "EP ENVI report published on battery regulation simplification",
-   "regs": [
-    "batteries"
-   ],
-   "what": "Parliament's ENVI committee published a report proposing amendments to Regulation (EU) 2023/1542 aimed at simplifying administrative burdens and compliance requirements.",
-   "meaning": "May ease administrative compliance for your power tool battery platform if the simplification measures are formally adopted into law.",
-   "action": "Track proposed simplification details to align upcoming battery platform compliance workflows.",
-   "sources": [
+    },
     {
      "title": "REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden - A10-0327/2026",
      "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0327_EN.html",
      "origin": "ep-envi"
     }
    ]
+  },
+  {
+   "title": "EUDR certification repository launched ahead of December application date",
+   "regs": [
+    "eudr"
+   ],
+   "what": "The European Commission published guidance on waste exemptions and launched an official repository of recognised certification schemes, including FSC and SFI, ahead of EUDR implementation.",
+   "meaning": "Affects timber-handled tools, wooden garden equipment, and paper packaging imported from your Chinese supplier network.",
+   "action": "Verify if wood and paper packaging suppliers utilise schemes listed in the new EU repository.",
+   "sources": [
+    {
+     "title": "EU Deforestation Regulation: new certification repository and clarification on waste exemptions ahead of application",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMFRwZjZpRlRLVUFmcU5oNldDMlRrTWhjMFJfbTN6SlRoQnlDbGpaN01DZWRfcENxc1o3eEZ3MUQxa3ZvYkF4emw1eHlzeXVuaVFUdUtVSFRqc1UzMmhkMHROa3JNeUxzMFhzWl9ad3hocW15UGc3SmQtUDNBa3BEZXkwYW1BNThoc25TU01rLVNmMTRyejVSS01VMGNURFlSRVZVam1ocEljdVNhTWh1LXROYi03M2pNZnpmSHhZRzllb1FGWGs2ZUplLWFuU1lv?oc=5",
+     "origin": "Linklaters - Sustainable Futures"
+    },
+    {
+     "title": "FSC welcomes EU repository of certification schemes under deforestation rule",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObTNpVnc3aFVBaEdWV3phTjR3QnVLUHZxVXpqb0hoWnpIdS1MaHNJYk5pS295dkRDWXo3Y1FIWmgwLUY2ZXVON2I3V2M1RUtTd3YyRmQ5UmpnUHZfdHU1eTg4bUhQR0JCTmVhSUZQWk1YQktrYUV2Y2dWRmZ2eGJ6RnBMVHJmODdXZE5oRDFGS2RKOUZjcVY3RkttQnVZTXBqRkY1YkdPNy1VY09nUnA3MjI4NjlmNUk?oc=5",
+     "origin": "Lesprom Network"
+    }
+   ]
   }
  ],
  "watch": [
-  "Final formal approval and publication of the downstream CBAM extension text by Council and Parliament.",
-  "Transposition and enforcement updates regarding national EUDR implementation ahead of the December application deadline.",
-  "Upcoming 2027 deadlines for battery removable and replaceable rules and mandatory battery passports."
+  "Formal approval of the CBAM downstream extension by the Council and European Parliament plenary.",
+  "EUDR entry into application for large and medium operators on 30 December 2026.",
+  "Legislative progress on the proposed simplification of the EU Batteries Regulation."
  ],
  "based_on": 45
 }
