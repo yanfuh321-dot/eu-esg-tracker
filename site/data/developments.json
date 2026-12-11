@@ -1,6 +1,72 @@
 {
- "generated_at": "2026-12-10T20:52:00Z",
+ "generated_at": "2026-12-11T21:57:13Z",
  "items": [
+  {
+   "id": "c72bdce6e10e",
+   "group": "decision",
+   "sources": [
+    {
+     "item": "f5085e4bf9a4aa2f",
+     "title": "Parliament committee approves CBAM, ETS proposals; obstacles remain",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzdZQnJPMkZPZ21fbHhfdFo0NFJCWnljVTV6VklMZTdvdER1WWRsR2dBVkhHUGlhR0ptUWVyeXZfRS1XZl9yYUVwbzFqVTJwNU1uNXQzYUZxT2NDNVFMdjdBeHNUY2NyRXVTVmJWMm1nTnBMSjJLY3NDUmRyS3pUb0xWbGFSVmlNZks2Qk5JU1E5Zw?oc=5",
+     "origin": "EUROMETAL",
+     "published": "2026-12-11T08:56:17Z",
+     "official": false,
+     "strong": true,
+     "regs": [
+      "cbam"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-11T21:57:13Z",
+   "updated": "2026-12-11T21:57:13Z",
+   "date": "2026-12-11",
+   "regs": [
+    "cbam"
+   ],
+   "title": "Parliament committee approves CBAM, ETS proposals; obstacles remain",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVzdZQnJPMkZPZ21fbHhfdFo0NFJCWnljVTV6VklMZTdvdER1WWRsR2dBVkhHUGlhR0ptUWVyeXZfRS1XZl9yYUVwbzFqVTJwNU1uNXQzYUZxT2NDNVFMdjdBeHNUY2NyRXVTVmJWMm1nTnBMSjJLY3NDUmRyS3pUb0xWbGFSVmlNZks2Qk5JU1E5Zw?oc=5",
+   "origin": "EUROMETAL",
+   "official": false,
+   "publishers": 1,
+   "mentions": [],
+   "visible": false
+  },
+  {
+   "id": "edb17a3136fb",
+   "group": "legal",
+   "sources": [
+    {
+     "item": "0c66b991149d6414",
+     "title": "REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) No 1095/2010, No 648/2012, No 600/2014, No 909/2014, 2015/2365, 2019/1156, 2021/23, 2022/858, 2023/1114, No 1060/2009, 2016/1011, 2017/2402, 2023/2631 and 2024/3005 as regards the further…",
+     "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0344_EN.html",
+     "origin": "European Parliament, Economic and Monetary Affairs committee (ECON)",
+     "published": "2026-12-11T15:33:20Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "green-bond",
+      "esg-ratings"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-11T21:57:13Z",
+   "updated": "2026-12-11T21:57:13Z",
+   "date": "2026-12-11",
+   "regs": [
+    "green-bond",
+    "esg-ratings"
+   ],
+   "title": "REPORT on the proposal for a regulation of the European Parliament and of the Council amending Regulations (EU) No 1095/2010, No 648/2012, No 600/2014, No 909/2014, 2015/2365, 2019/1156, 2021/23, 2022/858, 2023/1114, No 1060/2009, 2016/1011, 2017/2402, 2023/2631 and 2024/3005 as regards the further…",
+   "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0344_EN.html",
+   "origin": "European Parliament, Economic and Monetary Affairs committee (ECON)",
+   "official": true,
+   "publishers": 1,
+   "mentions": [],
+   "visible": true
+  },
   {
    "id": "a31abeccb3e3",
    "group": "proposal",
@@ -171,10 +237,23 @@
       "pay-transparency"
      ],
      "mentions": []
+    },
+    {
+     "item": "5f12bc0b93405e0a",
+     "title": "Belgium postpones implementation of European pay transparency directive",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZnJMeHUyVl82Z3N2d2FNdXhJNkl4RTlmMWl0OWY4QUo0azFRdjNEQ2dLcmVhZmR1d1VHVksxTnZfNjFVUjZFQ0Vib0hIeTIyZzFnM2tuSjEtZGJMS1FzMWFPQ093LWpXQ28tQlVncEY2U1pBRFgzTGxGeGJNZFJFUTFIbEhLaHpoT1g0cmtPZk1IbnYzWUFoN0xLS0RvRFdXbXBoV0J1RnVsdFphUUUxYzl1bXJOcXU5X3c?oc=5",
+     "origin": "The Brussels Times",
+     "published": "2026-12-11T12:22:30Z",
+     "official": false,
+     "strong": false,
+     "regs": [
+      "pay-transparency"
+     ],
+     "mentions": []
     }
    ],
    "first_seen": "2026-12-01T23:51:40Z",
-   "updated": "2026-12-09T18:56:58Z",
+   "updated": "2026-12-11T21:57:13Z",
    "date": "2026-12-08",
    "regs": [
     "pay-transparency"
@@ -183,9 +262,9 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMlJSXzNPTFJnQVFZWTdTbktscGM5VjgwNmdsT2x5WmV5dEJRVEUwOXZ4Y191N2VfVEk3R0VVb2cySXUwWW1jSThkT0w2eWxPalNXVlZYNzcwMWprdmhvUzRteE1HUTdYSVlUNC1Wd0d1NERrUEF2d3NLNUpIMGxJLTlXRkVQdFFjb0xqSHFfeHljRU9w?oc=5",
    "origin": "Trusaic",
    "official": false,
-   "publishers": 2,
+   "publishers": 3,
    "mentions": [],
-   "visible": false
+   "visible": true
   },
   {
    "id": "4ad7b08e6e06",
@@ -566,10 +645,23 @@
       "cbam"
      ],
      "mentions": []
+    },
+    {
+     "item": "8cf0480680e6ca3c",
+     "title": "RECOMMENDATION FOR A DECISION to raise no objections to the Commission delegated regulation of 25 November 2026 supplementing Regulation (EU) 2023/956 of the European Parliament and of the Council by further specifying the timing, administration, structure and level of fees and other aspects…",
+     "link": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0567_EN.html",
+     "origin": "European Parliament, Environment committee (ENVI)",
+     "published": "2026-12-11T10:13:18Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "cbam"
+     ],
+     "mentions": []
     }
    ],
    "first_seen": "2026-12-07T16:58:34Z",
-   "updated": "2026-12-10T20:52:00Z",
+   "updated": "2026-12-11T21:57:13Z",
    "date": "2026-12-07",
    "regs": [
     "cbam"
