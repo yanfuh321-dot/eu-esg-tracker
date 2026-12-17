@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-16T01:09:50Z",
+ "generated_at": "2026-12-17T11:39:58Z",
  "model": "gemini-3.5-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "CBAM expanded to finished goods as EUDR application date nears",
- "summary": "EU negotiators reached a provisional deal to extend CBAM to 417 downstream steel and aluminium items from 2028, directly impacting finished tool imports. Meanwhile, official EUDR repositories were launched ahead of its 30 December 2026 application date. Compliance obligations under the Forced Labour Regulation were also detailed.",
+ "headline": "Provisional CBAM downstream expansion and EUDR tools launched",
+ "summary": "EU negotiators reached a provisional agreement to extend CBAM to 417 downstream products from 2028, which may affect finished imported tools. Meanwhile, official compliance tools launched ahead of the 30 December EUDR application date, and new Chinese data regulations complicate on-site supplier due diligence.",
  "items": [
   {
-   "title": "EU provisional deal expands CBAM to 417 downstream goods",
+   "title": "Provisional deal expands CBAM to downstream goods",
    "regs": [
     "cbam"
    ],
-   "what": "EU negotiators agreed a provisional deal to extend CBAM to 417 downstream steel and aluminium product categories starting 1 January 2028.",
-   "meaning": "Although you import finished goods rather than raw metals, imported power tools and equipment containing steel or aluminium may now face CBAM duties.",
-   "action": "Audit imported product tariff codes against the 417 downstream categories to quantify potential exposure.",
+   "what": "EU negotiators reached a provisional deal to cover 417 downstream goods under CBAM from 1 January 2028.",
+   "meaning": "Finished power tools imported from China containing steel or aluminium may incur CBAM obligations, despite importing no raw metals directly.",
+   "action": "Check product tariff codes against the proposed 417 downstream categories.",
    "sources": [
     {
      "title": "EU reaches provisional deal to widen CBAM: 417 downstream goods to be covered from 1 January 2028",
@@ -21,25 +21,36 @@
      "origin": "Shanghai Metals Market"
     },
     {
-     "title": "EU Agrees to Extend CBAM to 417 Downstream Steel and Aluminium Products",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV3BoaWItVkt3a1Zab1k0TnBHVDBCY2g3Uy1yQXo4d20xMHhFNFlVaXRYLTdmdUdGOThsMWdBUWZuNi1CV3JDSmRSdExZWmdVSVpTcXdmYWlzSzFFajNORDVhd2l2TWxDNmhvbHJ4UmY2OUs1ekxWcVBnWDZfZXNyNmVYZXlYUXJQeEIzdkI1UkYtOS1CQVRUNTFtQU9HMk0zaFVNb0lrQ25FVzVnNlJlb3FfbmFDUQ?oc=5",
-     "origin": "Akin Gump Strauss Hauer & Feld LLP"
-    },
-    {
-     "title": "Council and Parliament agree to extend the Carbon Border Adjustment Mechanism to downstream goods",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbllWUXdlbTVlV3FDRDNJY3pwZmNhSU1MT2tVODdoY2pYa2Q0bzRfRzhCVWhMMVJIRHF2LWpKVHBvWG52cVlxWEd2YktCWHpCdE9TX0w2YTZSS1BLV2U2WkN0RUxNMUlWSl9naWxfM1RTN3RVR3U5V0wxdzRlUVFoaGJBVWoxSk9WQWU4aGpCWkQxZ19INGF3eWtPRVQxTGZFNGR0eGUyUVlnYjZxY3lnUTlMNEVlZVFpdFJpREtnQ2g1VWxKUU5nVUZFc0ZaVWM0d2c?oc=5",
-     "origin": "Valtioneuvosto"
+     "title": "CBAM extension: European Parliament's environment committee backs 417 additional items",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVEdRYS1zVVJQYS1MSDliMXViU2tNRXVkNksyTHRLOFJ5WkdJVXgwbnBBd0pVZWl2RTFzc1h3SV9qSXhjODBReXdZWDhyNTVOTTZxM0NfaEphRVFYbDlWS2E0ZnhmZzE2eGlqV3k0NFBkdEhvb1FRc2d6LURaRWdONUtMSmVTaXBjemhlZFNfWEJiM2JiUTFGSGg4OGw2U1dUVFBrbnJyRjZHTkZXWTZCdDA1N2tLVUNwNThZZA?oc=5",
+     "origin": "ЭкоПолитика"
     }
    ]
   },
   {
-   "title": "EUDR tools launched ahead of 30 December 2026 application",
+   "title": "Chinese data rules complicate supplier due diligence",
+   "regs": [
+    "cn-audit-rules"
+   ],
+   "what": "Reports highlight that new Chinese security and data rules create legal complexities for foreign firms auditing Chinese supply chains.",
+   "meaning": "Conducting sustainability due diligence and data collection across your 200 mainland Chinese suppliers requires extra legal precautions for cross-border data transfers.",
+   "action": "Review supplier audit data-sharing protocols with legal counsel.",
+   "sources": [
+    {
+     "title": "New Chinese rules could put Norwegian businesses in a legal bind",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeEQxMkZUc2FoSXAySk1KSURRNlNqd3p2QV9relBKX2Z4LTMtTHBjdFlIQnB3bjRzVlRneXdscG9jZXl4YVBsUGlTa0h0LW5kOFFRcmotTVBVcF9hdUZjemxVZjh0dktKWlNKdWY4T0JpWnAzb3AtTXRrMTJDNFFfdnVnM1YxMXlWb29XVU1WeFFpMlJ6X2dTWFJrNktDRWx0Y1V5MGJzY09qa2VRblE0MU5YZ0dOUzg?oc=5",
+     "origin": "Innovasjon Norge"
+    }
+   ]
+  },
+  {
+   "title": "EUDR compliance tools launched before December application",
    "regs": [
     "eudr"
    ],
-   "what": "The Commission confirmed EUDR applies from 30 December 2026 and opened official repositories for national laws and recognised certification schemes.",
-   "meaning": "Any paper packaging, wooden handles, or timber components imported with your products require verified supply chain geolocation data.",
-   "action": "Verify that suppliers submit required EUDR geolocation and legality documentation using official tools.",
+   "what": "The European Commission confirmed EUDR application from 30 December 2026 and launched official compliance repositories for national laws.",
+   "meaning": "Any imported timber handles, paper, or cardboard packaging covered by EUDR must meet due diligence requirements starting at the end of December.",
+   "action": "Verify if imported packaging or wooden components require EUDR declarations.",
    "sources": [
     {
      "title": "Groundbreaking EU deforestation law to apply from end of year",
@@ -50,38 +61,17 @@
      "title": "EU launches new tools to support EUDR compliance",
      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdTZxRGR0cWlrUUlldTM5eWpKUkVueTJ5QU9mdWpFdGVpQ3BnLTd2enBfcko2ZFNaWFJOR0tnaTRvMGdYdjJYTmxTSkJqNlh6Tl9mRWdPckVvLWZjbzJDaVVycld2SUZ6ZVpLLWp5MXpvVTcwNEpTZDE4eVRQc2c4NWdBQ0J1UkRERkY0QmplUDRLMmQyUUxjWnBRcUg0Y3J6akpvZW5ySQ?oc=5",
      "origin": "European Rubber Journal"
-    },
-    {
-     "title": "EU Launches EUDR Repositories to Help Businesses Prepare for Compliance and Certification",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xOVM0WW1MVmRjUHo2bjh4TEZaaC1TZkwtVEtiYlVmZlBwUWFzaGtpaHZRYXVXU3p3YkFlUDBWNHdoczU4WTRoZUJickFpRllvWDM0dmFlMm5peEkwRmw0eUxXcHN1X2htenc?oc=5",
-     "origin": "CoffeeTalk Magazine"
     }
    ]
   },
   {
-   "title": "Forced Labour Regulation duties outlined ahead of December 2027 application",
-   "regs": [
-    "forced-labour"
-   ],
-   "what": "Details emerged on compliance duties under the EU Forced Labour Regulation, which will enforce market prohibitions from December 2027.",
-   "meaning": "With around 200 suppliers in mainland China, your brand must establish robust evidence proving supply chains are free from forced labour.",
-   "action": "Engage Chinese suppliers to expand supply chain mapping and forced labour risk assessments.",
-   "sources": [
-    {
-     "title": "New EU Forced Labour Regulation: Material New Obligations to Apply from December 2027",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWNHemxVT250SjdPY1kwbzh0dUNVVVBRY3B3dHdScjlqQ2pmamRILUdOS2EzWEVmUjlneWlFcFEwb0pmRkdYTTdvS1RUVWFudzV1ZnhsYWQ3SlYxeHZJbTZpQzdrR2VybUY4dXpzYXd0dVdZeGdxazJTYmFmY3dqek9BOGRTRzBNa25MRjlNTUM2UUdPSWFjSzdNYVpVU25UQ284Q3F3Vlo1akhIYWZIdldaaTBLeEZNbUVYOXhkY1Zfb0gteVRz?oc=5",
-     "origin": "Global Trade & Sanctions Law"
-    }
-   ]
-  },
-  {
-   "title": "Proposed ESPR rules require marketplace Digital Product Passport verification",
+   "title": "Proposed ESPR rules require marketplace passport checks",
    "regs": [
     "espr"
    ],
-   "what": "The EU proposed requiring online marketplaces to verify Digital Product Passports before products can be listed for sale.",
-   "meaning": "Online retail channels selling your power tools will require accessible, verified product passport data to keep products listed.",
-   "action": "Integrate DPP data management into supplier requirements to prepare for platform verification.",
+   "what": "The European Commission proposed requiring online marketplaces to verify Digital Product Passports prior to listing products.",
+   "meaning": "Listing your power tools on EU online marketplaces will require seamless digital product passport data integration once enacted.",
+   "action": "Ensure digital product passport software supports third-party marketplace data feeds.",
    "sources": [
     {
      "title": "No passport, no listing: Brussels proposes new duties for marketplaces",
@@ -94,12 +84,28 @@
      "origin": "Tech Times"
     }
    ]
+  },
+  {
+   "title": "EU ban on battery black mass exports takes effect",
+   "regs": [
+    "batteries"
+   ],
+   "what": "An EU ban on exporting battery black mass waste has formally taken effect.",
+   "meaning": "Recycling processes for your battery platform's end-of-life returns must stay within compliant European recycling loops.",
+   "action": "Confirm waste battery recycling partners comply with export restriction rules.",
+   "sources": [
+    {
+     "title": "EU ban takes effect on black mass exports",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iYnRnUFY3MXVMdE1VVlhsUnhQTFZLbV9yRWl6MjBTMnBHM25MSVJlSUhCbWNURXlrNWQ3U3NPTnlnN215ejl3Wk1vVmtsMWotQmUyaGY2NWxKdXJBRzJTWHBEMzI1Wkd4UFBYaDRjYkRmd0FlNEdj?oc=5",
+     "origin": "www.bestmag.co.uk"
+    }
+   ]
   }
  ],
  "watch": [
-  "Formal approval votes by Parliament and Council on the provisional CBAM downstream expansion.",
-  "Final national penalty laws ahead of the EUDR application on 30 December 2026.",
-  "Preparations for February 2027 EU Battery Regulation mandates on passport readiness and battery replaceability."
+  "Track formal legislative adoption of the provisional CBAM downstream product expansion.",
+  "Monitor national member state penalty legislation as EUDR applies from 30 December 2026.",
+  "Prepare battery platform documentation for early 2027 removable battery and passport rules."
  ],
  "based_on": 45
 }
