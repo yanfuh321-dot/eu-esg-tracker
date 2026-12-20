@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-19T19:06:54Z",
- "model": "gemini-3.5-flash",
+ "generated_at": "2026-12-20T10:49:28Z",
+ "model": "gemini-3.8-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "Council endorses CBAM expansion; EUDR application begins 30 December 2026",
- "summary": "The European Council has endorsed expanding CBAM to 417 downstream products, which may capture imported finished power tools. The EU Deforestation Regulation applies from 30 December 2026, supported by new Commission compliance tools. Meanwhile, new Chinese data rules complicate supply chain audits across your supplier network.",
+ "headline": "Council backs CBAM downstream expansion; European Product Act proposed",
+ "summary": "The European Council has endorsed extending CBAM to 417 downstream products, which could affect imported finished goods. Concurrently, the Commission proposed a comprehensive European Product Act reforming product compliance. Importers must also prepare for impending EUDR application and early 2027 product deadlines across machinery and batteries.",
  "items": [
   {
-   "title": "Council endorses CBAM scope expansion to 417 downstream products",
+   "title": "Council endorses CBAM expansion to 417 downstream products",
    "regs": [
     "cbam"
    ],
-   "what": "The European Council endorsed extending CBAM coverage to 417 additional downstream items.",
-   "meaning": "As an importer of finished products rather than raw metals, expanding CBAM to downstream goods may bring imported power tool components or finished items into scope.",
-   "action": "Review tariff codes for finished goods against the proposed 417 downstream product list.",
+   "what": "The European Council endorsed expanding CBAM coverage to 417 additional items, advancing the provisional agreement to include downstream steel and aluminium products.",
+   "meaning": "While previously exempt as an importer of finished equipment, specific power tool components or assemblies may now fall within CBAM financial and reporting requirements.",
+   "action": "Audit product customs tariff codes against the endorsed 417 product list to determine import exposure.",
    "sources": [
     {
      "title": "European Council endorses CBAM expansion to 417 products",
@@ -23,13 +23,46 @@
    ]
   },
   {
-   "title": "EUDR confirmed to apply 30 December with new compliance tools",
+   "title": "Commission proposes major overhaul with European Product Act",
+   "regs": [
+    "espr",
+    "machinery"
+   ],
+   "what": "The European Commission published a legislative proposal for a European Product Act, overhauling EU product safety, compliance, and ecodesign administrative architecture.",
+   "meaning": "As the brand owner and legal manufacturer, your power tools and garden equipment will face reformed conformity assessment and traceability rules.",
+   "action": "Review the legislative text to assess anticipated updates to technical files and conformity declaration processes.",
+   "sources": [
+    {
+     "title": "European Product Act: Commission proposes most significant reform of EU product law since 2008",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUllYjFRNnU2TXlSbDJJWW1FZG0tZjU5dnNqMTVyNUFrak5FT0pQMW1JMVV5WjFjWk5GOElaRWVnZW0yLTY5bkNEdnMtbVotUWFzWDFXaHJGOWwta2NEVEZab1NCbGhBM1M3Z0RpZ0UwRl9hSnVaUWRCLVEtNGJVZTRyZU12bjlUQWQ5dTVCX0UtWFRXcldBOUZiVElQdGwxU2w1YnZIQW5ERzN2QmJnQkFJRFJaSFVqeGVxQTJyN2pudzJWR3dMNDh0MWdoSXR3bmQwMGJaVQ?oc=5",
+     "origin": "Noerr"
+    }
+   ]
+  },
+  {
+   "title": "Forced labour compliance obligations confirmed for December 2027",
+   "regs": [
+    "forced-labour"
+   ],
+   "what": "Analysis highlighted material compliance duties under the EU Forced Labour Regulation, which will apply across EU import borders from December 2027.",
+   "meaning": "With roughly 200 mainland Chinese suppliers, your brand faces substantial investigation risk without robust proof of forced-labour-free supply chains.",
+   "action": "Initiate deeper supply-chain mapping and traceability documentation across Chinese manufacturing and assembly partners.",
+   "sources": [
+    {
+     "title": "New EU Forced Labour Regulation: Material New Obligations to Apply from December 2027",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWNHemxVT250SjdPY1kwbzh0dUNVVVBRY3B3dHdScjlqQ2pmamRILUdOS2EzWEVmUjlneWlFcFEwb0pmRkdYTTdvS1RUVWFudzV1ZnhsYWQ3SlYxeHZJbTZpQzdrR2VybUY4dXpzYXd0dVdZeGdxazJTYmFmY3dqek9BOGRTRzBNa25MRjlNTUM2UUdPSWFjSzdNYVpVU25UQ284Q3F3Vlo1akhIYWZIdldaaTBLeEZNbUVYOXhkY1Zfb0gteVRz?oc=5",
+     "origin": "Global Trade & Sanctions Law"
+    }
+   ]
+  },
+  {
+   "title": "EUDR compliance tools launched ahead of year-end application",
    "regs": [
     "eudr"
    ],
-   "what": "The European Commission confirmed EUDR application from 30 December 2026 and launched official compliance tools.",
-   "meaning": "Rules apply in 11 days. Paper packaging, wood components, or rubber imported with your tools require completed due diligence statements.",
-   "action": "Finalise due diligence filings and test the Commission's official compliance tools immediately.",
+   "what": "The Commission confirmed EUDR application from 30 December 2026 and launched compliance repositories and tools for commercial operators.",
+   "meaning": "Any packaging materials (paper, cardboard) or natural rubber parts imported with your tools must comply with deforestation due diligence requirements.",
+   "action": "Verify whether imported packaging or components trigger due diligence statements before 30 December imports.",
    "sources": [
     {
      "title": "Groundbreaking EU deforestation law to apply from end of year",
@@ -44,42 +77,27 @@
    ]
   },
   {
-   "title": "New Chinese security rules create legal hurdles for supply chain audits",
+   "title": "ESMA highlights gaps in corporate climate transition reporting",
    "regs": [
-    "cn-audit-rules"
+    "esrs",
+    "csrd"
    ],
-   "what": "New Chinese data and security regulations reportedly create legal complexities for foreign firms conducting supply chain due diligence.",
-   "meaning": "Auditing your 200 mainland Chinese suppliers for sustainability or forced labour risks may trigger local Chinese data security restrictions.",
-   "action": "Consult local counsel to align supplier questionnaires with Chinese data security requirements.",
+   "what": "ESMA reported widespread market shortcomings in corporate climate disclosures, specifically around net-zero pathways and transition plans under reporting standards.",
+   "meaning": "As your business prepares for mandatory CSRD reporting from FY 2027, Scope 3 supplier emissions data will face stringent regulatory examination.",
+   "action": "Standardise greenhouse gas reporting templates for your Chinese manufacturing base ahead of FY 2027 reporting.",
    "sources": [
     {
-     "title": "New Chinese rules could put Norwegian businesses in a legal bind",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeEQxMkZUc2FoSXAySk1KSURRNlNqd3p2QV9relBKX2Z4LTMtTHBjdFlIQnB3bjRzVlRneXdscG9jZXl4YVBsUGlTa0h0LW5kOFFRcmotTVBVcF9hdUZjemxVZjh0dktKWlNKdWY4T0JpWnAzb3AtTXRrMTJDNFFfdnVnM1YxMXlWb29XVU1WeFFpMlJ6X2dTWFJrNktDRWx0Y1V5MGJzY09qa2VRblE0MU5YZ0dOUzg?oc=5",
-     "origin": "Innovasjon Norge"
-    }
-   ]
-  },
-  {
-   "title": "EU Forced Labour Regulation obligations confirmed for December 2027",
-   "regs": [
-    "forced-labour"
-   ],
-   "what": "Reports highlight that substantive supply chain obligations under the EU Forced Labour Regulation will apply from December 2027.",
-   "meaning": "Sets a clear compliance timeline for evaluating supply chain risks across your Chinese manufacturing base.",
-   "action": "Integrate forced labour risk mapping into tier-1 and tier-2 supplier management processes.",
-   "sources": [
-    {
-     "title": "New EU Forced Labour Regulation: Material New Obligations to Apply from December 2027",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWNHemxVT250SjdPY1kwbzh0dUNVVVBRY3B3dHdScjlqQ2pmamRILUdOS2EzWEVmUjlneWlFcFEwb0pmRkdYTTdvS1RUVWFudzV1ZnhsYWQ3SlYxeHZJbTZpQzdrR2VybUY4dXpzYXd0dVdZeGdxazJTYmFmY3dqek9BOGRTRzBNa25MRjlNTUM2UUdPSWFjSzdNYVpVU25UQ284Q3F3Vlo1akhIYWZIdldaaTBLeEZNbUVYOXhkY1Zfb0gteVRz?oc=5",
-     "origin": "Global Trade & Sanctions Law"
+     "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORnJ1NHhLQ0FLVnptdDlpUUJYaFRWYmxWZ3pOYWpSUEI2N3lzTFhyaGFTRTl0dlVHR2J6S2RFX1ZGcnIxekY5Q2h6dGRoMGY0ZnE4ZExnaHl1RktaOXRWZUpwTG01X3RJSGFXWjlXN2JQVmFncUQ4UkswcEZ5a1dNTUVaRHhKdUdvS05MVzFSY0IyQlVIX2NqbERWdUFpNi1zQ2tSUE9USU11Z2Y5akE?oc=5",
+     "origin": "ESG Today"
     }
    ]
   }
  ],
  "watch": [
-  "Full implementation of EUDR compliance filing requirements starting 30 December 2026.",
-  "Publication of the final list of 417 downstream product codes under the expanded CBAM.",
-  "Preparation for 2027 Battery Regulation requirements covering battery removability and passport readiness."
+  "The new EU Machinery Regulation applies on 20 January 2027, replacing the Machinery Directive.",
+  "EU Batteries Regulation rules on removability and battery passports apply from 18 February 2027.",
+  "Publication of the final legislative text listing the 417 downstream products added to CBAM."
  ],
  "based_on": 45
 }

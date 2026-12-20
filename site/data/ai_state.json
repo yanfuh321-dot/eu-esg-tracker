@@ -1,5 +1,5 @@
 {
- "model": "gemini-3.5-flash",
+ "model": "gemini-3.8-flash",
  "learn_checked": {
   "esrs": {
    "hash": "c19ccc72a3b9",
@@ -48,8 +48,8 @@
   },
   "ecgt": {
    "hash": "a8ce8187d395",
-   "date": "2026-12-04",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   "green-claims": {
    "hash": "7173700de7dd",
@@ -58,13 +58,13 @@
   },
   "espr": {
    "hash": "42b81a1778a7",
-   "date": "2026-12-05",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   "batteries": {
    "hash": "238b937632a9",
-   "date": "2026-12-05",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-20",
+   "model": "gemini-3.8-flash"
   },
   "forced-labour": {
    "hash": "3aba5484a298",
@@ -151,7 +151,7 @@
  "dismissed": {},
  "learn_edits": [],
  "search_refused": "2026-12-14",
- "last_briefing": "2026-12-19",
- "last_proposals": "2026-12-18",
+ "last_briefing": "2026-12-20",
+ "last_proposals": "2026-12-20",
  "pr_seen_open": false
 }
