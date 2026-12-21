@@ -1,5 +1,5 @@
 {
- "model": "gemini-3.8-flash",
+ "model": "gemini-3.5-flash",
  "learn_checked": {
   "esrs": {
    "hash": "c19ccc72a3b9",
@@ -18,7 +18,7 @@
   },
   "taxonomy": {
    "hash": "128243009d3f",
-   "date": "2026-12-08",
+   "date": "2026-12-21",
    "model": "gemini-3.5-flash"
   },
   "sfdr": {
@@ -93,7 +93,7 @@
   },
   "ppwr": {
    "hash": "3af43d3bae3d",
-   "date": "2026-12-05",
+   "date": "2026-12-21",
    "model": "gemini-3.5-flash"
   },
   "conflict-minerals": {
@@ -147,11 +147,28 @@
    "model": "gemini-3.5-flash"
   }
  },
- "pending": [],
+ "pending": [
+  {
+   "reg": "sfdr2",
+   "type": "add_date",
+   "reason": "EU Member States (Coreper) endorsed the provisional compromise text reached in trilogue.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTEVQcGd6a0pLYVozbWtKajEzOUVnRW4xWTJGQU4yT2wyZFVpZGxhSHJaWVhTc0hZbWFmdkpfMkRlLU9FY2c4MlF5bVJTRmNNb1BXN2tsSkJsVUQxOUhyb0VyVXdDWHRrNzBZZHNSMEJTa3RsV2F1bVBtZzlfTlhKbnE2eFlmQlBJLUxCTFM0Y0RxRGZ2RlZXR3VCZXBTYkRYd1VieHNfMXJlajRnNm9ObFNuNEVmSEQ1ZUVEa29zX0pvbDhrR1Y4S24zRVJlM2Q4RGNDYmN3dnFicl9wTlRHaXo0U3p4TnpPangwTnVhblVQVzZXUDRCdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2hBTmwwVzdwSDh2T21sUWZ6RVRfRWdPeVpKeDBxNGdGY08ybG5Yc1BBNzZvTzUxb01UODE0UVpFMGR3a3loVndocGZlc0NJN3FTLXF6ZlROeVpvdGtaMU5zU2VDZVVmdTBQbm56ajkzZm9ZenlYTS1lYWYyUGpLaFpEbmFJV25wZkJrMU9DZXVCSEphTjBvdWpFZlRGX0hDREdXd2pEMjhHSHhhLUN6THBHX0l2aGF3ZUk5MTNfR0Fhd1NIeGdfMnRn0gFaQVVfeXFMUHhXM1AyMzBEY0g4SFBoamRQNy1raGs3dUZSelItOGxiNXNfc2dYbU12bTVQX2o4TFRMdEpBR2NyTzFucUV0VmlQRDFuejJzRW1WV09jbEtSSVpR?oc=5"
+   ],
+   "confidence": "high",
+   "date": "2026-12-15",
+   "label": "Member States endorse provisional agreement",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "3e8a7e56305c48",
+   "proposed_on": "2026-12-21"
+  }
+ ],
  "dismissed": {},
  "learn_edits": [],
  "search_refused": "2026-12-14",
  "last_briefing": "2026-12-20",
- "last_proposals": "2026-12-20",
+ "last_proposals": "2026-12-21",
  "pr_seen_open": false
 }
