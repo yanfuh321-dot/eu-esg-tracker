@@ -1,40 +1,40 @@
 {
- "generated_at": "2026-12-22T12:41:00Z",
+ "generated_at": "2026-12-23T20:40:41Z",
  "model": "gemini-3.6-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "EU Regulatory Update: CBAM Expansion, EUDR Application, and Product Reform",
- "summary": "The European Council has endorsed expanding CBAM to 417 downstream products, which may affect imported finished equipment. Meanwhile, the EU Deforestation Regulation applies from 30 December 2026, requiring immediate supply chain verification. Additionally, the Commission has proposed a comprehensive European Product Act.",
+ "headline": "Packaging EPR rules suspended as EUDR and CBAM deadlines near",
+ "summary": "Key developments this week include the suspension of packaging authorised representative rules under PPWR and confirmation of EUDR application from 30 December 2026. Importers must also prepare for the CBAM transitional portal closure on 4 January 2027 and upcoming 2027 battery passport rules.",
  "items": [
   {
-   "title": "Council endorses expanding CBAM to 417 downstream products",
+   "title": "Suspension of packaging EPR authorised representative requirements",
    "regs": [
-    "cbam"
+    "ppwr"
    ],
-   "what": "The European Council endorsed extending the Carbon Border Adjustment Mechanism to 417 additional products, reportedly covering downstream items.",
-   "meaning": "Although you do not import raw metals, expanding CBAM to downstream goods could bring imported finished power tools and garden equipment under carbon reporting rules.",
-   "action": "Check finished product tariff codes against the proposed list of 417 CBAM items.",
+   "what": "The EU published Regulation 2026/2859, suspending the requirement to appoint an authorised representative for packaging extended producer responsibility under the Packaging and Packaging Waste Regulation.",
+   "meaning": "As an importer selling under your own brand, you avoid the immediate obligation to designate authorised representatives across EU member states for packaging EPR.",
+   "action": "Review national packaging registration strategies across EU destination markets.",
    "sources": [
     {
-     "title": "European Council endorses CBAM expansion to 417 products",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjdsUUFmTFRTVFJwWTVDQUthSllLVTlxSkVoUlJ2bURzaEZ3S0ZycmVpcnUyeXNKMF9BTUNubkFvVU5BVERhSHZxUFFLdGdrUWxjSHRIeTBkVF9iZ2U3THhsMzRQTU9Fakd4ZFhPTkNVTDBDSnVCRzRSZ1Zqbk1MenZPamktYll3dDl2LU1xcFpRak9ObUVIYjM0U2FXNlZNa29GTWR4ZHN5NW5UV3IxRjE2cUM3NmxYTkNBUG1DTlNOdw?oc=5",
-     "origin": "PwC Nederland"
+     "title": "CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU)…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2859",
+     "origin": "eurlex-legislation"
     },
     {
-     "title": "CBAM, EU agreement: the carbon border tax is extended to 417 products",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnFJTGpQb1lzSlIwNDdCczR1UEI5SFk4YzF3SnpCeUpSSDlWUGdfS2VmN2dFZ0lXVFoxcGZJb1pMZnF0NkU1Z0p6TFRCak1xQWI5S1cwTWxBbTkxeHVnb3p4WWVKMnZrc1BTRGthRGRXUEtiRGlINU1vTDQwcEVYeG4tN0JwUUdMY0VZLXFMbG5mZUIwN1E?oc=5",
-     "origin": "Materia Rinnovabile | Renewable Matter"
+     "title": "Simplification: Council greenlights law to cut red tape for small packaging producers",
+     "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
+     "origin": "council-press"
     }
    ]
   },
   {
-   "title": "EU Deforestation Regulation application date set for 30 December 2026",
+   "title": "EU Deforestation Regulation applies from 30 December 2026",
    "regs": [
     "eudr"
    ],
-   "what": "Official guidance confirms the EU Deforestation Regulation enters into application on 30 December 2026 under a simplified compliance approach.",
-   "meaning": "Imported products containing wooden components or paper packaging must have verified deforestation-free supply chains and due diligence statements registered before entering the EU.",
-   "action": "Finalise supplier traceability declarations for wooden components and paper packaging.",
+   "what": "Official sources confirmed that the EU Deforestation Regulation will enter into application on 30 December 2026, alongside simplified rules entering into force for small businesses.",
+   "meaning": "Products containing regulated wood or paper elements, including product packaging, cardboard boxes and manuals, require supply chain due diligence and traceability statements.",
+   "action": "Verify due diligence data for paper and timber packaging components with suppliers.",
    "sources": [
     {
      "title": "EU Deforestation Regulation enters into application on 30 December 2026",
@@ -42,50 +42,54 @@
      "origin": "EEAS"
     },
     {
-     "title": "Simplified EU Deforestation Regulation to apply from 30 December 2026",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSVFJc0VUek1Wek4zOGZaaWpxMkgwNU50WXpvcDRnYVQwXzhTY0NTS201UGYtXzM3aEREVEhRNHV2Zy10ZkNqQTM4TmpyS1l5OUhLN2JwWFpwVHNyZ3A5RTBvQWdYU01iSWlLT0pfYmRPOURuMlJXUjhNVXRzVUhYb2VkTEFBa2RmMUpCWk1wUFpsZExxc1ZnbnJVNE9zQ2JTeDRSZWJKbzNLNURmUWR0Qi1US3lZT3pfWmcwOW1SQTg2RlFtaTd0Q0pqSFVPWlpXZ2c?oc=5",
-     "origin": "INSIGHT EU MONITORING"
+     "title": "The simplified version of the EU regulation on deforestation for small businesses comes into force",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUUFRWEJhSVhJVV9YQzc4Nkc3eUluMFVxelJNX29SSW1xTHBkbnB2R0ZvMFMtTmd2VzRFR0JQX19ZbEc5NVpnLXFPcXAwbTZld0ZkazRBajhQYXNmdHZ0YlFEWGgwRUxQdFo0ODRQLUJoWVBrc2VYU0xfSTJOR1pacW5yUllwZWt0aWZveW10VUNlTlBrSFhhRzNrRXBZOXF0bV9RVllMeWVXaHlXandRZE1PZEVXckg5dkZVYk8wTm5ld3M3MGRZenZQTlBrMXF2?oc=5",
+     "origin": "Eunews"
     }
    ]
   },
   {
-   "title": "Commission proposes European Product Act to reform product framework",
+   "title": "CBAM transitional portal closes on 4 January 2027",
    "regs": [
-    "espr",
-    "machinery"
+    "cbam"
    ],
-   "what": "The European Commission has proposed a European Product Act, representing a major reform of EU product safety and compliance rules.",
-   "meaning": "As the legal manufacturer of your branded power tools, sweeping reforms to EU product legislation will directly impact your brand compliance and technical documentation duties.",
-   "action": "Track the proposal's progress to anticipate changes to product compliance workflows.",
+   "what": "The European Commission announced the CBAM transitional declarant reporting portal will close on 4 January 2027. Separately, the Council endorsed expanding CBAM to 417 products.",
+   "meaning": "While finished tools are currently excluded from direct CBAM tariffs, reported scope expansions to downstream products and final transitional filing deadlines require attention.",
+   "action": "Complete any outstanding transitional CBAM filings before the portal closes.",
    "sources": [
     {
-     "title": "European Product Act: Commission proposes most significant reform of EU product law since 2008",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUllYjFRNnU2TXlSbDJJWW1FZG0tZjU5dnNqMTVyNUFrak5FT0pQMW1JMVV5WjFjWk5GOElaRWVnZW0yLTY5bkNEdnMtbVotUWFzWDFXaHJGOWwta2NEVEZab1NCbGhBM1M3Z0RpZ0UwRl9hSnVaUWRCLVEtNGJVZTRyZU12bjlUQWQ5dTVCX0UtWFRXcldBOUZiVElQdGwxU2w1YnZIQW5ERzN2QmJnQkFJRFJaSFVqeGVxQTJyN2pudzJWR3dMNDh0MWdoSXR3bmQwMGJaVQ?oc=5",
-     "origin": "Noerr"
+     "title": "European Commission to close CBAM transitional period reporting portal on January 4, 2027",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTEzMk9NaU9KTkZSRVpUVjNwWjZSZEJIbFZBVTJWcGUwckhNeENVTE9NaEFWVXFKZWNHMUxaV0x2NDZNcTBvZjd6eGk0a29nZVJ2VjNEWFdzeTZTN0JkWEE5ajNPUXk4QlVRdE1XdjdOOTdwNTM1X1NaS1dqWkZmWXpEbHZaZWNGbFpDWmRmcUVaV3FraGFtVUtwUG9EaGNlcmwzVldaYnkyUlh0YXE0cGtmMzhPeEHSAbwBQVVfeXFMUG9fb3JHX2ltQUNWbFZ1STBoVFJwMXNLSEZVdmtnY0g4STN3SzJCYi1IOGNnb2gxTkYyZVdwd1JodzRJTmVrNFFYUDR0aDdQR2NnMXQ0X1N5bHhNSU1YcTZtNXIybEtZZVpzWllUNDIxeFpYZmlCRXltcXBfNkE4WHlyMlNtdkFMV1dacW5xdlRKcDcyMDdtRnhGNHNyc0RXcXpqOXVJbmhVaWFwcWJwUW1tVjJHZEZtWjMyUkY?oc=5",
+     "origin": "GMK Center"
+    },
+    {
+     "title": "European Council endorses CBAM expansion to 417 products",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjdsUUFmTFRTVFJwWTVDQUthSllLVTlxSkVoUlJ2bURzaEZ3S0ZycmVpcnUyeXNKMF9BTUNubkFvVU5BVERhSHZxUFFLdGdrUWxjSHRIeTBkVF9iZ2U3THhsMzRQTU9Fakd4ZFhPTkNVTDBDSnVCRzRSZ1Zqbk1MenZPamktYll3dDl2LU1xcFpRak9ObUVIYjM0U2FXNlZNa29GTWR4ZHN5NW5UV3IxRjE2cUM3NmxYTkNBUG1DTlNOdw?oc=5",
+     "origin": "PwC Nederland"
     }
    ]
   },
   {
-   "title": "Council approves simplified packaging rules for small producers",
+   "title": "EU Digital Product Passport testing advances for batteries",
    "regs": [
-    "ppwr"
+    "batteries"
    ],
-   "what": "The European Council approved legislation reducing regulatory requirements and administrative burdens for small packaging producers.",
-   "meaning": "The agreement offers targeted administrative relief for small businesses, though larger importers must remain prepared for full packaging sustainability duties.",
-   "action": "Verify whether any smaller sales entities within your group qualify for simplified rules.",
+   "what": "A manufacturer successfully registered a battery passport in the EU DPP test environment, validating technical readiness for the EU Battery Regulation.",
+   "meaning": "Infrastructure is taking shape ahead of mandatory February 2027 requirements for battery passports and end-user replaceability on portable and equipment battery platforms.",
+   "action": "Audit Chinese battery platform suppliers on DPP data collection and design readiness.",
    "sources": [
     {
-     "title": "Simplification: Council greenlights law to cut red tape for small packaging producers",
-     "link": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
-     "origin": "council-press"
+     "title": "Jinko ESS successfully registers first battery passport in EU DPP registry test environment",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGtnUk1IUHRYc3IyRGxiNzhvRVljdldxeHJMbU9aS1VUc21vcjR6dldScllXNzh0RU5JU1NDcVZPbUlSbUxLOXJfX2RMM1B1WkUzOHF5Rkl4YXFBNG9NaVBhNU1SQV94djYxLUkteUt5UEVZQmpEdFpqOGlzYkdnTmZ5UERHLVVGdy05Mko4X1ZQN1Z0YXJkdWlKcURuT25kX3dPb2h3QkJETVdhVHJCVnpTZVlpYmJhVzQzUXJqYlY5RjZGZjhubGR4eGhrZTBsRnczZHlpOUI?oc=5",
+     "origin": "Energy-Storage.News"
     }
    ]
   }
  ],
  "watch": [
-  "Application of the EU Deforestation Regulation commencing on 30 December 2026.",
-  "Entry into force of the new Machinery Regulation on 20 January 2027.",
-  "Mandatory battery passport and replaceability requirements taking effect in February 2027."
+  "EUDR entry into application on 30 December 2026 for large and medium operators.",
+  "Closure of the CBAM transitional declarant reporting portal on 4 January 2027.",
+  "Application of the revised CSRD reporting framework for financial year 2027."
  ],
  "based_on": 45
 }
