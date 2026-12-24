@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:40:37Z",
+ "generated_at": "2026-12-24T12:26:01Z",
  "repository": "yanfuh321-dot/eu-esg-tracker",
  "branch": "main",
  "sources": [
@@ -8,14 +8,14 @@
    "name": "EUR-Lex, new Parliament and Council legislation",
    "kind": "official",
    "url": "https://eur-lex.europa.eu/EN/display-feed.rss?rssId=162",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "The server answered (HTTP 202, text/html, 0 bytes) but did not send a feed. It is probably turning away automated requests.",
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 100,
-   "kept": 1,
-   "checked_at": "2026-12-23T20:40:37Z",
+   "fetched": 0,
+   "kept": 0,
+   "checked_at": "2026-12-24T12:26:01Z",
    "last_ok": "2026-12-23T20:40:37Z",
    "stored": 1
   },
@@ -31,8 +31,8 @@
    "empty": false,
    "fetched": 25,
    "kept": 1,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 0
   },
   {
@@ -47,8 +47,8 @@
    "empty": false,
    "fetched": 25,
    "kept": 1,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 1
   },
   {
@@ -63,8 +63,8 @@
    "empty": false,
    "fetched": 25,
    "kept": 1,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 1
   },
   {
@@ -79,8 +79,8 @@
    "empty": false,
    "fetched": 25,
    "kept": 10,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 19
   },
   {
@@ -95,7 +95,7 @@
    "empty": false,
    "fetched": 0,
    "kept": 0,
-   "checked_at": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
    "last_ok": "2026-11-16T13:38:19Z",
    "stored": 0
   },
@@ -111,8 +111,8 @@
    "empty": false,
    "fetched": 20,
    "kept": 3,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 17
   },
   {
@@ -127,8 +127,8 @@
    "empty": false,
    "fetched": 10,
    "kept": 0,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 10
   },
   {
@@ -141,11 +141,11 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 35,
-   "kept": 35,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 76
+   "fetched": 34,
+   "kept": 34,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
+   "stored": 78
   },
   {
    "id": "gn-csddd",
@@ -157,10 +157,10 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 14,
-   "kept": 14,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "fetched": 12,
+   "kept": 12,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 25
   },
   {
@@ -173,10 +173,10 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 29,
-   "kept": 29,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "fetched": 28,
+   "kept": 28,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 62
   },
   {
@@ -191,9 +191,9 @@
    "empty": false,
    "fetched": 100,
    "kept": 100,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 228
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
+   "stored": 227
   },
   {
    "id": "gn-eudr",
@@ -205,27 +205,27 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 72,
-   "kept": 72,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 150
+   "fetched": 70,
+   "kept": 70,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
+   "stored": 149
   },
   {
    "id": "gn-claims",
    "name": "News search, green claims",
    "kind": "news",
    "url": "https://news.google.com/rss/search?q=%22green+claims%22+EU+OR+%22empowering+consumers%22+directive+OR+greenwashing+EU+directive+when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTP 429.",
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 7,
-   "kept": 7,
-   "checked_at": "2026-12-23T20:40:37Z",
+   "fetched": 0,
+   "kept": 0,
+   "checked_at": "2026-12-24T12:26:01Z",
    "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 14
+   "stored": 13
   },
   {
    "id": "gn-products",
@@ -237,11 +237,11 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 23,
-   "kept": 23,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 59
+   "fetched": 18,
+   "kept": 18,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
+   "stored": 64
   },
   {
    "id": "gn-social",
@@ -253,11 +253,11 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 25,
-   "kept": 25,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 69
+   "fetched": 22,
+   "kept": 22,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
+   "stored": 68
   },
   {
    "id": "gn-repair",
@@ -271,8 +271,8 @@
    "empty": false,
    "fetched": 8,
    "kept": 8,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 24
   },
   {
@@ -287,8 +287,8 @@
    "empty": true,
    "fetched": 0,
    "kept": 0,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 0
   },
   {
@@ -296,14 +296,14 @@
    "name": "News search, power tools and batteries",
    "kind": "news",
    "url": "https://news.google.com/rss/search?q=%22power+tools%22+EU+regulation+OR+%22portable+batteries%22+removable+EU+OR+%22battery+due+diligence%22+when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTP 429.",
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 1,
-   "kept": 1,
-   "checked_at": "2026-12-23T20:40:37Z",
+   "fetched": 0,
+   "kept": 0,
+   "checked_at": "2026-12-24T12:26:01Z",
    "last_ok": "2026-12-23T20:40:37Z",
    "stored": 1
   },
@@ -317,10 +317,10 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 7,
-   "kept": 7,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "fetched": 5,
+   "kept": 5,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 18
   },
   {
@@ -335,8 +335,8 @@
    "empty": true,
    "fetched": 0,
    "kept": 0,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 0
   },
   {
@@ -351,8 +351,8 @@
    "empty": true,
    "fetched": 0,
    "kept": 0,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 0
   },
   {
@@ -365,11 +365,11 @@
    "note": null,
    "via": "feed",
    "empty": false,
-   "fetched": 5,
-   "kept": 5,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
-   "stored": 22
+   "fetched": 7,
+   "kept": 7,
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
+   "stored": 19
   },
   {
    "id": "gn-cn-supply",
@@ -383,12 +383,339 @@
    "empty": false,
    "fetched": 2,
    "kept": 2,
-   "checked_at": "2026-12-23T20:40:37Z",
-   "last_ok": "2026-12-23T20:40:37Z",
+   "checked_at": "2026-12-24T12:26:01Z",
+   "last_ok": "2026-12-24T12:26:01Z",
    "stored": 3
   }
  ],
  "items": [
+  {
+   "id": "b25a8fc3a9f3424c",
+   "title": "Lam Dong province tests UAV for identifying coffee growing areas, meeting EUDR regulations.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObldSN2JKYkVBTDYzMmZKMFh5MWVmTk9Hb1JYcXF0QkFWd2dlTkhLeEFwUWRISkhDTzlJUWd2d0lCUG5GNUtVak1Ud2MwNVFIcVJ3WW10NVlNUDZsVUUyUm15OHFNa1RTaTBGQXVhZm1VU2c2SktLWFpJUTVSM25PcmR6WnpDTGV2Ulk5M0o2X3lKdVFQSmpPdFI5Nm9SazYy?oc=5",
+   "summary": "",
+   "published": "2026-12-24T11:04:14Z",
+   "source": "gn-eudr",
+   "publisher": "Vietnam.vn",
+   "kind": "news",
+   "tags": [
+    "eudr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "eudr"
+    ],
+    "note": "Lam Dong province in Vietnam is testing UAV technology to identify coffee growing areas for EUDR compliance."
+   }
+  },
+  {
+   "id": "d406be11c7e0a681",
+   "title": "New EU Battery Regulations Rolled Out: How Chinese Enterprises Can Cross the Compliance Threshold",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1aaHZ4eVBUS2N3RlpyaW94T1NmSU5LdnJRMnd6VWh6NWE5eTI4YmRodW5ZdzhDUUVzOGNERlVtQnRvdWV2UXA3MW9sb2w1Tlp0VEk0?oc=5",
+   "summary": "",
+   "published": "2026-12-24T10:52:53Z",
+   "source": "gn-products",
+   "publisher": "36Kr",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "batteries"
+    ],
+    "note": "Chinese media highlights compliance strategies for Chinese enterprises adapting to the EU Battery Regulation."
+   }
+  },
+  {
+   "id": "e5f45271733e76d5",
+   "title": "CBAM: From reporting system to financial obligation",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdEZYRXVtTU5SV1R2N0VwSjQ3MzVyYmlnX2pGVTNmSXZFNnA3WTkyT2lHd3o0TnUwWU9yaHZ3UFg1eFhWQVBRdS1Wc1M1U1FYR2laT0xYa1Ayak9yTUtNM0ZEUWhYVF9NZ1pIaTBhZnZQcXRtSW1YdTJrMUphSlk3MjVrY2pRWTdFeVlQWWpibF9WUlk?oc=5",
+   "summary": "",
+   "published": "2026-12-24T09:04:47Z",
+   "source": "gn-cbam",
+   "publisher": "Fastener + Fixing Magazine",
+   "kind": "news",
+   "tags": [
+    "cbam"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "cbam"
+    ],
+    "note": "Article explains the upcoming transition of the EU CBAM from a reporting mechanism to a financial obligation."
+   }
+  },
+  {
+   "id": "94fb6163b6b3820b",
+   "title": "“Dark Patterns”: How Design Shapes Consumer Behavior (Video)",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTXJLOHc1UUhEamFocDdyWFRGUDE1c3lPQ25PNHNma3V0cDRFTFpjTGdzNEEta2RwbzhjdHd5UWptTFBDS3VUT1NFcUZ2ajlOU016alRTbzVmbW9oR3hhNjRpRG9Cc0czZndMTDc0YnpNQVVfTnpTem1JT3ZpWlIxOTQ1V3N1c2RPOXRrU3RpdjJFb0tuRkMtcjRZQXlUU0pFaURmVFkxckw0V1NmMEdtSmJySE8tMVN0bmtrd2pQTzdwbWRENWZN?oc=5",
+   "summary": "",
+   "published": "2026-12-24T08:23:47Z",
+   "source": "gn-repair",
+   "publisher": "Legal 500",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "908044316b2b0b14",
+   "title": "European Commission to shut down CBAM transitional reporting portal on January 4, 2027, for aluminium importers",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObmxVamZqSWlVZXRlUV9senQ4TjllcXNXSmE1S2dUbXhzODdtR0JQSlZXZWNFa1NwYjNmVFRWd05JVkhwaU9PRGFsMkZ0cmRabjFFZnpUYjRuVEUwQzZ1SzZySHFBOVc2bU5FSWFRSkhZMlEtbVhqNGhGd0lOMmV0VjZ2Ym9iMGdvSlNzTUZNVkNQV1VteHg1NDI0bWFndUZjYmpyX1o3cUVxZVMyeWtCVkRENkRGTXd2d3I1VktKZi1zd1dFekwxUmtMUDZvOVZBX242a1BONFlYN2xsVW9V?oc=5",
+   "summary": "",
+   "published": "2026-12-24T07:20:16Z",
+   "source": "gn-cbam",
+   "publisher": "AL Circle",
+   "kind": "news",
+   "tags": [
+    "cbam"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 3,
+    "regs": [
+     "cbam"
+    ],
+    "note": "The European Commission will close the CBAM transitional reporting portal for aluminium importers on January 4, 2027."
+   }
+  },
+  {
+   "id": "6786d1a3f0cbabbc",
+   "title": "[SMM survey] Hydrogen energy industry weekly review, 20261219-1224",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSXNhd0R5Tk5zS1R1ekFqNW16YWxDVWp3NEpRZUVCVUtNLTkxMkE5emdTemJSXy1zRldkM3hfN3RTLTJaQ0JueG5ZeDFQMHYwaDUxZ1I5NDJybEdUUTVYb2VkWlhueXQ1cHEzel9BeWdKcTFVbEVPRWxvQlNDYVpEMTNzaHpZYTJaNDBsUVBTbWlzSXJ6VGhwZ1RDWjAxa3kyU3gzSWFvRExuMzIzLVdfOWR0WDAwd0tuT2hOaVRIQ3RoVFI0TElSd2haU0NydDEyMG9IMQ?oc=5",
+   "summary": "",
+   "published": "2026-12-24T07:10:00Z",
+   "source": "gn-cn-carbon",
+   "publisher": "Shanghai Metals Market",
+   "kind": "news",
+   "tags": [
+    "cn-ets"
+   ],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "66393353a7fa794d",
+   "title": "| 30 Dec EUDR: Why did EU exclude €2.04 bn in cattle hides & leather?",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxONjlLeWZpai1sU2xjUlEweG5mSjR5b3NJUmVscUhnVy13bERsamJJTHVjNUFsOEFIY242S1NYNWo4YmVPa05EVWNoaEpkS1l2NjdQb2dYVms2Y0FrNldxVlZrRHpYOFNJQlhlLVV5NWpNSkdFNkpTakxJcnVHUUEza05NVHRNdF9USnhQZmtNZU9kOHRjS0YxbG5VUmhaSnB6aW52SmgzX0dPc3hBRHJwTzdWMlJqa3lsS0VQWnByWWE4bWYtUk80anBrM1VzWXFXeUhjME5PSUlIUm5DUVA4UDFxRTBGc3dzZnB6SVZhUEk0RGk2R0xDSWVwTHVRRWczbGc?oc=5",
+   "summary": "",
+   "published": "2026-12-24T07:04:09Z",
+   "source": "gn-social",
+   "publisher": "Fibre2Fashion",
+   "kind": "news",
+   "tags": [
+    "eudr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "eudr"
+    ],
+    "note": "Article discusses why the EU excluded cattle hides and leather from the EU Deforestation Regulation scope."
+   }
+  },
+  {
+   "id": "759c6753ef89f6a9",
+   "title": "Colombia's 2028 CBAM border levy to exclude aluminium, offering relief to importers",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlQyUG5NUE0zWjFnMHBnU3NDWkZhR2ExMmpycUJYUk9URk5CMUIzZW5rMlRwQVFheTFLVVhJNVE4QlVNckFxbVdEVVlsQmJLS3NVRERCQkV5YmQxTENiUHZ3cTlVX1ZoNGVuY3BhUUNvSzdHN3QwYldnSmVQMzJyeUJDRDUwYm9qX09UdnZ4OE1VQURHY1UtSkRuT0tEbTdac21rWFJjR3VuNDc5cER5dGpvUTNFS244NFln?oc=5",
+   "summary": "",
+   "published": "2026-12-24T06:43:19Z",
+   "source": "gn-cbam",
+   "publisher": "AL Circle",
+   "kind": "news",
+   "tags": [
+    "cbam"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "55f05cd4ee0a7bfa",
+   "title": "Palm Oil Exports Between IEU-CEPA and Anti-Deforestation Standards",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVktDeW5hUXdiM2dhZ2Fham1OYTZ1OHpwa3g4djNpaXlEcWtyMGtSNVFQNmNBYXZGVXplVWNpdW9PeHVhTU5XNEozMm9HSE4zZ1ozU0d4cVI4eHN4dFhlMjdEUGZKeElUMlJCaUF4ZDRkTW9JaUlEMGtWQWRYOHpLQ2xWUlNiU0FVa3ZTZWZ0VEJ6cV9ndUVydHdVeFM1N2M?oc=5",
+   "summary": "",
+   "published": "2026-12-24T06:03:40Z",
+   "source": "gn-eudr",
+   "publisher": "Tempo.co English",
+   "kind": "news",
+   "tags": [
+    "eudr"
+   ],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "4d95d1a3574a10c6",
+   "title": "Asia Pacific Leads ESG Software Surge",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYmRrTFRmaUlQM0ZPdUxBdEFScDc1V3c3OG01YlVxQlQ1VlpIa1NWcURGUVdWU2tHaGJaRUFvVFdQQkVrR2c0SzkwZGxQWXhYMnZlUWpERnI0YkJmWHM1d1RUNkc1MTJGbEdWcEZ6bjE0bDlUQ2VUQkIyRlVOZ1Q3MGRBNGNBZHdhWXBvbkc1MA?oc=5",
+   "summary": "",
+   "published": "2026-12-24T03:57:08Z",
+   "source": "gn-reporting",
+   "publisher": "ESG News.earth",
+   "kind": "news",
+   "tags": [
+    "csrd"
+   ],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "2ba956a39f27d3cf",
+   "title": "EU tightens battery regulations; which businesses outside the automotive industry will also be affected?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGNtaVNBMnRNUmUtQ3ZLUkpSeDdUQ19VUnM1SW9kOGhCRkVibld0YlJ4WW9oSFJhblp6a1pLQzJ5ZXk2Sm1WbHFnYTlBa0FOdE5yNU1OZkpwc0lzc000aktOTkRhdFhJcFNIako4RklJQ2ZtdHo4MGk1UDRjRkFVOFZERkFiQm9TZjJ1ZENBeWZWbTNVY1hlN05XSQ?oc=5",
+   "summary": "",
+   "published": "2026-12-24T02:54:15Z",
+   "source": "gn-products",
+   "publisher": "Vietnam.vn",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "batteries"
+    ],
+    "note": "Article examines how updated EU battery rules will affect non-automotive sector businesses."
+   }
+  },
+  {
+   "id": "670a8d5ff21e81fc",
+   "title": "Indonesia Claims Readiness to Meet EU Deforestation Regulation",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOTJObi1ZcHpzbzVmQjdBWVdvb0pSUmR3dk9aNl9JT1diRl9aVVFtb3NTUC1CLWg3Vm1YUWlaTXF6eFo0T1g4VG8xWHFJLTlGZmNzQ29SeHMxUjNrNUdNOURRekVlU2FVMlc5SHhnYUlENjlTLWoySm5jSXZITnBwWDJ5Q2N0ak5yUHZPQXR1UFdtd3dVVm9wODh4MA?oc=5",
+   "summary": "",
+   "published": "2026-12-24T00:12:47Z",
+   "source": "gn-eudr",
+   "publisher": "Tempo.co English",
+   "kind": "news",
+   "tags": [
+    "eudr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "eudr"
+    ],
+    "note": "Indonesia asserts its readiness to comply with EU Deforestation Regulation requirements."
+   }
+  },
+  {
+   "id": "37fd56baa9cbfda4",
+   "title": "EU Agrees to Expand and Strengthen Carbon Emissions Border Levy",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNelM1clZEaVdFbk1tOFFGUktvQ1RCXzhNLTRtVS16STN6bWhxa0xYUUdfdFR4RjVyRWg0RlZHcWhUM2dPMGtuMWJkM050WmNlNkl4WVNhWjdkWU5aVHpoeUpRQU9YdjhSNnZfbE1PbVdVOVZscWFadzFaU2dxUzJYZERtZC1nOWJwQXREVWNiREZqckc1TjB2clBB?oc=5",
+   "summary": "",
+   "published": "2026-12-23T23:49:42Z",
+   "source": "gn-cbam",
+   "publisher": "EnergyNow.com",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-23T20:40:37Z",
+   "ai": {
+    "relevant": true,
+    "importance": 3,
+    "regs": [
+     "cbam"
+    ],
+    "note": "The EU agreed to expand the product scope and tighten rules under the Carbon Border Adjustment Mechanism."
+   }
+  },
+  {
+   "id": "cf6a0ecb4419aa9e",
+   "title": "ECF publishes updated EUDR Due Diligence Guidance for the coffee sector",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeTRaOEtNQkhqeE1ZU194QlpaOHVLUGFCUXdURDFudVNXbU1wYU1iOUNhSkFGN04yZXBpLWFXdGExZ2p5Z2h4cEpsSHN5emF1ejZNcVI4dHJfNFloUkt5M3FzMjFnMzRFclZ1ZFZmbWstd2pxZGZQcnAtOFdDaU1FTXpkcXE5MFBJb3k5Tk5oOHpMci1lXzVvSTdXNElhQTRSa0E?oc=5",
+   "summary": "",
+   "published": "2026-12-23T23:10:37Z",
+   "source": "gn-eudr",
+   "publisher": "Comunicaffe International",
+   "kind": "news",
+   "tags": [
+    "eudr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "eudr"
+    ],
+    "note": "The European Coffee Federation published updated EUDR due diligence guidance for the coffee sector."
+   }
+  },
+  {
+   "id": "3695cc6f030ebc94",
+   "title": "Some Implications of the European Union’s Deforestation-Free Regulation for the US Forest Sector",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMmQya3FYeDZhcWNud0VaWWsxd1NrcDFOM1pkQTNxZmttdEt3bXFIWWpyVC1tdWRXaENTY2xza21PcVpSU1Ezano3cWtqQTBBZTBqV2VValU5cmFaNnR3bVpOaU1ZLTJiZFZ0Sk5IX2hSNGN2ODlkOUFGU1FMTU1zNlRnWDBlLUUwUXNfSEpxZFZoRUJNUTc5bFlkSmxZcERHeFpSanpZQ2N0LXhjajRSbllqaW1kaGVNbHEtRldoa3JnS3lrM3plRExieUlPNDduV1hZ?oc=5",
+   "summary": "",
+   "published": "2026-12-23T18:18:34Z",
+   "source": "gn-eudr",
+   "publisher": "Resources for the Future",
+   "kind": "news",
+   "tags": [
+    "eudr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "eudr"
+    ],
+    "note": "A research report analyzes the implications of the EU Deforestation Regulation for the US forest sector."
+   }
+  },
   {
    "id": "325cb1c2f00ce150",
    "title": "EU Pay Transparency for Multinational Employers: Navigate Country Requirements with One Interactive Map",
@@ -441,7 +768,7 @@
    "title": "Exclusive: Mighty Earth offers cautious welcome to EUDR’s final introduction",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY0RNZXducEZzZ1Q0d3R6ZGIyclVUYzYxVnN5cWFwcEVnbm5XbzNCdkR2c2VYelJ2LVI4SXFWTnM1QVdNRXhSUGhfYTZfMXdOYS1pd0J1VldrS3dneDhiT3JJMmFQeVR6MEZVaEVEc0pYc2hkbjZQekVXOXdQWHJQZXpHcUpmT25yMU11NGM3WlZzZ1BZMGEyRWhVLU9fVlNrZ3FCREhIV056ZzBqUWVVU2huZUlaY2p1SFNzcm5VUzFhYnJG?oc=5",
    "summary": "",
-   "published": "2026-12-23T16:09:12Z",
+   "published": "2026-12-23T16:09:48Z",
    "source": "gn-eudr",
    "publisher": "Confectionery Production",
    "kind": "news",
@@ -480,6 +807,25 @@
      "eudr"
     ],
     "note": "Indonesia stated it is prepared to satisfy EU Deforestation Regulation requirements for its export commodities."
+   }
+  },
+  {
+   "id": "9710b61515365ebb",
+   "title": "Euro / American Truck Simulator Dev Shares New Update On Xbox Release",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVHUxMUdiSE0yT2NSTkU2YkMzTzZQVFVvMFZaM3JDMDFvUWlYdjFoMjRHWGRwY2pPMTVaaEozVkFQUWZGd3N0QkVHSk5EXzJha3hzbjZFemFaRDlGRVE0Y2ZxTWE1R1hxZThRbV9aNzVzNU1CMWFBMTBWUVJ6YTF0X3RGMEdsSmQzcU5IZHExZzYyREZKLWkyUjlFcUZWbi1FZy1IelNSaVU?oc=5",
+   "summary": "",
+   "published": "2026-12-23T15:31:32Z",
+   "source": "gn-cbam",
+   "publisher": "Pure Xbox",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
    }
   },
   {
@@ -570,27 +916,6 @@
      "cbam"
     ],
     "note": "The European Commission set January 4, 2027 as the closing date for the CBAM transitional period reporting portal."
-   }
-  },
-  {
-   "id": "37fd56baa9cbfda4",
-   "title": "EU Agrees to Expand and Strengthen Carbon Emissions Border Levy",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNelM1clZEaVdFbk1tOFFGUktvQ1RCXzhNLTRtVS16STN6bWhxa0xYUUdfdFR4RjVyRWg0RlZHcWhUM2dPMGtuMWJkM050WmNlNkl4WVNhWjdkWU5aVHpoeUpRQU9YdjhSNnZfbE1PbVdVOVZscWFadzFaU2dxUzJYZERtZC1nOWJwQXREVWNiREZqckc1TjB2clBB?oc=5",
-   "summary": "",
-   "published": "2026-12-23T11:32:00Z",
-   "source": "gn-cbam",
-   "publisher": "EnergyNow.com",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-23T20:40:37Z",
-   "ai": {
-    "relevant": true,
-    "importance": 3,
-    "regs": [
-     "cbam"
-    ],
-    "note": "The EU agreed to expand the product scope and tighten rules under the Carbon Border Adjustment Mechanism."
    }
   },
   {
@@ -832,6 +1157,27 @@
     "importance": 0,
     "regs": [],
     "note": ""
+   }
+  },
+  {
+   "id": "52ccd5fdfbadb063",
+   "title": "EU tightens battery supply chain: Businesses have only 8 months to prepare.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOek5qcTNPNzRhWGVYbnFIdGdyTmtYV0pHTXlGSTNYbVc4VnB3RFFlMXJVX3NHX3RkMzdNcmpHVEFCazZ3M1RHN3VlWjhYeC1aVzg5cmNiZ0hmeG9sNlhJck1CdlpXOW8tejB2T25YZUdZNmIteTdFdlNBZFVyU3FYNXJrS2RCb2dDajBxX1Nka3IySTFO?oc=5",
+   "summary": "",
+   "published": "2026-12-23T04:59:00Z",
+   "source": "gn-products",
+   "publisher": "Vietnam.vn",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "batteries"
+    ],
+    "note": "Article highlights an eight-month timeframe for companies to prepare for stricter EU battery supply chain rules."
    }
   },
   {
@@ -1443,6 +1789,27 @@
    ],
    "weak": true,
    "first_seen": "2026-12-22T20:51:11Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "082f9ecdfcda5a6d",
+   "title": "Less than two weeks to go: HMRC reminds businesses to prepare for UK CBAM",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObUFVODVLZWVqVXFSdFhqa3d4Vmsyby1YUXlobklNakNOdUZxVnhhekwyRmtDUDhkejFiWFZ4RWNBMjh3OGVjdnBmNEg0T1BIUnlVclVGamc3ZW14b1NqOE9ZOVdhUUhkeUFIT3FSaFZTUWY3VjNLYVVtbXVJMjQyZHkzazFfMkhlNHNpZXZzMVV2SHZnaThKQ1EtOVdzZzBVWVJ1a3BmU25tWUEtTGJ4WmxPT2M?oc=5",
+   "summary": "",
+   "published": "2026-12-22T11:27:39Z",
+   "source": "gn-cbam",
+   "publisher": "The Manufacturer",
+   "kind": "news",
+   "tags": [
+    "cbam"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
    "ai": {
     "relevant": false,
     "importance": 0,
@@ -2149,27 +2516,6 @@
    }
   },
   {
-   "id": "9f754c464c1a6c78",
-   "title": "Less than two weeks to go: HMRC reminds businesses to prepare for UK CBAM",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR0JKd3VpR2RPTi1qWE9RakdnWEhiZXZqWHNGUUdzUVJUbXhZcDZXb1M5c2FLZWtUYnVnQVE3Q05Kdy01UFdWREZEYkhWTkNhcWtpNy1UNVlSRFgxeXlsbHNRS0FkUGdNZGxkaHBtWXlGeEZwRExaSmU2MjJJa1FEcnVNM3o4YzhFM3NyS3VRWkUwbmoxRGZwdlRHWmpnOGVGckJWNG5yV2RGY21BTzFUT0V0T2xydHQ5eXdVVVpzNC1Fa3JiQjY5Qms1dHU2Ym5HaE5jdmowQWpyUk9PZkt4aFJ3?oc=5",
-   "summary": "",
-   "published": "2026-12-21T10:52:30Z",
-   "source": "gn-cbam",
-   "publisher": "Mynewsdesk",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-21T12:57:30Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
    "id": "5f0e90dff946f6a0",
    "title": "EBA Expands ESG Reporting Simplification Measures for Banks",
    "link": "https://www.esgtoday.com/eba-expands-esg-reporting-simplification-measures-for-banks/?utm_source=rss&utm_medium=rss&utm_campaign=eba-expands-esg-reporting-simplification-measures-for-banks",
@@ -2305,6 +2651,25 @@
      "sfdr2"
     ],
     "note": "Article analyzes potential fund categorizations under the proposed SFDR 2.0 revision."
+   }
+  },
+  {
+   "id": "aa58334a688b6625",
+   "title": "JPMorgan EUR High Yield Bond Active UCITS ETF EUR (Acc) | IE000IEOQSJ3 | A40MLS",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1TldQZTBYUUk2VE5CdFQycUxneG5aY1BMZWxtVGZLVlpBaklsSk9nS2IwOTNWcUZjcmtCbGVEWHFSbmdYa0hTRGJEUnNYSUU1V05DSlJFVEZ4WUJU?oc=5",
+   "summary": "",
+   "published": "2026-12-21T08:00:00Z",
+   "source": "gn-finance",
+   "publisher": "extraETF",
+   "kind": "news",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
    }
   },
   {
@@ -2604,6 +2969,27 @@
    ],
    "weak": false,
    "first_seen": "2026-12-20T19:19:37Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
+   "id": "dba1b2fa06737c80",
+   "title": "Iron ore prices in China show a downward trend in December",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRkNjd3EybE41QmFxMkJiLWtMdXAxYVJ0VFpsV3puSC15OFlfOVVlTVN4Q0ZaS3lRelZWMjhHS0FmTlFraERqZlVYMGQ1aTJvZ0JRT0lCSlN4cnZ3NkhRdlpmbGgxVE42SGRTc2RZTENDNjdnMkV6RHRoRk5yNG5YOWFUZzBWT1NoUUhvUVVrTdIBlAFBVV95cUxORVlPUzctT0ZHcXJheGZ0YktOX0dXZGdiRV80bUVIalgzLUdYcmhxTnJnVVFQRUlvcE5EbmhHa2dsN2pGMUxUcDh6TXJ1OXdNTUxaVlZablJjNDFIY2lOU2dTRFNRUWVoYVZzU0VneFlBNkZudFdiRmFBaTdoajc5c2xabm11cl84LTRDdm5mVkRpUjR0?oc=5",
+   "summary": "",
+   "published": "2026-12-20T07:31:35Z",
+   "source": "gn-cn-carbon",
+   "publisher": "GMK Center",
+   "kind": "news",
+   "tags": [
+    "cn-ets"
+   ],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
    "ai": {
     "relevant": false,
     "importance": 0,
@@ -3363,6 +3749,29 @@
      "eudr"
     ],
     "note": "A US Department of Agriculture report evaluates the potential trade impact of EUDR on forest products."
+   }
+  },
+  {
+   "id": "7936760370d45872",
+   "title": "The EU Bans the Destruction of Unsold Fashion Items: What the New Ecodesign Regulation Entails",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuOFdIRGQ3aF95eUFxQjR6YV9QLTNudzBUNzM1amMzSW9UNGRpNFVQVDRObzlJblowdU1rNFZac09OMWo0LUI3VTdVeTNmZ1B4SU05dFkxZzBsMUJ0blVZOGllZ1VOOV9BWkpNYTFodkNqSlpYZFE?oc=5",
+   "summary": "",
+   "published": "2026-12-18T12:16:00Z",
+   "source": "gn-products",
+   "publisher": "nss magazine",
+   "kind": "news",
+   "tags": [
+    "espr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "espr"
+    ],
+    "note": "Article outlines the EU Ecodesign Regulation rules prohibiting the destruction of unsold fashion items."
    }
   },
   {
@@ -5877,7 +6286,7 @@
    "title": "European Union Deforestation Regulation: opportunity or threat?",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT005SDB4Q241Q2pWN1hrS083ZmJnZkYzcXVPZGNieW56enU4Y052QjNHeHRic3JMMVJMeVZ0bGQxRVdUNEtTd3Q5OEFyZ0p3ZTJpZmFqbFNiYXRUU0ZQTmJjS1BBMG1seWZjX1BLQmZHazN0WVg4QmJQRy1tbldYUUVQNldWZHRQeXZLdnBWNFJQRUVJdEVWU2dCUQ?oc=5",
    "summary": "",
-   "published": "2026-12-16T20:59:33Z",
+   "published": "2026-12-16T20:58:37Z",
    "source": "gn-eudr",
    "publisher": "The Western Producer",
    "kind": "news",
@@ -6222,29 +6631,6 @@
      "pay-transparency"
     ],
     "note": "The EU Commission opened infringement cases against Cyprus and six other member states regarding Pay Transparency rules."
-   }
-  },
-  {
-   "id": "5038674dcd631171",
-   "title": "India-EU FTA: No CBAM waiver but India secures MFN safeguard, carbon pricing dialogue",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeU1oR2x4TjJ5QWs1VmQ0WDFmZEc1N1pLTXNpSG9oeWxoSFJYU1ZadW1JMUNRNG84THBOVHhBdGE5OWVXcGZMb2RVZlpwRTk3enl6bmF6azFIVXFreEJLQzJwTHFqZnl0cG45Ynp0LVJPRkJhODY5NXFlVWlibWtJb1lVOUlFYlgyMThZbDBDa0RrT1AxcHhrM3lYcHFsb2pMTEJXaFc4NGNVcEFaTkFNQjE3N2M3VU5lb25FemVXZVZ6NHkzaW9DRjA1dlQ1TmY3RkxNZ2VlMW1BaWJJMVE2MFBR0gHoAUFVX3lxTE1VMGdrcmlYMTlQVmxsNFZpTTBUZTVVRC14MVczbmVYdVVVbmpfaGIxY2tfWUE4TVR4YjN2SG9HM0NySENSN1UwOFY4QmdPWnlmMnZzMFAzcDNpamhCSnFleDNiZ0MzQTZJWDFudEtzeU04VDNjZkQyaHFYUXRRYUd5R1h0RTdNUlM5Q0hYRFY0UGp0NExUS2M1dTFaZHBZbUFhSU9IT2VCcDNocDJHMW9ZYUw4cFI3UFJ1MGx4Vy1tWmlVWmVIdnRrQjV0alNKUVAxakVBc0pEQXZRVVd2Ymt6eFFHM0pxdWw?oc=5",
-   "summary": "",
-   "published": "2026-12-16T16:03:38Z",
-   "source": "gn-cbam",
-   "publisher": "BusinessLine",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-17T11:39:55Z",
-   "ai": {
-    "relevant": true,
-    "importance": 2,
-    "regs": [
-     "cbam"
-    ],
-    "note": "The India-EU FTA includes carbon pricing dialogue and safeguards while maintaining CBAM obligations."
    }
   },
   {
@@ -6842,6 +7228,29 @@
      "esrs"
     ],
     "note": "An analysis reviews how affected companies disclosed worker and community impacts in their initial CSRD reports."
+   }
+  },
+  {
+   "id": "5038674dcd631171",
+   "title": "India-EU FTA: No CBAM waiver but India secures MFN safeguard, carbon pricing dialogue",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeU1oR2x4TjJ5QWs1VmQ0WDFmZEc1N1pLTXNpSG9oeWxoSFJYU1ZadW1JMUNRNG84THBOVHhBdGE5OWVXcGZMb2RVZlpwRTk3enl6bmF6azFIVXFreEJLQzJwTHFqZnl0cG45Ynp0LVJPRkJhODY5NXFlVWlibWtJb1lVOUlFYlgyMThZbDBDa0RrT1AxcHhrM3lYcHFsb2pMTEJXaFc4NGNVcEFaTkFNQjE3N2M3VU5lb25FemVXZVZ6NHkzaW9DRjA1dlQ1TmY3RkxNZ2VlMW1BaWJJMVE2MFBR0gHoAUFVX3lxTE1VMGdrcmlYMTlQVmxsNFZpTTBUZTVVRC14MVczbmVYdVVVbmpfaGIxY2tfWUE4TVR4YjN2SG9HM0NySENSN1UwOFY4QmdPWnlmMnZzMFAzcDNpamhCSnFleDNiZ0MzQTZJWDFudEtzeU04VDNjZkQyaHFYUXRRYUd5R1h0RTdNUlM5Q0hYRFY0UGp0NExUS2M1dTFaZHBZbUFhSU9IT2VCcDNocDJHMW9ZYUw4cFI3UFJ1MGx4Vy1tWmlVWmVIdnRrQjV0alNKUVAxakVBc0pEQXZRVVd2Ymt6eFFHM0pxdWw?oc=5",
+   "summary": "",
+   "published": "2026-12-16T08:00:00Z",
+   "source": "gn-cbam",
+   "publisher": "BusinessLine",
+   "kind": "news",
+   "tags": [
+    "cbam"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-17T11:39:55Z",
+   "ai": {
+    "relevant": true,
+    "importance": 2,
+    "regs": [
+     "cbam"
+    ],
+    "note": "The India-EU FTA includes carbon pricing dialogue and safeguards while maintaining CBAM obligations."
    }
   },
   {
@@ -8311,6 +8720,27 @@
    }
   },
   {
+   "id": "d9fb55ac9dfd5082",
+   "title": "Euroseas announces publication of 2025 Environmental, Social and Governance ESG report",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXJNbEJQbVBuVmIwOTUzNlBmTDlPV1ZfVFpJOW5CcnNMcW4xU19sa1N1c0Q5S25fa0s2aVA0ZVJtcjRsSXRNLVhEQy1DSS1GQVRjUzN1MlhLNFZsQ0NHemNVU1JWR0J3cnU5X2d5clU4bEwzcDFNUEI3cEJpRFliVGlQOV8waF9ubFpxZUtSamJmLWVnWGNiR3Y1Nnh5YWdZN19JclVhNkFIeFBBVnYzWjhGaHJ0Mjd4ckc1VUVvaU53bXRtX2NN?oc=5",
+   "summary": "",
+   "published": "2026-12-15T08:00:00Z",
+   "source": "gn-reporting",
+   "publisher": "Cyprus Shipping News",
+   "kind": "news",
+   "tags": [
+    "csrd"
+   ],
+   "weak": true,
+   "first_seen": "2026-12-16T01:09:47Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
    "id": "f1d4594e393934df",
    "title": "[ETS] ETS2: the Commission seeks feedback on simplified verification rules for low-emitters",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaHg2ODhNRUdpbDhVU3d0QnotX2lrNjBiTFlVTUNMaEsxTUJHNV9xX1JqSW0tOWpCakZoc3JjdkFiV0lfa0pVVjVUMjJnamlVS1gzOWdGcTd0bmlubVkzeVF5VFlhaVYzbHNBZzBaQzFlOExtVlNTTmI2Z0hndm02TXZ4M09iR0EzNFpyZ09SbWY3SGZma25rYUpQY1RnLVVSNlk1b3NYRGFmVEstWXhUczA2bHNwTk84VE9kMmxZUk41dHpwam5YeXREOA?oc=5",
@@ -8438,27 +8868,6 @@
      "cbam"
     ],
     "note": "The EU has expanded its Carbon Border Adjustment Mechanism controls to 417 downstream product categories."
-   }
-  },
-  {
-   "id": "d9fb55ac9dfd5082",
-   "title": "Euroseas announces publication of 2025 Environmental, Social and Governance ESG report",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWXJNbEJQbVBuVmIwOTUzNlBmTDlPV1ZfVFpJOW5CcnNMcW4xU19sa1N1c0Q5S25fa0s2aVA0ZVJtcjRsSXRNLVhEQy1DSS1GQVRjUzN1MlhLNFZsQ0NHemNVU1JWR0J3cnU5X2d5clU4bEwzcDFNUEI3cEJpRFliVGlQOV8waF9ubFpxZUtSamJmLWVnWGNiR3Y1Nnh5YWdZN19JclVhNkFIeFBBVnYzWjhGaHJ0Mjd4ckc1VUVvaU53bXRtX2NN?oc=5",
-   "summary": "",
-   "published": "2026-12-15T03:49:53Z",
-   "source": "gn-reporting",
-   "publisher": "Cyprus Shipping News",
-   "kind": "news",
-   "tags": [
-    "csrd"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-16T01:09:47Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
    }
   },
   {
@@ -9272,26 +9681,22 @@
    }
   },
   {
-   "id": "d92db54e04f50164",
-   "title": "Trade Compliance Records Founder Publishes Digital Product Passport Guide",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNlJKSGtIT0pJWDdkSmNoeVVScW5TUkpYWm5VODF3dzBxVnRGSTl4b1YxaWdZM2Z0OEl1OFJsdHRZUWlzYkZNazF6UWpCZjNiZ3otdF8zWXc3eFU5OUF0M0xfZ3ZDSGVyMkQ4VzBkcDQ5cWxDb3lvLVhZTnVGVzVrOHhuLTdNb3g5a1N2Y3JrQlJCVE44YjBnb3NaRGtZd2RDVGdNWVpxT2Jqa3o2WkxZUktUM0RNcFdHSFNRODM5RTdwNTQ?oc=5",
+   "id": "69ab8b7e3ea25b48",
+   "title": "Making the circular economy work for a just green transition",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5ZWt5Z3ptckFjUGlzZWwyWFo4aDhDZVd3dFdvVldyTnlYN1RxLW56MWJidXhMZHZnYUdWTnlJSUpTSmpQblZRWmNCdjRWUjlPQ3VWVnpHWjh4bFNycVJURzRHa0JvS2cwSTZWOUREVQ?oc=5",
    "summary": "",
-   "published": "2026-12-13T21:19:03Z",
-   "source": "gn-products",
-   "publisher": "USA Today",
+   "published": "2026-12-13T15:15:06Z",
+   "source": "gn-repair",
+   "publisher": "logos-pres",
    "kind": "news",
-   "tags": [
-    "espr"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-14T22:36:52Z",
+   "tags": [],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
    "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "espr"
-    ],
-    "note": "A trade compliance expert published a guide on meeting EU Digital Product Passport requirements."
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
    }
   },
   {
@@ -9357,6 +9762,29 @@
     "importance": 0,
     "regs": [],
     "note": ""
+   }
+  },
+  {
+   "id": "d92db54e04f50164",
+   "title": "Trade Compliance Records Founder Publishes Digital Product Passport Guide",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNlJKSGtIT0pJWDdkSmNoeVVScW5TUkpYWm5VODF3dzBxVnRGSTl4b1YxaWdZM2Z0OEl1OFJsdHRZUWlzYkZNazF6UWpCZjNiZ3otdF8zWXc3eFU5OUF0M0xfZ3ZDSGVyMkQ4VzBkcDQ5cWxDb3lvLVhZTnVGVzVrOHhuLTdNb3g5a1N2Y3JrQlJCVE44YjBnb3NaRGtZd2RDVGdNWVpxT2Jqa3o2WkxZUktUM0RNcFdHSFNRODM5RTdwNTQ?oc=5",
+   "summary": "",
+   "published": "2026-12-13T08:00:00Z",
+   "source": "gn-products",
+   "publisher": "USA Today",
+   "kind": "news",
+   "tags": [
+    "espr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-14T22:36:52Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "espr"
+    ],
+    "note": "A trade compliance expert published a guide on meeting EU Digital Product Passport requirements."
    }
   },
   {
@@ -9660,6 +10088,50 @@
    }
   },
   {
+   "id": "015825f0bf9ab0be",
+   "title": "EU's CBAM threatens competitiveness",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rd3Y5QTRueGtHSC1ROFdpV25YUVNfdTh5UzhvWVF3ZEhsWlIzODNhZXc5Qi0yQTZZRDl3VjJtU1k3d0JrODBPWW55RnYzbGpmelBZbzVtSEw0WkE4Z0RjUVZ1MTVnb0VGUEMxS0NYZVhiVFROZnNNX3ktRdIBgwFBVV95cUxNVTJnajk5S1NtRTZzLUtpWHhhd0ljRTRKV0pOeXI5aU9hQ0lvNFgxc1JkTk90akUzV2g3N1hwaXhRQ1hzc0pteVNUQ2x0MnFKcHpQaGl1QzVtTC1vLXFQdjlSZWcxdkdERUpUMDdXTWs1SXJqZjRyN1A1WWxweGYtRHBoNA?oc=5",
+   "summary": "",
+   "published": "2026-12-12T08:00:00Z",
+   "source": "gn-cbam",
+   "publisher": "The Express Tribune",
+   "kind": "news",
+   "tags": [
+    "cbam"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-11T21:57:13Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "cbam"
+    ],
+    "note": "An analysis discusses concerns over the impact of the EU's Carbon Border Adjustment Mechanism on international trade competitiveness."
+   }
+  },
+  {
+   "id": "5188fc6db367b8fb",
+   "title": "Euroseas Publishes 2025 ESG Report",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV2gtT2FhUlhHMjNVR0FUVXVIZ1c1b0Y0R05ha2lvdk5FVG1wcVU0MkFtTGpvLXUzcG9iUl82dFl3eVF4UldSTklXcWFHbDZnZGtRR2JyNTVKN3diRFpQS25JSmk5VlJ2aVp0X3JBckdXZmRTYk5aWWpObEhwR0lUZWx0Zm9BWmVBSFdwWkd4UkFlMUdEYkNvbnpYQWl0YTJ4QnYtZ0dqSTE1b2Y1N1puYjE2R2NHZG5scnVJ?oc=5",
+   "summary": "",
+   "published": "2026-12-12T08:00:00Z",
+   "source": "gn-reporting",
+   "publisher": "The Globe and Mail",
+   "kind": "news",
+   "tags": [
+    "csrd"
+   ],
+   "weak": true,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": false,
+    "importance": 0,
+    "regs": [],
+    "note": ""
+   }
+  },
+  {
    "id": "e6203f80260c9e2f",
    "title": "The US has asked the European Union to simplify anti-deforestation regulations.",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYzB5YVFlVU1KVE4tSW13cEl1a3lyQXgyR0tvUkZZdmpldHVMWi1lZXl6akZ3Ym9fRnlsZGhCOC1kb1lpeGRWbXExMDl6U0lDYnFYVWVjTEhWQTNmZUNXdlpJRHFzMXFpSWVtS2Y1ekdoQ3NFSjlQRUh0OFU3Z0xfaF9sU090bnNYUFhVNm0zbDYwTE02ZFE?oc=5",
@@ -9701,29 +10173,6 @@
     "importance": 0,
     "regs": [],
     "note": ""
-   }
-  },
-  {
-   "id": "015825f0bf9ab0be",
-   "title": "EU's CBAM threatens competitiveness",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rd3Y5QTRueGtHSC1ROFdpV25YUVNfdTh5UzhvWVF3ZEhsWlIzODNhZXc5Qi0yQTZZRDl3VjJtU1k3d0JrODBPWW55RnYzbGpmelBZbzVtSEw0WkE4Z0RjUVZ1MTVnb0VGUEMxS0NYZVhiVFROZnNNX3ktRdIBgwFBVV95cUxNVTJnajk5S1NtRTZzLUtpWHhhd0ljRTRKV0pOeXI5aU9hQ0lvNFgxc1JkTk90akUzV2g3N1hwaXhRQ1hzc0pteVNUQ2x0MnFKcHpQaGl1QzVtTC1vLXFQdjlSZWcxdkdERUpUMDdXTWs1SXJqZjRyN1A1WWxweGYtRHBoNA?oc=5",
-   "summary": "",
-   "published": "2026-12-11T21:52:04Z",
-   "source": "gn-cbam",
-   "publisher": "The Express Tribune",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-11T21:57:13Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "cbam"
-    ],
-    "note": "An analysis discusses concerns over the impact of the EU's Carbon Border Adjustment Mechanism on international trade competitiveness."
    }
   },
   {
@@ -10553,6 +11002,29 @@
     "importance": 0,
     "regs": [],
     "note": ""
+   }
+  },
+  {
+   "id": "2d4497b2802ae6c2",
+   "title": "Digital Product Passport: Transforming Cross-Border Trade",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDRsRVgxMDdBUnFKQXI5N1lib2JCQzgzaTRMOWdSbGR4UGdTUHktQ0I0SWpsLUs2eVVIZVpQY2FoMnplNVZ2WDNHWUlWMmpGUUxKRFNSRDhlWG5BWG5YZTA4UVdxTXpKeGJrVHAwcEFNclBoOWhzUEdDUy0xekRkeTBuU3BlS2JoQkFkeXZnUFpOSGh4VjJF?oc=5",
+   "summary": "",
+   "published": "2026-12-11T06:48:41Z",
+   "source": "gn-products",
+   "publisher": "ESCAP",
+   "kind": "news",
+   "tags": [
+    "espr"
+   ],
+   "weak": false,
+   "first_seen": "2026-12-24T12:26:01Z",
+   "ai": {
+    "relevant": true,
+    "importance": 1,
+    "regs": [
+     "espr"
+    ],
+    "note": "Article discusses the implementation and impact of Digital Product Passports on cross-border trade."
    }
   },
   {
@@ -17188,472 +17660,6 @@
      "eudr"
     ],
     "note": "The German ministry clarified that EUDR enforcement will not penalize accidental declaration errors and on-site checks will be exceptional."
-   }
-  },
-  {
-   "id": "6d2acc569f50a356",
-   "title": "EUDR: Is Europe Ready to Enforce What It Demands?",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE45RjNjOTF6Z1REVjBBZEtxNEpaYW80UjlHYkdHaFVVWWM2V1V2eGgxM2lIM0M2M1plZ1AwUlh2TndyZWJfVnh3cmYtWEhjRW56UkV5dFoxOUY5bW1DOFpDZFVDTUV3ZHpBcElDUmlSTEZvNHhOYWhJ?oc=5",
-   "summary": "",
-   "published": "2026-12-04T01:31:45Z",
-   "source": "gn-eudr",
-   "publisher": "Ecobiz Asia",
-   "kind": "news",
-   "tags": [
-    "eudr"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "eudr"
-    ],
-    "note": "Commentary examines Europe's readiness to enforce the EU Deforestation Regulation."
-   }
-  },
-  {
-   "id": "3a462a6640cd4ac3",
-   "title": "Lewis Silkin recognised as a Progressive employer in the Social Mobility Employer Index 2026",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOS1vVjMxV2RsdXNCeFo4NW1VbXJ5VVR1QnJRLWVKYXNPWDJCNGtOaFdhWThENkRKMVBGYmlFakd4bm95UHlWQVdScHhvYV83SU9aTFRtaWppSVZwZDRPa1BPRW5mNEJCTlBtV05GaS1paTZKbkhEcEZqai1RMV9ITVc1YmFaNDlpUFBSdHppOW8xc2xvTThWZ3lRREcxMG5qX3lnY00tR0pHYWlHVW84bTBhMkN1eE0tU3JnVUVkZGQ0OTN2Z1N3LS1zcG84SzF3cUE?oc=5",
-   "summary": "",
-   "published": "2026-12-03T20:38:10Z",
-   "source": "gn-social",
-   "publisher": "Lewis Silkin",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-04T22:29:54Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "210538718fb1755e",
-   "title": "German steelmakers welcome CBAM extension but call for swift solution for EU steel exports",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT3dmOGZkWG5ULTFHZUsyM0NUVnU0VmtNZzZSMl9ieU51ck8ybDZZS2dvWnI4MUZYbTMtcEJVbDVfak1qNTdWUkNnWGhEWGk4amk5dE1vTWhfNkpPWlFtMGNMRXN1Wm9ac21wckJrckpISHpJbUNMUFJwNGNzY0JHdGZtMmpyVzdYaUpZUHptWGpYSXk2NGpaSDM2NTU0cFhnLVNhM0xhbzl1bUthMTRtRnhqclplNGV5S3ZjZVlnaWt1SHM?oc=5",
-   "summary": "",
-   "published": "2026-12-03T20:14:40Z",
-   "source": "gn-cbam",
-   "publisher": "https://megaproject.com/",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "cbam"
-    ],
-    "note": "German steelmakers welcome the extension of CBAM to downstream products while requesting solutions for EU exports."
-   }
-  },
-  {
-   "id": "6eea0b0a4441171c",
-   "title": "Digital Regulators Looking At Agentic Commerce",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFU4SFFGZ3E1SDZBUDBfOFFKMklIQ2ktT2pwT0htQk9VZkRVelJVY0Z2QUVTb3B1c1h6d09DaXFDZk9HNDlIUmVVa2RWb0dmMXNDTjUwN0lNZXZMWEJBallNWFp0aEFPclJEd0E5RUt6ZlpCQ2o1U1owN2pTdkl4Y1VrYjZqY2hpNWhtXzRLbTRxNVBzZDNuWGtsUUE1S3QwNndYMVVRUzZfU0hIOEo2cldFQ1ZQdThPMnFF?oc=5",
-   "summary": "",
-   "published": "2026-12-03T20:08:54Z",
-   "source": "gn-repair",
-   "publisher": "Legal 500",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "eecec2530ec1a633",
-   "title": "German parliament drops off-hours inspection powers from EU deforestation law",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeERfNGNsckdBbzFMRExidVo5eGtkdG9LSjRLRFFTTFJ2VC1HUkNSWXdFNS1qMlRnNXBENWxHTDhwUGZmeDRtSUxOaFg4ODN0clFySVBoMFhQa3pGYTBoVTZoaWhLQTRIVGtjVldTVGxFbVE1S1NtUkpzYWxvNkV5QnV5aHNueWtCU0ZUY0dnMGVSOEdMWmlOOURWdmlielJSX2pQY2h2Y25qRjJhaWhna3ZjQXdwTmJB?oc=5",
-   "summary": "",
-   "published": "2026-12-03T20:03:50Z",
-   "source": "gn-eudr",
-   "publisher": "Lesprom Network",
-   "kind": "news",
-   "tags": [
-    "eudr"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-04T22:29:54Z",
-   "ai": {
-    "relevant": true,
-    "importance": 3,
-    "regs": [
-     "eudr"
-    ],
-    "note": "The German parliament removed off-hours inspection powers from national legislation implementing the EU Deforestation Regulation."
-   }
-  },
-  {
-   "id": "35dde21f2af4b03d",
-   "title": "The Green Deal is stalling, with bills being blocked or withdrawn and regulations being relaxed",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYkZqSzNlVXhrUU1iQnRKSXI5WndYNk5EYkZEeDl4X2pvb3Q1ZVFWYW0tb3hyZGRRemZqLThXQktCUTBrS05EMVhoaFpHMmJTb240eXktOHV5dGpKbHQ3MnluOV9CUWxZNmJoeXA1R2pDV3BjdGN2cldHR0NUc1k1TXJNN2tZaGJKRmV2azBDdDJqMkVleDZVNFFxRGZDQzlNZkdLNVlUN0czUHdy?oc=5",
-   "summary": "",
-   "published": "2026-12-03T19:20:45Z",
-   "source": "gn-claims",
-   "publisher": "Il Sole 24 ORE",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "a432da616d66c3f8",
-   "title": "5 questions companies should be asking about the EU’s new deforestation rules",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNamFZUHdaMDdnS3Y1Wm1tdjdHTUMtWUM4UjR1T3ZsQjA3Mk5jaXRGTGVlWlhGXzVhLWNES2FQZXVnR3RvMFZVOVVOMTFKNmgwRUFNanVFZzlfMVFhTnJZc2E1Yng1SGcxbm5xNlhEd2lsel96dkxWT2FhRmh1SUNRSHRuWU9sQQ?oc=5",
-   "summary": "",
-   "published": "2026-12-03T18:38:07Z",
-   "source": "gn-eudr",
-   "publisher": "Trellis Group",
-   "kind": "news",
-   "tags": [
-    "eudr"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "eudr"
-    ],
-    "note": "An article outlines compliance questions for companies regarding the EU Deforestation Regulation."
-   }
-  },
-  {
-   "id": "81d2d6c5ecdfd620",
-   "title": "UK Government Confirms New Knife Licensing Scheme",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONVFJbHNSTGlsVnJWRDNZT2dmOHdQT3h5RUJJbWhUUVR6R1diZENqbndPU2lfQmUyeDV6UGZJcmI2LTQ0anN5T29ZdGtSMDFtdTZYRUY4cFY3UjJOUWIwMVJKX1dfbXJHOEtjcW9RMFg4M0Z6OUxDS3JlSUFyRFpwVktIdHZQV1AzWjJEQjlNZ3dTd3ZtTzU0bVRMRGdLZDF5X1VmaTJHZVJSMzBUaDBwemdBNmxza1hVT1JmbEZ5Zw?oc=5",
-   "summary": "",
-   "published": "2026-12-03T16:05:54Z",
-   "source": "gn-repair",
-   "publisher": "Legal 500",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "bdf113cc00bd92e9",
-   "title": "WV Stahl supports the expansion of CBAM and calls for solutions for exporters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbTR5b2JyZW1HX2V2S20tejBmX3ktZF9rRVg5dENnbjZiVmpMQ29tMWpwVDAxRDRIM2V6clUzZnRQQlZDeHh5SGVLN1piSUN3NENQT2l6MFNjNGJyNkpiaTQ4dnpuWVhWR2daWVNFeGhRdGV2cGtkcnlVdzNKSHR6SFRrckRkUC1mbHBMaEZiU1Q3ajZjN2dOUVlNalJuY056N2c?oc=5",
-   "summary": "",
-   "published": "2026-12-03T15:54:14Z",
-   "source": "gn-cbam",
-   "publisher": "EUROMETAL",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "cbam"
-    ],
-    "note": "German steel association WV Stahl supports CBAM expansion to downstream goods while advocating export protections."
-   }
-  },
-  {
-   "id": "ba79e135a23f064e",
-   "title": "UK CBAM: The Key Things You Need To Know",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0xZaXVEci1CM3pONkZKSkgtb2NZTTZydHJpbHhZMWRYWWJNaFY1Y1RGbDRUSmVDZmtmZkFoVjgtY1NCMWNlUGR1SnJyeTdFbjRvU1ZZZkZZWkxDeGJSOWJDQU1TZUNqOHMxdVFVN3l1TWtjWkZ0T1NYVFJJUlRDZVBFYTVzRzFrVHc?oc=5",
-   "summary": "",
-   "published": "2026-12-03T15:29:11Z",
-   "source": "gn-cbam",
-   "publisher": "JD Supra",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "1c73fe03a3a31fd0",
-   "title": "FCA issues statement on agentic AI in financial services",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXQzRzZud0RsdVNtUk04Mk43UGFLdVYxbnVOaWdIbk40WUtrckFpQ3BaUUFwanhUUUZvQkM3cVdKUEZKckhrVFJWUjFmcVFBbHRtbS1adVVYSVUwcGswa2prZ3JFOGJ2dXF1UkJtQkVFT25SMGc2RFJhdFJGY0VqdDNpY1h4ZjNHR01WMGZrTlIyN3hUOGJQcFBiU1ZuTzdWc1JvYUZDREl2S0J5V3FKZl9R?oc=5",
-   "summary": "",
-   "published": "2026-12-03T15:18:29Z",
-   "source": "gn-social",
-   "publisher": "Lewis Silkin",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-04T22:29:54Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "41ca8de3247fc322",
-   "title": "More than 81% of smallholders’ oil palm plantations MSPO-certified — Plantation Ministry",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTE3N2pFTUVwYVh2Z0tRbTJueUsxN3JWcU9vTVV4VWhlUy1Tc3pOX1ROM1pkeU5FOC05NnRXZUlvaVR2MTVxaVJsSkVua2ZrUFpDNFBMZmgwT0sxekYtcXZQaTQ3X2NRT2ktY0JIUExGYUlHNEY5OVBDSkRFbFJJVWJTSlZLTUYxcVpIenJlNzFUazhKaHJBdS1tUVZ2TF9YZXo4OW1aQkJTd1NZckpSYUdGR3VFMVdxUWU0d1IxUEx0QjZTVzd3V1cwNkVrWjA?oc=5",
-   "summary": "",
-   "published": "2026-12-03T15:08:25Z",
-   "source": "gn-eudr",
-   "publisher": "KLSE Screener",
-   "kind": "news",
-   "tags": [
-    "eudr"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-07T16:58:34Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "eudr"
-    ],
-    "note": "Malaysia reports high certification rates for palm oil smallholders aiming to satisfy global deforestation standards."
-   }
-  },
-  {
-   "id": "901f0c369aa166f0",
-   "title": "bp, Iberdrola Bring 25MW Green Hydrogen Online to Cut Castellón Refinery CO2 by 23,000 Tonnes",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94cTJBNU9CNkRVc1BzRVRGNEw4Q1hpakc2VGpBaEVwOV9Lck1ESDBwR1JGR19vVzRSZXF2ZTJwUjQzUkpzZVRGV2cxZlVYdFA0RkpVM2tfNTNObk1OYXhFQkNxWkJPOGVRZ0E?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:58:59Z",
-   "source": "gn-cn-carbon",
-   "publisher": "ESG News",
-   "kind": "news",
-   "tags": [
-    "cn-ets"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-09T18:56:58Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "1af3bd1d4ce05e62",
-   "title": "Antea Group UK Appoints Phil Collings-Costello As Service Line Director of Real Estate Advisory",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRFBtLUVfbVpGcjR0SXF5aW5Bbk0yMnFWdndpQThXRFg3X2NJUHFKNEJrOEhXdDh5a1dILWwtMl9QLXRNazJnbmhvc0dDT3FOZTlhc0FHVVQ0T193aS1lQ3ltR3NQMkN2WU5kZnB2aXBXeUdPWU84bUhKMGVRVkRPcXE2VVBwMWdueFV0ZjZGTmFrcXM2ZVA2Q0w0WVF6NS1UckFlRFZqZmxYTUFXUFc5R2FaRUNMZ25FLXJyN1dVdFZpeUVYdW91YUp2SEszYzBWRGN3Yzhucy05LVhxYkQtSDNYdGxwZ2paZ0E?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:40:15Z",
-   "source": "gn-finance",
-   "publisher": "StreetInsider",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-04T22:29:54Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "7cb11880e1192de3",
-   "title": "BNEF Sees Oversupply Holding Carbon Credit Prices to $29.38 a Ton by 2040",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKQjlNSFF1NU44blBDMEdiY096N3lqWG5aT0gzcFhOeUd0OGluQ3ZJRm1XS3R6RWZlaEVoMm5jTEM1eDliSDNpWGg3WjhseldLekpManYwMkZLQnlxc1N6dg?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:27:36Z",
-   "source": "gn-cn-carbon",
-   "publisher": "ESG News",
-   "kind": "news",
-   "tags": [
-    "cn-ets"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-06T14:24:37Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "98bdf7f615a5d9b3",
-   "title": "EIB, ECMWF Launch ClimateSET to Screen Investments for Climate Risks",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51cWZMd0tnM1FSSzJtQnZ3WmVVTEpwZ1ZmR3d4Mlg3NkhEQ0JudjBHc1gxd3hIOE9HM0JuQ2FaekcwenhxY3VKT09jYWNXclBuSkFtLTVjUzBUUTJlQkdNbFg4T0pKU085ZGdZTVlGR0hUanM?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:15:35Z",
-   "source": "gn-cn-carbon",
-   "publisher": "ESG News",
-   "kind": "news",
-   "tags": [
-    "cn-ets"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-10T00:14:43Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "a9e5360bc52de9de",
-   "title": "NatWest Launches Transition Loans for Hard-to-Abate Sectors",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3bmduazJkb3JwczNQV1pMcmdIYTBwNkRlQkV1LVFZWmdKZkQ5YlltWDlEVnBhRVUtV3pRdkkzemtTaGxBSDlKMUpONzFuc1NuSDQyV2dVSGcycnd3TWFSb3FlMktUSHZOdll0N1B4bFhfVzFt?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:06:20Z",
-   "source": "gn-cn-carbon",
-   "publisher": "ESG News",
-   "kind": "news",
-   "tags": [
-    "cn-ets"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-08T08:32:43Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "04d289991952b428",
-   "title": "Swiss NUFG Bill Targets 30-60 Large Firms for Due Diligence, Cuts Reporting Scope to 110",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zTnQxSUVFXzQ5SHRZcUdoZUFzTUxNempnOVk4dUd2aEd2YjA0SHpNbVZJV1o3SkdTNkF5LUh3aktoSGF6cjBTZFpnT3JwTVp3cllhTjcxTnIzYVdiZjJR?oc=5",
-   "summary": "",
-   "published": "2026-12-03T14:06:20Z",
-   "source": "gn-cn-carbon",
-   "publisher": "ESG News",
-   "kind": "news",
-   "tags": [
-    "cn-ets"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-08T08:32:43Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
-   }
-  },
-  {
-   "id": "7d096148add9c306",
-   "title": "VDMA Urges Emergency Brake on CBAM Extension Over Supply Chain Risks - News and Statistics",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT2pQZ2pXOWl6ZnFXU0JNYmtPVzNSX0dpOWFHVWJGWDlka1hDcHMtV3Qza3pPMXVldnI1SXFyRWdUUU51VGVXTHBCdEEwUlYxZXZXNUgwUzZnT3FqaWxGQS1zMGw1YVdObDZzQkFnaDZsVXJHdzFKcVpPWjZKallyNDlqYjk?oc=5",
-   "summary": "",
-   "published": "2026-12-03T13:20:21Z",
-   "source": "gn-cbam",
-   "publisher": "IndexBox",
-   "kind": "news",
-   "tags": [
-    "cbam"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-08T16:42:26Z",
-   "ai": {
-    "relevant": true,
-    "importance": 1,
-    "regs": [
-     "cbam"
-    ],
-    "note": "Engineering association VDMA requested an emergency brake on extending CBAM scope due to supply chain disruption concerns."
-   }
-  },
-  {
-   "id": "42c5710f85a157bc",
-   "title": "Brussels Rules Out EUDR ‘No-Risk’ Green Lane the US and Germany Craved",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fWGRROWZUbTdiZ1J1ZTI3d29RSkdDM2RQbGI0cU9oVHRLMnNvZUVtSUxYVElfSmVnb3Q0dFctU1J3VlAwZ1ctSXR5YWRKaE1UVnFWeGgySmhrX3NkTk5qdUVQREc5NmpmVzVYRWFB?oc=5",
-   "summary": "",
-   "published": "2026-12-03T13:19:41Z",
-   "source": "gn-eudr",
-   "publisher": "Wood Central",
-   "kind": "news",
-   "tags": [
-    "eudr"
-   ],
-   "weak": false,
-   "first_seen": "2026-12-04T05:56:26Z",
-   "ai": {
-    "relevant": true,
-    "importance": 2,
-    "regs": [
-     "eudr"
-    ],
-    "note": "The EU has rejected proposals for a no-risk green lane under the EU Deforestation Regulation."
-   }
-  },
-  {
-   "id": "0cfa60c17daf4517",
-   "title": "Europe's Deforestation Rule Puts Farm Plots on Export Orders",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd3BMSW04VWNQMmFUalp4S3A4OTZaYXFoTU56akFzSWNSOWhIbkMya0RIZGs4R0o5cHdpa0wxYVozNTB4UWxYM1Z0d1Ffc3R2SHJlVWJEVVBNMkFZMTN4NHFSN2hqZnM5amFHanAzNzhZUXZCX3ZkaVEtRXRCRXRjMFQ3aGJpcExBbXU1azNPd1MxV3VlZ05RRzdIeFl3bVdDdjZN?oc=5",
-   "summary": "",
-   "published": "2026-12-03T13:00:00Z",
-   "source": "gn-eudr",
-   "publisher": "Environment+Energy Leader",
-   "kind": "news",
-   "tags": [
-    "eudr"
-   ],
-   "weak": true,
-   "first_seen": "2026-12-04T22:29:54Z",
-   "ai": {
-    "relevant": true,
-    "importance": 2,
-    "regs": [
-     "eudr"
-    ],
-    "note": "The EU Deforestation Regulation is forcing farm plot geolocation data to be included on export documentation."
-   }
-  },
-  {
-   "id": "5ca022efc759b50d",
-   "title": "Euro Truck Simulator 2 gets a satellite map – this free mod shows Europe from a completely different perspective!",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV3ZPbjFBR01Gb09FVFlISy1ONWd0NE9PSG51OThQQXhXUlhoWXA5a3BrNXhWZVpOLXVadVF0RGNnTVNMMlJBMUlod3VzeDZOMll4MHZPYVFaRTVfNDFyQkNpbWtXTVUzbjdjODI3SjQzRTdDWGtPRDVpNnliYVM0dUdCUXpWZjRBLWM0bnZ1QTdnazR1Z2xTd2VGLUNmS1owcmN0Mm54RVdRMjB4b1FNXzNYRUtjbThYMzZZZEljTEYxdw?oc=5",
-   "summary": "",
-   "published": "2026-12-03T13:00:00Z",
-   "source": "gn-cbam",
-   "publisher": "Simulatoren-News",
-   "kind": "news",
-   "tags": [],
-   "weak": true,
-   "first_seen": "2026-12-10T00:14:43Z",
-   "ai": {
-    "relevant": false,
-    "importance": 0,
-    "regs": [],
-    "note": ""
    }
   }
  ]

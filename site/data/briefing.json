@@ -1,19 +1,45 @@
 {
- "generated_at": "2026-12-23T20:40:41Z",
+ "generated_at": "2026-12-24T12:26:04Z",
  "model": "gemini-3.6-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "Packaging EPR rules suspended as EUDR and CBAM deadlines near",
- "summary": "Key developments this week include the suspension of packaging authorised representative rules under PPWR and confirmation of EUDR application from 30 December 2026. Importers must also prepare for the CBAM transitional portal closure on 4 January 2027 and upcoming 2027 battery passport rules.",
+ "headline": "EU Regulatory Briefing: CBAM Scope Expansion, PPWR Suspension, and EUDR Deadline",
+ "summary": "Reports indicate a political agreement to extend CBAM to 417 downstream products, which could affect imported finished goods. Meanwhile, the EU has suspended packaging EPR authorised representative rules, and EUDR application begins on 30 December 2026. Preparations for CSRD reporting in 2027 should remain on track.",
  "items": [
   {
-   "title": "Suspension of packaging EPR authorised representative requirements",
+   "title": "EU Council endorses CBAM expansion to downstream products",
+   "regs": [
+    "cbam"
+   ],
+   "what": "The European Council reportedly endorsed expanding CBAM coverage to 417 downstream products, while the Commission confirmed the transitional portal closes on 4 January 2027.",
+   "meaning": "Although you do not import raw metals, extending CBAM to downstream goods may bring certain imported power tool components or finished goods into scope.",
+   "action": "Review the proposed list of 417 products to verify whether any imported finished tools or parts are affected.",
+   "sources": [
+    {
+     "title": "European Council endorses CBAM expansion to 417 products",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjdsUUFmTFRTVFJwWTVDQUthSllLVTlxSkVoUlJ2bURzaEZ3S0ZycmVpcnUyeXNKMF9BTUNubkFvVU5BVERhSHZxUFFLdGdrUWxjSHRIeTBkVF9iZ2U3THhsMzRQTU9Fakd4ZFhPTkNVTDBDSnVCRzRSZ1Zqbk1MenZPamktYll3dDl2LU1xcFpRak9ObUVIYjM0U2FXNlZNa29GTWR4ZHN5NW5UV3IxRjE2cUM3NmxYTkNBUG1DTlNOdw?oc=5",
+     "origin": "PwC Nederland"
+    },
+    {
+     "title": "CBAM, EU agreement: the carbon border tax is extended to 417 products",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbnFJTGpQb1lzSlIwNDdCczR1UEI5SFk4YzF3SnpCeUpSSDlWUGdfS2VmN2dFZ0lXVFoxcGZJb1pMZnF0NkU1Z0p6TFRCak1xQWI5S1cwTWxBbTkxeHVnb3p4WWVKMnZrc1BTRGthRGRXUEtiRGlINU1vTDQwcEVYeG4tN0JwUUdMY0VZLXFMbG5mZUIwN1E?oc=5",
+     "origin": "Materia Rinnovabile | Renewable Matter"
+    },
+    {
+     "title": "European Commission to close CBAM transitional period reporting portal on January 4, 2027",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTEzMk9NaU9KTkZSRVpUVjNwWjZSZEJIbFZBVTJWcGUwckhNeENVTE9NaEFWVXFKZWNHMUxaV0x2NDZNcTBvZjd6eGk0a29nZVJ2VjNEWFdzeTZTN0JkWEE5ajNPUXk4QlVRdE1XdjdOOTdwNTM1X1NaS1dqWkZmWXpEbHZaZWNGbFpDWmRmcUVaV3FraGFtVUtwUG9EaGNlcmwzVldaYnkyUlh0YXE0cGtmMzhPeEHSAbwBQVVfeXFMUG9fb3JHX2ltQUNWbFZ1STBoVFJwMXNLSEZVdmtnY0g4STN3SzJCYi1IOGNnb2gxTkYyZVdwd1JodzRJTmVrNFFYUDR0aDdQR2NnMXQ0X1N5bHhNSU1YcTZtNXIybEtZZVpzWllUNDIxeFpYZmlCRXltcXBfNkE4WHlyMlNtdkFMV1dacW5xdlRKcDcyMDdtRnhGNHNyc0RXcXpqOXVJbmhVaWFwcWJwUW1tVjJHZEZtWjMyUkY?oc=5",
+     "origin": "GMK Center"
+    }
+   ]
+  },
+  {
+   "title": "EU suspends packaging EPR authorised representative rules under PPWR",
    "regs": [
     "ppwr"
    ],
-   "what": "The EU published Regulation 2026/2859, suspending the requirement to appoint an authorised representative for packaging extended producer responsibility under the Packaging and Packaging Waste Regulation.",
-   "meaning": "As an importer selling under your own brand, you avoid the immediate obligation to designate authorised representatives across EU member states for packaging EPR.",
-   "action": "Review national packaging registration strategies across EU destination markets.",
+   "what": "Regulation (EU) 2026/2859 was published on 18 December 2026, suspending rules on mandatory authorised representatives for packaging extended producer responsibility under PPWR.",
+   "meaning": "As an importer selling packaged goods under your own brand, this suspension simplifies national packaging compliance management across EU member states.",
+   "action": "Assess national packaging registrations to adjust representative requirements where applicable.",
    "sources": [
     {
      "title": "CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU)…",
@@ -32,9 +58,9 @@
    "regs": [
     "eudr"
    ],
-   "what": "Official sources confirmed that the EU Deforestation Regulation will enter into application on 30 December 2026, alongside simplified rules entering into force for small businesses.",
-   "meaning": "Products containing regulated wood or paper elements, including product packaging, cardboard boxes and manuals, require supply chain due diligence and traceability statements.",
-   "action": "Verify due diligence data for paper and timber packaging components with suppliers.",
+   "what": "The EU confirmed the EUDR will apply from 30 December 2026, with simplified rules entering into force for smaller operators.",
+   "meaning": "If your imported equipment or packaging contains regulated timber, paper, or rubber materials, due diligence obligations apply from next week.",
+   "action": "Confirm whether any product components or packaging materials fall within EUDR Annex I scope.",
    "sources": [
     {
      "title": "EU Deforestation Regulation enters into application on 30 December 2026",
@@ -49,34 +75,13 @@
    ]
   },
   {
-   "title": "CBAM transitional portal closes on 4 January 2027",
-   "regs": [
-    "cbam"
-   ],
-   "what": "The European Commission announced the CBAM transitional declarant reporting portal will close on 4 January 2027. Separately, the Council endorsed expanding CBAM to 417 products.",
-   "meaning": "While finished tools are currently excluded from direct CBAM tariffs, reported scope expansions to downstream products and final transitional filing deadlines require attention.",
-   "action": "Complete any outstanding transitional CBAM filings before the portal closes.",
-   "sources": [
-    {
-     "title": "European Commission to close CBAM transitional period reporting portal on January 4, 2027",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTEzMk9NaU9KTkZSRVpUVjNwWjZSZEJIbFZBVTJWcGUwckhNeENVTE9NaEFWVXFKZWNHMUxaV0x2NDZNcTBvZjd6eGk0a29nZVJ2VjNEWFdzeTZTN0JkWEE5ajNPUXk4QlVRdE1XdjdOOTdwNTM1X1NaS1dqWkZmWXpEbHZaZWNGbFpDWmRmcUVaV3FraGFtVUtwUG9EaGNlcmwzVldaYnkyUlh0YXE0cGtmMzhPeEHSAbwBQVVfeXFMUG9fb3JHX2ltQUNWbFZ1STBoVFJwMXNLSEZVdmtnY0g4STN3SzJCYi1IOGNnb2gxTkYyZVdwd1JodzRJTmVrNFFYUDR0aDdQR2NnMXQ0X1N5bHhNSU1YcTZtNXIybEtZZVpzWllUNDIxeFpYZmlCRXltcXBfNkE4WHlyMlNtdkFMV1dacW5xdlRKcDcyMDdtRnhGNHNyc0RXcXpqOXVJbmhVaWFwcWJwUW1tVjJHZEZtWjMyUkY?oc=5",
-     "origin": "GMK Center"
-    },
-    {
-     "title": "European Council endorses CBAM expansion to 417 products",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUjdsUUFmTFRTVFJwWTVDQUthSllLVTlxSkVoUlJ2bURzaEZ3S0ZycmVpcnUyeXNKMF9BTUNubkFvVU5BVERhSHZxUFFLdGdrUWxjSHRIeTBkVF9iZ2U3THhsMzRQTU9Fakd4ZFhPTkNVTDBDSnVCRzRSZ1Zqbk1MenZPamktYll3dDl2LU1xcFpRak9ObUVIYjM0U2FXNlZNa29GTWR4ZHN5NW5UV3IxRjE2cUM3NmxYTkNBUG1DTlNOdw?oc=5",
-     "origin": "PwC Nederland"
-    }
-   ]
-  },
-  {
-   "title": "EU Digital Product Passport testing advances for batteries",
+   "title": "EU battery passport testing under way",
    "regs": [
     "batteries"
    ],
-   "what": "A manufacturer successfully registered a battery passport in the EU DPP test environment, validating technical readiness for the EU Battery Regulation.",
-   "meaning": "Infrastructure is taking shape ahead of mandatory February 2027 requirements for battery passports and end-user replaceability on portable and equipment battery platforms.",
-   "action": "Audit Chinese battery platform suppliers on DPP data collection and design readiness.",
+   "what": "The first battery passport was registered in the EU Digital Product Passport test environment under the EU Battery Regulation.",
+   "meaning": "Technical infrastructure testing is progressing ahead of the 18 February 2027 mandatory battery passport and replaceability deadlines.",
+   "action": "Ensure supply chain data collection with Chinese battery suppliers stays aligned with passport requirements.",
    "sources": [
     {
      "title": "Jinko ESS successfully registers first battery passport in EU DPP registry test environment",
@@ -87,9 +92,9 @@
   }
  ],
  "watch": [
-  "EUDR entry into application on 30 December 2026 for large and medium operators.",
-  "Closure of the CBAM transitional declarant reporting portal on 4 January 2027.",
-  "Application of the revised CSRD reporting framework for financial year 2027."
+  "Start of the CSRD application for financial year 2027 under the revised Omnibus I threshold on 1 January 2027.",
+  "Closure of the CBAM transitional reporting portal on 4 January 2027 ahead of certificate purchases in February 2027.",
+  "Application of the EU Machinery Regulation on 20 January 2027 replacing the Machinery Directive."
  ],
  "based_on": 45
 }
