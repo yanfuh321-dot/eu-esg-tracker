@@ -1,5 +1,5 @@
 {
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.8-flash",
  "learn_checked": {
   "esrs": {
    "hash": "c19ccc72a3b9",
@@ -108,18 +108,18 @@
   },
   "rohs": {
    "hash": "60f382ffd212",
-   "date": "2026-12-12",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-25",
+   "model": "gemini-3.6-flash"
   },
   "reach": {
    "hash": "b9a44d2621d7",
-   "date": "2026-12-12",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   "machinery": {
    "hash": "ce7a9a4c25ee",
-   "date": "2026-12-12",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-25",
+   "model": "gemini-3.8-flash"
   },
   "de-lksg": {
    "hash": "b56b9473c64e",
@@ -180,38 +180,6 @@
    "proposed_on": "2026-12-23"
   },
   {
-   "reg": "cbam",
-   "type": "add_date",
-   "reason": "The European Commission set 4 January 2027 as the closing date for the CBAM transitional declarant portal.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnhESFpRVC1ULUM3MFpXckZpbjN1YmFrbWctOFVqYVNQMkh3dEtEcmxpYnJkcHMxTlQxaURDMmNrOVEtMEI5VFExZWZjdHM0VUNNM0VNMGZfak5xQ2RRaHdSRFV6RjV5anAwYWtZc3BjclJqOFpoY1dvX2tTTUM3Q2o1TkFzc2NRX25Pd3UzTWxwSlFwOS1qbXU2VWI?oc=5",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObmxVamZqSWlVZXRlUV9senQ4TjllcXNXSmE1S2dUbXhzODdtR0JQSlZXZWNFa1NwYjNmVFRWd05JVkhwaU9PRGFsMkZ0cmRabjFFZnpUYjRuVEUwQzZ1SzZySHFBOVc2bU5FSWFRSkhZMlEtbVhqNGhGd0lOMmV0VjZ2Ym9iMGdvSlNzTUZNVkNQV1VteHg1NDI0bWFndUZjYmpyX1o3cUVxZVMyeWtCVkRENkRGTXd2d3I1VktKZi1zd1dFekwxUmtMUDZvOVZBX242a1BONFlYN2xsVW9V?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2027-01-04",
-   "label": "transitional reporting portal closes",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "3701a441ddd515",
-   "proposed_on": "2026-12-24"
-  },
-  {
-   "reg": "sfdr2",
-   "type": "add_date",
-   "reason": "EU Member States in Coreper endorsed the final compromise text of SFDR 2.0 following political agreement.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnl1MXpGUTJVLVFRUnBNVTg0NnJfZmVnRllLUnRmR3BsRURybmxKY0ZJdVZ6VEFUYUtJX1ZXQV9qXzJJSUp6Ry1XdHUwdWw2ZE5Ra2RkRkdqbWdWMnBBaGJWeVIwT2JlNlcyNndpS2Zsb1pScFUwdEFtajNXNEI5NFF4LVBzcmRGSXo2dnBWUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mR1UyQ0RYVWI0SzBWeDU5RnJrVFhVREUyMGk2TGtScGc0ZU9JSmVscTVtSTV5VmVUcmt3dXE2NzJ6VUZYd1RFTW51OVduRU9JMmRPN2JPdXlCenZSMDFYWUJkZGQ?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-12-17",
-   "label": "Coreper endorses final compromise text",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "b7fdc7d76f3311",
-   "proposed_on": "2026-12-24"
-  },
-  {
    "reg": "sfdr2",
    "type": "set_status",
    "reason": "Update status to reflect that EU Member States (Coreper) have formally endorsed the agreed compromise text.",
@@ -224,6 +192,38 @@
    "checked_with_search": false,
    "fp": "9823c392d611d3",
    "proposed_on": "2026-12-24"
+  },
+  {
+   "reg": "sfdr2",
+   "type": "add_date",
+   "reason": "EU Member States representatives (COREPER) endorsed the final compromise text on SFDR 2.0.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRnl1MXpGUTJVLVFRUnBNVTg0NnJfZmVnRllLUnRmR3BsRURybmxKY0ZJdVZ6VEFUYUtJX1ZXQV9qXzJJSUp6Ry1XdHUwdWw2ZE5Ra2RkRkdqbWdWMnBBaGJWeVIwT2JlNlcyNndpS2Zsb1pScFUwdEFtajNXNEI5NFF4LVBzcmRGSXo2dnBWUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mR1UyQ0RYVWI0SzBWeDU5RnJrVFhVREUyMGk2TGtScGc0ZU9JSmVscTVtSTV5VmVUcmt3dXE2NzJ6VUZYd1RFTW51OVduRU9JMmRPN2JPdXlCenZSMDFYWUJkZGQ?oc=5"
+   ],
+   "confidence": "high",
+   "date": "2026-12-17",
+   "label": "COREPER endorses final compromise text",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "b7fdc7d76f3311",
+   "proposed_on": "2026-12-25"
+  },
+  {
+   "reg": "cbam",
+   "type": "add_date",
+   "reason": "The European Commission set 4 January 2027 as the closing date for the CBAM Transitional Declarant Portal.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT0NtMUphVjByTGJ2NUl5Wl9tM2thNTlCa3VaV0wzUWx0T3N1dlM2ME5QcW5vLV9IaDVaaFQxU3Y4QVEzOEFBNjNnbllKWVdraXAwcGd4QXlvUkJ1QnMwMTNvM29ockN6Wk1SXzVWUGJLTFNoUGtndEtLOWt1N0xvZlk1S2ZycGZwREJkZ0NESmp4UFVuczdDOTQwa3ZNblRh?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnhESFpRVC1ULUM3MFpXckZpbjN1YmFrbWctOFVqYVNQMkh3dEtEcmxpYnJkcHMxTlQxaURDMmNrOVEtMEI5VFExZWZjdHM0VUNNM0VNMGZfak5xQ2RRaHdSRFV6RjV5anAwYWtZc3BjclJqOFpoY1dvX2tTTUM3Q2o1TkFzc2NRX25Pd3UzTWxwSlFwOS1qbXU2VWI?oc=5"
+   ],
+   "confidence": "high",
+   "date": "2027-01-04",
+   "label": "transitional reporting portal closes",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "3701a441ddd515",
+   "proposed_on": "2026-12-25"
   }
  ],
  "dismissed": {},
@@ -236,7 +236,7 @@
   }
  ],
  "search_refused": "2026-12-22",
- "last_briefing": "2026-12-24",
- "last_proposals": "2026-12-24",
+ "last_briefing": "2026-12-25",
+ "last_proposals": "2026-12-25",
  "pr_seen_open": true
 }
