@@ -1,5 +1,5 @@
 {
- "model": "gemini-3.8-flash",
+ "model": "gemini-3.7-flash",
  "learn_checked": {
   "esrs": {
    "hash": "c19ccc72a3b9",
@@ -13,8 +13,8 @@
   },
   "csrd": {
    "hash": "53a3635fb552",
-   "date": "2026-12-13",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-26",
+   "model": "gemini-3.7-flash"
   },
   "taxonomy": {
    "hash": "128243009d3f",
@@ -123,13 +123,13 @@
   },
   "de-lksg": {
    "hash": "b56b9473c64e",
-   "date": "2026-12-13",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-26",
+   "model": "gemini-3.7-flash"
   },
   "de-csrd": {
    "hash": "4a48f4eae052",
-   "date": "2026-12-13",
-   "model": "gemini-3.5-flash"
+   "date": "2026-12-26",
+   "model": "gemini-3.7-flash"
   },
   "cn-csds": {
    "hash": "5c9325a0d1cc",
@@ -237,6 +237,6 @@
  ],
  "search_refused": "2026-12-22",
  "last_briefing": "2026-12-26",
- "last_proposals": "2026-12-25",
+ "last_proposals": "2026-12-26",
  "pr_seen_open": true
 }
