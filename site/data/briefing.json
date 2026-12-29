@@ -1,40 +1,69 @@
 {
- "generated_at": "2026-12-28T14:15:07Z",
- "model": "gemini-3.6-flash",
+ "generated_at": "2026-12-29T21:49:41Z",
+ "model": "gemini-3.5-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "EU Briefing: EUDR Launch, PPWR Changes, and Battery Passport Progress",
- "summary": "The EU Deforestation Regulation applies from 30 December 2026 alongside simplified rules for small businesses. Regulation (EU) 2026/2859 has suspended authorised representative requirements for packaging extended producer responsibility. Czechia has transposed the Right to Repair Directive into national law.",
+ "headline": "EU updates digital and administrative rules for tools, batteries, and packaging",
+ "summary": "The EU has enacted regulations updating digitalisation rules across the Machinery, Batteries, and ESPR frameworks, alongside extended mitigating measures for batteries. Further legislation streamlines RoHS administrative procedures and suspends packaging EPR authorised representative requirements.",
  "items": [
   {
-   "title": "EUDR Applies from 30 December 2026 alongside Simplified Rules",
+   "title": "Digitalisation rules updated for Machinery, Batteries, and ESPR",
    "regs": [
-    "eudr"
+    "machinery",
+    "batteries",
+    "espr"
    ],
-   "what": "The EU Deforestation Regulation applies from 30 December 2026, while a simplified version for small businesses has entered into force.",
-   "meaning": "As an importer of packaged products, timber and paper packaging must meet due diligence requirements unless covered by small business simplifications.",
-   "action": "Verify due diligence documentation and paper packaging traceability with Chinese suppliers.",
+   "what": "Regulation (EU) 2026/2810 was published, amending the Machinery Regulation, Batteries Regulation, and ESPR regarding digitalisation requirements and common specifications.",
+   "meaning": "Updates compliance documentation formats and technical specification rules for power tools and proprietary battery platforms prior to upcoming enforcement dates.",
+   "action": "Audit digital documentation plans for tools and battery platforms against the updated common specifications.",
    "sources": [
     {
-     "title": "EU Deforestation Regulation enters into application on 30 December 2026",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaGlqZEphUnpDN1Rnbl9oYzFCVEQ1LWFwSTVjNUlzMkFyTXhqdFh1U3lpdWFOTGg0X25NZ05GMFI1blRWa2dOQ0JCX1dSZXRPa3cyMlNZc0l6eDN6aXc5TFpjTjVFVDNLdFEzSkp6dFhSN3Fhc2VvNDBTTDRZa1JDczV3X2F5LS1lQ0pTbG9GMWRRbTNPeFNKQS0zSVFsT3NaSDJSMnlMLUxTbkZBd0tjMWctY1owWXpQ?oc=5",
-     "origin": "EEAS"
-    },
-    {
-     "title": "The simplified version of the EU regulation on deforestation for small businesses comes into force",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUUFRWEJhSVhJVV9YQzc4Nkc3eUluMFVxelJNX29SSW1xTHBkbnB2R0ZvMFMtTmd2VzRFR0JQX19ZbEc5NVpnLXFPcXAwbTZld0ZkazRBajhQYXNmdHZ0YlFEWGgwRUxQdFo0ODRQLUJoWVBrc2VYU0xfSTJOR1pacW5yUllwZWt0aWZveW10VUNlTlBrSFhhRzNrRXBZOXF0bV9RVllMeWVXaHlXandRZE1PZEVXckg5dkZVYk8wTm5ld3M3MGRZenZQTlBrMXF2?oc=5",
-     "origin": "Eunews"
+     "title": "CELEX:32026R2810: Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications (Text with EEA…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2810",
+     "origin": "eurlex-legislation"
     }
    ]
   },
   {
-   "title": "EU Suspends PPWR Authorised Representative Rules for Packaging EPR",
+   "title": "EU extends mitigating measures under Batteries Regulation",
+   "regs": [
+    "batteries"
+   ],
+   "what": "Regulation (EU) 2026/2835 was published, extending certain mitigating measures available under the EU Batteries Regulation.",
+   "meaning": "Provides targeted administrative flexibility and transitional relief for battery compliance across your proprietary tool battery platform.",
+   "action": "Verify which mitigating extensions apply to your Chinese battery suppliers and product documentation.",
+   "sources": [
+    {
+     "title": "CELEX:32026R2835: Regulation (EU) 2026/2835 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/679, (EU) 2016/1036, (EU) 2016/1037, (EU) 2017/1129, (EU) 2023/1542 and (EU) 2024/573 as regards the extension of certain mitigating measures available for…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2835",
+     "origin": "eurlex-legislation"
+    }
+   ]
+  },
+  {
+   "title": "RoHS administrative rules amended under new directive",
+   "regs": [
+    "rohs"
+   ],
+   "what": "Directive (EU) 2026/2867 was published, amending administrative procedures in Directive 2011/65/EU (RoHS) and related product legislation.",
+   "meaning": "Adjusts administrative compliance and reporting workflows for electronic power tools and outdoor equipment placed on the EU market.",
+   "action": "Align internal RoHS administrative workflows with the updated directive requirements.",
+   "sources": [
+    {
+     "title": "CELEX:32026L2867: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2867",
+     "origin": "eurlex-legislation"
+    }
+   ]
+  },
+  {
+   "title": "Packaging EPR authorised representative requirements suspended",
    "regs": [
     "ppwr"
    ],
-   "what": "Regulation (EU) 2026/2859 was published on 22 December 2026, suspending rules on appointing authorised representatives for packaging EPR under the PPWR.",
-   "meaning": "As an EU brand importing packaged goods, this temporary suspension eases administrative setup requirements across Member States for packaging compliance.",
-   "action": "Review domestic packaging EPR registration requirements across EU distribution markets.",
+   "what": "Regulation (EU) 2026/2859 was published, suspending rules on appointing mandatory authorised representatives for packaging extended producer responsibility.",
+   "meaning": "Eases administrative burdens regarding third-party EPR representation when importing finished packaged goods into EU markets.",
+   "action": "Review packaging EPR compliance logistics in light of the rule suspension.",
    "sources": [
     {
      "title": "CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU)…",
@@ -42,65 +71,12 @@
      "origin": "eurlex-legislation"
     }
    ]
-  },
-  {
-   "title": "Czechia Transposes EU Right to Repair Directive into National Law",
-   "regs": [
-    "right-to-repair"
-   ],
-   "what": "The Czech Republic transposed the EU Right to Repair Directive into domestic legislation on 21 December 2026.",
-   "meaning": "Consumer repairability obligations and spare part availability rules are moving into national enforcement across key EU sales markets for power tools.",
-   "action": "Assess spare part availability and technical repair documentation for consumer tool ranges.",
-   "sources": [
-    {
-     "title": "Czech Republic finally implements the Right to Repair Directive",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbXJ4WlJMWmpFMVVFOTk0WWdRX3RaTDd6QWZQcDZkZ21SenE5MmJ3UDM3dFE5X1NxbXBSd0ZsSWtOX0ZMQUdjMU9LWjk4bkhzdWlUbmM1N2JIbERuMW9Tb3FscG5ydklVM28xcllzellYQzl6cDJweTBvd0drUG5UTVZiQThHMHRIUmlfb0VkVGNrMFVLbmg3NlZqMFZ3VVMyV1E?oc=5",
-     "origin": "CMS.law"
-    }
-   ]
-  },
-  {
-   "title": "EU to Close CBAM Transitional Reporting Portal on 4 January 2027",
-   "regs": [
-    "cbam"
-   ],
-   "what": "The European Commission confirmed the CBAM transitional reporting portal will close on 4 January 2027. Reports indicate agreement on expanding scope to 417 products.",
-   "meaning": "While finished tool imports avoid current raw material declarations, any reported extension to downstream products could introduce future reporting obligations.",
-   "action": "Monitor Chinese supplier bill-of-materials data to evaluate potential downstream CBAM exposure.",
-   "sources": [
-    {
-     "title": "EU to close CBAM Transitional Declarant Portal on 4 January",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSnhESFpRVC1ULUM3MFpXckZpbjN1YmFrbWctOFVqYVNQMkh3dEtEcmxpYnJkcHMxTlQxaURDMmNrOVEtMEI5VFExZWZjdHM0VUNNM0VNMGZfak5xQ2RRaHdSRFV6RjV5anAwYWtZc3BjclJqOFpoY1dvX2tTTUM3Q2o1TkFzc2NRX25Pd3UzTWxwSlFwOS1qbXU2VWI?oc=5",
-     "origin": "SteelRadar"
-    },
-    {
-     "title": "EU agrees to extend CBAM to 417 products: what it means for Western Balkan companies",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM1ZzTXduZVNoTXFCMlJ4LU9rbmJSZTB4WVNRdG1WZUpSYTVDaUNFeFgyUTA5eXpGT2RpVVR4Y3FKWlRMTFRMdnJzc0ozM1JCcWZyR29QUThkTHlfbmJ3ZkFENmtTYUtQQ1JqVmJvdVZDdW92SGpNdVlkM2hZR1NqaEtPaEctYnFHeXVaSjRpVTlrZnpFb0x6ZXpQbzVLM0VJMlNSdnFiSEEwekpFbXc?oc=5",
-     "origin": "mina.news"
-    }
-   ]
-  },
-  {
-   "title": "Battery Passport Registered in EU DPP Test Environment",
-   "regs": [
-    "batteries"
-   ],
-   "what": "A manufacturer successfully registered a battery passport within the EU Digital Product Passport test environment on 23 December 2026.",
-   "meaning": "Progress in DPP testing precedes mandatory battery passport rules taking effect in February 2027 for industrial and LMT battery platforms.",
-   "action": "Confirm battery suppliers are preparing data architecture for future EU battery passport compliance.",
-   "sources": [
-    {
-     "title": "Jinko ESS successfully registers first battery passport in EU DPP registry test environment",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMGtnUk1IUHRYc3IyRGxiNzhvRVljdldxeHJMbU9aS1VUc21vcjR6dldScllXNzh0RU5JU1NDcVZPbUlSbUxLOXJfX2RMM1B1WkUzOHF5Rkl4YXFBNG9NaVBhNU1SQV94djYxLUkteUt5UEVZQmpEdFpqOGlzYkdnTmZ5UERHLVVGdy05Mko4X1ZQN1Z0YXJkdWlKcURuT25kX3dPb2h3QkJETVdhVHJCVnpTZVlpYmJhVzQzUXJqYlY5RjZGZjhubGR4eGhrZTBsRnczZHlpOUI?oc=5",
-     "origin": "Energy-Storage.News"
-    }
-   ]
   }
  ],
  "watch": [
-  "Implementation of mandatory battery passport requirements and removable battery design rules in February 2027.",
-  "Application of the EU Machinery Regulation in January 2027 replacing the Machinery Directive.",
-  "Member State transposition of CSRD amendments under Omnibus I ahead of the March 2027 deadline."
+  "Application of the new Machinery Regulation (EU) 2023/1230 taking effect on 20 January 2027.",
+  "Mandatory battery passport and replaceability requirements taking effect in February 2027.",
+  "Member State implementation deadlines for revised CSRD rules under Omnibus I."
  ],
- "based_on": 21
+ "based_on": 22
 }
