@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T00:11:09Z",
+ "generated_at": "2026-12-29T13:30:26Z",
  "items": [
   {
    "id": "51d02e1e280f",
@@ -32,6 +32,119 @@
    "publishers": 1,
    "mentions": [],
    "visible": false
+  },
+  {
+   "id": "6eb959c5bc4b",
+   "group": "legal",
+   "sources": [
+    {
+     "item": "1676464737639a6d",
+     "title": "CELEX:32026R2810: Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications (Text with EEA…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2810",
+     "origin": "EUR-Lex, new Parliament and Council legislation",
+     "published": "2026-12-28T23:00:00Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "espr",
+      "batteries",
+      "machinery"
+     ],
+     "mentions": []
+    },
+    {
+     "item": "084ff1a775572636",
+     "title": "CELEX:32026R2835: Regulation (EU) 2026/2835 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/679, (EU) 2016/1036, (EU) 2016/1037, (EU) 2017/1129, (EU) 2023/1542 and (EU) 2024/573 as regards the extension of certain mitigating measures available for…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2835",
+     "origin": "EUR-Lex, new Parliament and Council legislation",
+     "published": "2026-12-28T23:00:00Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "batteries"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-29T13:30:26Z",
+   "updated": "2026-12-29T13:30:26Z",
+   "date": "2026-12-28",
+   "regs": [
+    "espr",
+    "batteries",
+    "machinery"
+   ],
+   "title": "CELEX:32026R2810: Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications (Text with EEA…",
+   "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2810",
+   "origin": "EUR-Lex, new Parliament and Council legislation",
+   "official": true,
+   "publishers": 1,
+   "mentions": [],
+   "visible": true
+  },
+  {
+   "id": "f3c8ff6b8f9d",
+   "group": "legal",
+   "sources": [
+    {
+     "item": "9f67eb8f15f033bb",
+     "title": "CELEX:32026L2867: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards…",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2867",
+     "origin": "EUR-Lex, new Parliament and Council legislation",
+     "published": "2026-12-28T23:00:00Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "rohs"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-29T13:30:26Z",
+   "updated": "2026-12-29T13:30:26Z",
+   "date": "2026-12-28",
+   "regs": [
+    "rohs"
+   ],
+   "title": "CELEX:32026L2867: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards…",
+   "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026L2867",
+   "origin": "EUR-Lex, new Parliament and Council legislation",
+   "official": true,
+   "publishers": 1,
+   "mentions": [],
+   "visible": true
+  },
+  {
+   "id": "d29866365be0",
+   "group": "legal",
+   "sources": [
+    {
+     "item": "69d077190cee50cd",
+     "title": "CELEX:32026R2773: Regulation (EU) 2026/2773 of the European Parliament and of the Council of 16 December 2026 on the European Chemicals Agency and amending Regulations (EC) No 1907/2006, (EU) No 528/2012, (EU) No 649/2012 and (EU) 2019/1021 (Text with EEA relevance)",
+     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2773",
+     "origin": "EUR-Lex, new Parliament and Council legislation",
+     "published": "2026-12-28T23:00:00Z",
+     "official": true,
+     "strong": true,
+     "regs": [
+      "reach"
+     ],
+     "mentions": []
+    }
+   ],
+   "first_seen": "2026-12-29T13:30:26Z",
+   "updated": "2026-12-29T13:30:26Z",
+   "date": "2026-12-28",
+   "regs": [
+    "reach"
+   ],
+   "title": "CELEX:32026R2773: Regulation (EU) 2026/2773 of the European Parliament and of the Council of 16 December 2026 on the European Chemicals Agency and amending Regulations (EC) No 1907/2006, (EU) No 528/2012, (EU) No 649/2012 and (EU) 2019/1021 (Text with EEA relevance)",
+   "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2773",
+   "origin": "EUR-Lex, new Parliament and Council legislation",
+   "official": true,
+   "publishers": 1,
+   "mentions": [],
+   "visible": true
   },
   {
    "id": "d4c2ff29b372",
