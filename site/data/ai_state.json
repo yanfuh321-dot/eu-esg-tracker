@@ -1,5 +1,5 @@
 {
- "model": "gemini-3.6-flash",
+ "model": "gemini-3.5-flash",
  "learn_checked": {
   "esrs": {
    "hash": "c19ccc72a3b9",
@@ -8,7 +8,7 @@
   },
   "esrs-revised": {
    "hash": "a616b0408995",
-   "date": "2026-12-16",
+   "date": "2026-12-29",
    "model": "gemini-3.5-flash"
   },
   "csrd": {
@@ -23,7 +23,7 @@
   },
   "sfdr": {
    "hash": "d58459ae6527",
-   "date": "2026-12-16",
+   "date": "2026-12-29",
    "model": "gemini-3.5-flash"
   },
   "sfdr2": {
@@ -253,6 +253,6 @@
  ],
  "search_refused": "2026-12-22",
  "last_briefing": "2026-12-28",
- "last_proposals": "2026-12-28",
+ "last_proposals": "2026-12-29",
  "pr_seen_open": true
 }
