@@ -33,7 +33,7 @@
   },
   "csddd": {
    "hash": "f8338d2c01fd",
-   "date": "2026-12-18",
+   "date": "2026-12-30",
    "model": "gemini-3.5-flash"
   },
   "cbam": {
@@ -43,7 +43,7 @@
   },
   "eudr": {
    "hash": "88327ab11f76",
-   "date": "2026-12-18",
+   "date": "2026-12-30",
    "model": "gemini-3.5-flash"
   },
   "ecgt": {
@@ -143,7 +143,7 @@
   },
   "cn-audit-rules": {
    "hash": "81afa5f3a845",
-   "date": "2026-12-16",
+   "date": "2026-12-30",
    "model": "gemini-3.5-flash"
   }
  },
@@ -210,22 +210,6 @@
    "proposed_on": "2026-12-25"
   },
   {
-   "reg": "sfdr2",
-   "type": "add_date",
-   "reason": "EU Member State ambassadors in Coreper formally endorsed the trilogue provisional agreement on SFDR 2.0.",
-   "sources": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2hBTmwwVzdwSDh2T21sUWZ6RVRfRWdPeVpKeDBxNGdGY08ybG5Yc1BBNzZvTzUxb01UODE0UVpFMGR3a3loVndocGZlc0NJN3FTLXF6ZlROeVpvdGtaMU5zU2VDZVVmdTBQbm56ajkzZm9ZenlYTS1lYWYyUGpLaFpEbmFJV25pZFp3&oc=5",
-    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTEVQcGd6a0pLYVozbWtKajEzOUVnRW4xWTJGQU4yT2wyZFVpZGxhSHJaWVhTc0HZbWFmdkpfMkRlLU9FY2c4MlF5bVJTRmNNb1BXN2tsSkJsVUQxOUhyb0VyVXdDWHRrNzBZZHNSMEJTa3RsV2F1bVBtZzlfTlhKbnE2eFlmQlBJLUxCTFM0Y0RxRGZ2RlZXR3VCZXBTYkRYd1VieHNfMXJlajRnNm9ObFNuNEVmSEQ1ZUVEa29zX0pvbDhrR1Y4S24zRVJlM2Q4RGNDYmN3dnFicl9wTlRHaXo0U3p4TnpPangwTnVhblVQVzZXUDRCdQ?oc=5"
-   ],
-   "confidence": "high",
-   "date": "2026-12-16",
-   "label": "Coreper endorses provisional agreement",
-   "approx": false,
-   "checked_with_search": false,
-   "fp": "fd9c6b923807b2",
-   "proposed_on": "2026-12-28"
-  },
-  {
    "reg": "cbam",
    "type": "add_date",
    "reason": "The European Commission set 4 January 2027 for closing the CBAM transitional period declarant reporting portal.",
@@ -240,6 +224,38 @@
    "checked_with_search": false,
    "fp": "3701a441ddd515",
    "proposed_on": "2026-12-28"
+  },
+  {
+   "reg": "sfdr2",
+   "type": "add_date",
+   "reason": "EU Member States (COREPER) endorsed the final compromise text following the provisional agreement reached in November.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSGpBSG1nWXYwSlp2dWJWVE1UMkoyMVRGTThOcTBOUVdocmZzVlNYMFBWYjFHeW9hS0l3NU9zekljb0toa19EVXpCd1AwV0QwZXdlYjlvaC1VaW82WlNmUUI4YUFwMDljS214N2NKZzg0UEpNS3J6SjBqcjZMdTBzZmJ4OW1FQ3pfT2ZEQlVnRjdqMEQxeW1ieXQxZS1tQ1RRZ2JLOGo0WDROdTJhRzZIVXcyTU9lV0Vyc3hCNGdZYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mR1UyQ0RYVWI0SzBWeDU5RnJrVFhVREUyMGk2TGtScGc0ZU9JSmVscTVtSTV5VmVUcmt3dXE2NzJ6VUZYd1RFTW51OVduRU9JMmRPN2JPdXlCenZSMDFYWUJkZGQ?oc=5"
+   ],
+   "confidence": "high",
+   "date": "2026-12-16",
+   "label": "COREPER endorses final compromise text",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "fd9c6b923807b2",
+   "proposed_on": "2026-12-30"
+  },
+  {
+   "reg": "ppwr",
+   "type": "add_date",
+   "reason": "Regulation (EU) 2026/2859 was adopted on 18 December 2026, suspending the rules on mandatory authorised representatives for EPR for packaging.",
+   "sources": [
+    "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2859",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/"
+   ],
+   "confidence": "high",
+   "date": "2026-12-18",
+   "label": "suspension of EPR authorised representative rules adopted (Regulation (EU) 2026/2859)",
+   "approx": false,
+   "checked_with_search": false,
+   "fp": "41863be4697118",
+   "proposed_on": "2026-12-30"
   }
  ],
  "dismissed": {},
@@ -251,8 +267,8 @@
    "reason": "Provisional agreement to extend CBAM to over 400 downstream products was reached on 8 December 2026, applying from 1 January 2028."
   }
  ],
- "search_refused": "2026-12-22",
- "last_briefing": "2026-12-29",
- "last_proposals": "2026-12-29",
+ "search_refused": "2026-12-30",
+ "last_briefing": "2026-12-30",
+ "last_proposals": "2026-12-30",
  "pr_seen_open": true
 }

@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-29T21:49:41Z",
+ "generated_at": "2026-12-30T12:49:42Z",
  "model": "gemini-3.5-flash",
  "days": 7,
  "checked_with_search": false,
- "headline": "EU updates digital and administrative rules for tools, batteries, and packaging",
- "summary": "The EU has enacted regulations updating digitalisation rules across the Machinery, Batteries, and ESPR frameworks, alongside extended mitigating measures for batteries. Further legislation streamlines RoHS administrative procedures and suspends packaging EPR authorised representative requirements.",
+ "headline": "EU enacts Machinery, Battery and RoHS amendments as EUDR application begins",
+ "summary": "The EU has published official regulations amending digital rules and compliance measures for machinery, batteries, and RoHS. Concurrently, the EU Deforestation Regulation officially begins applying to large and medium enterprises. Importers must review updated digital specs and supply chain documentation requirements.",
  "items": [
   {
    "title": "Digitalisation rules updated for Machinery, Batteries, and ESPR",
@@ -13,9 +13,9 @@
     "batteries",
     "espr"
    ],
-   "what": "Regulation (EU) 2026/2810 was published, amending the Machinery Regulation, Batteries Regulation, and ESPR regarding digitalisation requirements and common specifications.",
-   "meaning": "Updates compliance documentation formats and technical specification rules for power tools and proprietary battery platforms prior to upcoming enforcement dates.",
-   "action": "Audit digital documentation plans for tools and battery platforms against the updated common specifications.",
+   "what": "The EU published Regulation (EU) 2026/2810, amending the Machinery Regulation, Batteries Regulation, and ESPR concerning digitalisation and common specifications.",
+   "meaning": "As an EU brand manufacturer importing power tools, you must align digital product passport planning and technical documentation workflows with these newly updated common specifications.",
+   "action": "Review the published digital specifications to ensure Chinese suppliers configure product data structures accordingly.",
    "sources": [
     {
      "title": "CELEX:32026R2810: Regulation (EU) 2026/2810 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/424, (EU) 2016/425, (EU) 2016/426, (EU) 2023/1230, (EU) 2023/1542 and (EU) 2024/1781 as regards digitalisation and common specifications (Text with EEA…",
@@ -25,13 +25,13 @@
    ]
   },
   {
-   "title": "EU extends mitigating measures under Batteries Regulation",
+   "title": "EU extends mitigating measures under the Batteries Regulation",
    "regs": [
     "batteries"
    ],
-   "what": "Regulation (EU) 2026/2835 was published, extending certain mitigating measures available under the EU Batteries Regulation.",
-   "meaning": "Provides targeted administrative flexibility and transitional relief for battery compliance across your proprietary tool battery platform.",
-   "action": "Verify which mitigating extensions apply to your Chinese battery suppliers and product documentation.",
+   "what": "The EU published Regulation (EU) 2026/2835, extending specific mitigating measures under the EU Batteries Regulation.",
+   "meaning": "This provides operational relief and modified transition timelines for compliance obligations affecting your proprietary power tool battery platform.",
+   "action": "Assess updated timelines in Regulation 2026/2835 against your battery platform compliance roadmap.",
    "sources": [
     {
      "title": "CELEX:32026R2835: Regulation (EU) 2026/2835 of the European Parliament and of the Council of 16 December 2026 amending Regulations (EU) 2016/679, (EU) 2016/1036, (EU) 2016/1037, (EU) 2017/1129, (EU) 2023/1542 and (EU) 2024/573 as regards the extension of certain mitigating measures available for…",
@@ -41,13 +41,39 @@
    ]
   },
   {
-   "title": "RoHS administrative rules amended under new directive",
+   "title": "EU Deforestation Regulation enters into application for large enterprises",
+   "regs": [
+    "eudr"
+   ],
+   "what": "The EUDR officially applies from 30 December 2026, while member states such as Poland and Hungary establish national enforcement rules and penalties.",
+   "meaning": "If your finished tools or packaging contain relevant commodities like wood or paper, due diligence declarations and full geolocation traceability are now mandatory.",
+   "action": "Ensure complete due diligence data is collected from suppliers before importing affected wood or paper packaging.",
+   "sources": [
+    {
+     "title": "EU Deforestation Regulation begins applying to large and medium-sized businesses",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORkxFaGN0Ql9KTmlBWlhxLVJITFQtVTVUandaSy1uQS1NQzRrb1Z3VU5YcWk5cTBoc1M1cEdILVU1eTNuQ1VUTzdCa0xRZWkzc3dic2xVaEszdG9PUjc2SFJjT3VjYlJBVE42M1dLTk5MblJZU2lKWnVETVRNZ0xPQlhRamE5Uy15MUF2eUVlWk1zYTRfTHVGYUV3NGhOS2l6RmtpanVmSGM2eF9DU3h4bDJ2Q3RrbWF5WGI2T2g0cEYzUl9yb1hDdHFUaw?oc=5",
+     "origin": "Sustainability Online"
+    },
+    {
+     "title": "European Commission opens new EUDR repositories to help companies prepare for enforcement",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbXJ1Q1Z5TVJxWVJCbzVfNUc2dktmcW9Pb19NcFZUcGpDdGxCLTU1ZHh0YmFtakZIMU14Qk1jYjN6ajVMMkZGRHJ5NzRmamVvQkxheDZQSEtPNFZrZWNmdk5lMXlzYjJMMDB0S195OU9MTk1UYU5ubDdRMURTYl95aEZGaWNPaFZYX0FaaDU3eUV5amRSeXExTlBTcFB0TUt5bEc2dkpkZDNRdHdZV3FnYS1VWVJXTnVSRmc?oc=5",
+     "origin": "Comunicaffe International"
+    },
+    {
+     "title": "Polish parliament passes EUDR implementing act with fines of up to 4% of EU turnover",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTlk4QmtjR3FoOUwtbmktekNrQzlLRjlHbUxnY3B5UmtJZzlvM0VqM3ZXR0lPU0VqN21fY1hYWGNpZmt0ZS0zaWpyS1piSUZxaWgxMHFqYzdrRlo0STJydUZjWXVlSUIzLVdRR3B3cWIyUzlraXlncU1KV1FKVnVYbXJVbEprdHR2OUE?oc=5",
+     "origin": "Fordaq"
+    }
+   ]
+  },
+  {
+   "title": "EU amends administrative rules under RoHS and technical directives",
    "regs": [
     "rohs"
    ],
-   "what": "Directive (EU) 2026/2867 was published, amending administrative procedures in Directive 2011/65/EU (RoHS) and related product legislation.",
-   "meaning": "Adjusts administrative compliance and reporting workflows for electronic power tools and outdoor equipment placed on the EU market.",
-   "action": "Align internal RoHS administrative workflows with the updated directive requirements.",
+   "what": "Directive (EU) 2026/2867 was published, amending administrative procedures across Directive 2011/65/EU (RoHS) and related product safety directives.",
+   "meaning": "Modifies administrative and procedural requirements for technical documentation and conformity assessment across your electrical tool range.",
+   "action": "Verify administrative documentation formats with Chinese manufacturing partners to maintain EU compliance.",
    "sources": [
     {
      "title": "CELEX:32026L2867: Directive (EU) 2026/2867 of the European Parliament and of the Council of 16 December 2026 amending Directives 2000/14/EC, 2011/65/EU, 2013/53/EU, 2014/29/EU, 2014/30/EU, 2014/31/EU, 2014/32/EU, 2014/33/EU, 2014/34/EU, 2014/35/EU, 2014/53/EU, 2014/68/EU and 2014/90/EU as regards…",
@@ -55,28 +81,12 @@
      "origin": "eurlex-legislation"
     }
    ]
-  },
-  {
-   "title": "Packaging EPR authorised representative requirements suspended",
-   "regs": [
-    "ppwr"
-   ],
-   "what": "Regulation (EU) 2026/2859 was published, suspending rules on appointing mandatory authorised representatives for packaging extended producer responsibility.",
-   "meaning": "Eases administrative burdens regarding third-party EPR representation when importing finished packaged goods into EU markets.",
-   "action": "Review packaging EPR compliance logistics in light of the rule suspension.",
-   "sources": [
-    {
-     "title": "CELEX:32026R2859: Regulation (EU) 2026/2859 of the European Parliament and of the Council of 18 December 2026 suspending the application of the rules on the appointment of an authorised representative for the extended producer responsibility for packaging and packaging waste under Regulation (EU)…",
-     "link": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2859",
-     "origin": "eurlex-legislation"
-    }
-   ]
   }
  ],
  "watch": [
-  "Application of the new Machinery Regulation (EU) 2023/1230 taking effect on 20 January 2027.",
-  "Mandatory battery passport and replaceability requirements taking effect in February 2027.",
-  "Member State implementation deadlines for revised CSRD rules under Omnibus I."
+  "Application of new CSRD reporting scope starting 1 January 2027 for companies with over 1,000 employees.",
+  "Entry into force of the new Machinery Regulation on 20 January 2027 replacing the Machinery Directive.",
+  "Upcoming February 2027 battery passport and removability rules under the EU Batteries Regulation."
  ],
- "based_on": 22
+ "based_on": 33
 }
