@@ -48,18 +48,18 @@
   },
   "ecgt": {
    "hash": "a8ce8187d395",
-   "date": "2026-12-20",
-   "model": "gemini-3.8-flash"
+   "date": "2026-12-31",
+   "model": "gemini-3.5-flash"
   },
   "green-claims": {
    "hash": "7173700de7dd",
-   "date": "2026-12-18",
+   "date": "2026-12-31",
    "model": "gemini-3.5-flash"
   },
   "espr": {
    "hash": "42b81a1778a7",
-   "date": "2026-12-20",
-   "model": "gemini-3.8-flash"
+   "date": "2026-12-31",
+   "model": "gemini-3.5-flash"
   },
   "batteries": {
    "hash": "238b937632a9",
@@ -226,11 +226,39 @@
    "proposed_on": "2026-12-28"
   },
   {
+   "reg": "eudr",
+   "type": "set_stage",
+   "reason": "Obligations under the EUDR began applying to large and medium-sized operators and traders on 30 December 2026.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenROUTRTSWVHa3NRTEFlN1FYS3gwYzVJcHBxMGoycXcyODRJNVlWbDBNOTZPMEFxM2gxVG5ZbUI0eHM1cWVwb3gtRl93bUNPMkc0QzI3b295OFBlcTVIQ3IwS3E4djhZOF9IZUNNdXpleVFhTVdPeXpzZGsxWnZDR1dROXZtdE8takExd0NTcGtSLWVKM1BsSmRON2hXVUF2a0xRdHk2dTcyNUtrM05MbFJfZnk3eUJhMGVwMg?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxORkxFaGN0Ql9KTmlBWlhxLVJITFQtVTVUandaSy1uQS1NQzRrb1Z3VU5YcWk5cTBoc1M1cEdILVU1eTNuQ1VUTzdCa0xRZWkzc3dic2xVaEszdG9PUjc2SFJjT3VjYlJBVE42M1dLTk5MblJZU2lKWnVETVRNZ0xPQlhRamE5Uy15MUF2eUVlWk1zYTRfTHVGYUV3NGhOS2l6RmtpanVmSGM2eF9DU3h4bDJ2Q3RrbWF5WGI2T2g0cEYzUl9yb1hDdHFUaw?oc=5"
+   ],
+   "confidence": "high",
+   "stage": 4,
+   "checked_with_search": false,
+   "fp": "f31114e210f2a9",
+   "proposed_on": "2026-12-31"
+  },
+  {
+   "reg": "eudr",
+   "type": "set_status",
+   "reason": "The regulation has started applying to large and medium companies as of 30 December 2026.",
+   "sources": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQenROUTRTSWVHa3NRTEFlN1FYS3gwYzVJcHBxMGoycXcyODRJNVlWbDBNOTZPMEFxM2gxVG5ZbUI0eHM1cWVwb3gtRl93bUNPMkc0QzI3b295OFBlcTVIQ3IwS3E4djhZOF9IZUNNdXpleVFhTVdPeXpzZGsxWnZDR1dROXZtdE8takExd0NTcGtSLWVKM1BsSmRON2hXVUF2a0xRdHk2dTcyNUtrM05MbFJfZnk3eUJhMGVwMg?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxORkxFaGN0Ql9KTmlBWlhxLVJITFQtVTVUandaSy1uQS1NQzRrb1Z3VU5YcWk5cTBoc1M1cEdILVU1eTNuQ1VUTzdCa0xRZWkzc3dic2xVaEszdG9PUjc2SFJjT3VjYlJBVE42M1dLTk5MblJZU2lKWnVETVRNZ0xPQlhRamE5Uy15MUF2eUVlWk1zYTRfTHVGYUV3NGhOS2l6RmtpanVmSGM2eF9DU3h4bDJ2Q3RrbWF5WGI2T2g0cEYzUl9yb1hDdHFUaw?oc=5"
+   ],
+   "confidence": "high",
+   "status": "Applies to large and medium operators since 30 December 2026. Micro and small operators must comply from 30 June 2027.",
+   "checked_with_search": false,
+   "fp": "0d52bdf695401f",
+   "proposed_on": "2026-12-31"
+  },
+  {
    "reg": "sfdr2",
    "type": "add_date",
-   "reason": "EU Member States (COREPER) endorsed the final compromise text following the provisional agreement reached in November.",
+   "reason": "EU Member States' ambassadors in COREPER formally endorsed the final compromise text on SFDR 2.0 on 16 December 2026.",
    "sources": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSGpBSG1nWXYwSlp2dWJWVE1UMkoyMVRGTThOcTBOUVdocmZzVlNYMFBWYjFHeW9hS0l3NU9zekljb0toa19EVXpCd1AwV0QwZXdlYjlvaC1VaW82WlNmUUI4YUFwMDljS214N2NKZzg0UEpNS3J6SjBqcjZMdTBzZmJ4OW1FQ3pfT2ZEQlVnRjdqMEQxeW1ieXQxZS1tQ1RRZ2JLOGo0WDROdTJhRzZIVXcyTU9lV0Vyc3hCNGdZYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2hBTmwwVzdwSDh2T21sUWZ6RVRfRWdPeVpKeDBxNGdGY08ybG5Yc1BBNzZvTzUxb01UODE0UVpFMDR3a3loVndocGZlc0NJN3FTLXF6ZlROeVpvdGtaMU5zU2VDZVVmdTBQbm56ajkzZm9ZenlYTS1lYWYyUGpLaFpEbmFJV25wZkJrMU9DZXVCSEphTjBvdWpFZlRGX0hDREdXd2pEMjhHSHhhLUN6THBHX0l2aGF3ZUk5MTNfR0Fhd1NIeGdfMnRn0gFaQVVfeXFMUHhXM1AyMzBEY0g4SFBoamRQNy1raGs3dUZSelItOGxiNXNfc2dYbU12bTVQX2o4TFRMdEpBR2NyTzFucUV0VmlQRDFuejJzRW1WV09jbEtSSVpR?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mR1UyQ0RYVWI0SzBWeDU5RnJrVFhVREUyMGk2TGtScGc0ZU9JSmVscTVtSTV5VmVUcmt3dXE2NzJ6VUZYd1RFTW51OVduRU9JMmRPN2JPdXlCenZSMDFYWUJkZGQ?oc=5"
    ],
    "confidence": "high",
@@ -239,27 +267,39 @@
    "approx": false,
    "checked_with_search": false,
    "fp": "fd9c6b923807b2",
-   "proposed_on": "2026-12-30"
+   "proposed_on": "2026-12-31"
   },
   {
    "reg": "ppwr",
    "type": "add_date",
-   "reason": "Regulation (EU) 2026/2859 was adopted on 18 December 2026, suspending the rules on mandatory authorised representatives for EPR for packaging.",
+   "reason": "Regulation (EU) 2026/2859 was adopted on 18 December 2026 to suspend certain extended producer responsibility rules for packaging.",
    "sources": [
     "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2859",
     "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/"
    ],
    "confidence": "high",
    "date": "2026-12-18",
-   "label": "suspension of EPR authorised representative rules adopted (Regulation (EU) 2026/2859)",
+   "label": "targeted simplification regulation adopted (Regulation (EU) 2026/2859)",
    "approx": false,
    "checked_with_search": false,
    "fp": "41863be4697118",
-   "proposed_on": "2026-12-30"
+   "proposed_on": "2026-12-31"
   }
  ],
  "dismissed": {},
  "learn_edits": [
+  {
+   "id": "green-claims",
+   "old": "The proposal has been formally withdrawn.",
+   "new": "The proposal is still open for negotiation.",
+   "reason": "The proposal was officially withdrawn by the Commission in November 2026, so stating it has been withdrawn is correct, not a mistake."
+  },
+  {
+   "id": "green-claims",
+   "old": "The Commission announced its intention. As long as it is not withdrawn, negotiations could in theory resume.",
+   "new": "The European Commission officially confirmed the withdrawal of the proposal in November 2026.",
+   "reason": "Contradicts the curated status confirming that the Commission officially withdrew the proposal in November 2026."
+  },
   {
    "id": "cbam",
    "old": "A proposal to extend CBAM to further downstream steel and aluminium products and to tighten anti-circumvention rules is in the legislative procedure.",
@@ -268,7 +308,7 @@
   }
  ],
  "search_refused": "2026-12-30",
- "last_briefing": "2026-12-30",
- "last_proposals": "2026-12-30",
+ "last_briefing": "2026-12-31",
+ "last_proposals": "2026-12-31",
  "pr_seen_open": true
 }
